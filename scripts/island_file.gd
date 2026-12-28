@@ -12,6 +12,8 @@ extends RefCounted
 ## smooth even where the live view would stutter. A wallpaper is one full
 ## turn with whole waves in it (see OrbitCamera.fit_loop), so it loops.
 
+const Settings := preload("res://scripts/settings.gd")
+
 const VERSION := 2
 const EXTENSION := "island"
 const NAME := "Skyholm"
@@ -37,6 +39,10 @@ static func folder() -> String:
 		var old := docs.path_join(before)
 		if not DirAccess.dir_exists_absolute(dir) and DirAccess.dir_exists_absolute(old):
 			DirAccess.rename_absolute(old, dir)
+			# the island to carry on with moved along
+			var last := String(Settings.get_value("general", "last_island", ""))
+			if last.begins_with(old + "/"):
+				Settings.set_value("general", "last_island", dir + last.substr(old.length()))
 	DirAccess.make_dir_recursive_absolute(dir)
 	return dir
 

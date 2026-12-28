@@ -1,491 +1,503 @@
-keys,sv,en
-Musik,Musik,Music
-Natur,Natur,Nature
-Effekter,Effekter,Effects
-Sparad,Sparad,Saved
-Kunde inte spara (%s),Kunde inte spara (%s),Could not save (%s)
-Bygg en liten värld i skyn,Bygg en liten värld i skyn,Build a little world in the sky
-Fortsätt,Fortsätt,Continue
-Fortsätt där du slutade,Fortsätt där du slutade,Carry on where you left off
-Ny ö,Ny ö,New island
-Börja på en ny ö. Den du har finns kvar under Mina öar,Börja på en ny ö. Den du har finns kvar under Mina öar,Start a new island. The one you have stays under My islands
-Mina öar,Mina öar,My islands
-Mina öar ,Mina öar ,My islands
-Alla öar du har byggt,Alla öar du har byggt,Every island you have built
-Inställningar,Inställningar,Settings
-Inställningar ,Inställningar ,Settings
-Avsluta,Avsluta,Quit
-Avsluta ,Avsluta ,Quit
-Börja bygga,Börja bygga,Start building
-Paus,Paus,Paused
-Tillbaka till ön,Tillbaka till ön,Back to the island
-Spara en kopia…,Spara en kopia…,Save a copy…
-"Spara ön som en fil någon annanstans, till exempel för att skicka den till någon","Spara ön som en fil någon annanstans, till exempel för att skicka den till någon","Save the island as a file somewhere else, for instance to send it to someone"
-Öppna en fil…,Öppna en fil…,Open a file…
-Öppna en ö från en fil,Öppna en ö från en fil,Open an island from a file
-Om Skyholm,Om Skyholm,About Skyholm
-"Vem som gjort vad, och licenserna","Vem som gjort vad, och licenserna","Who made what, and the licences"
-Till titelskärmen,Till titelskärmen,To the title screen
-Ön sparas av sig själv,Ön sparas av sig själv,The island saves itself
-Ljud,Ljud,Sound
-Bild,Bild,Picture
-Helskärm,Helskärm,Full screen
-Fyll hela skärmen (F11),Fyll hela skärmen (F11),Fill the whole screen (F11)
-Snabbläge,Snabbläge,Fast mode
-"Billigare kantutjämning, inget studsande ljus, mindre och skarpare solskuggor, grövre dimma och skärpedjup: ungefär 3 ms snabbare per bild. Slås på av sig själv när datorn inte hinner med, tills du väljer här","Billigare kantutjämning, inget studsande ljus, mindre och skarpare solskuggor, grövre dimma och skärpedjup: ungefär 3 ms snabbare per bild. Slås på av sig själv när datorn inte hinner med, tills du väljer här","Cheaper edge smoothing, no bounced light, smaller and sharper sun shadows, coarser mist and depth of field: about 3 ms faster a frame. Turns itself on when the computer cannot keep up, until you choose here"
-Mjuka bladkanter,Mjuka bladkanter,Soft leaf edges
-"Jämnare kanter på löven. Kronorna blir då ljusare och plattare inuti, och en skog kostar ungefär 2 ms mer per bild. Gör ingenting i Snabbläge","Jämnare kanter på löven. Kronorna blir då ljusare och plattare inuti, och en skog kostar ungefär 2 ms mer per bild. Gör ingenting i Snabbläge","Smoother leaf edges. Crowns then look lighter and flatter inside, and a wood costs about 2 ms more a frame. Does nothing in Fast mode"
-Visa bildfrekvens,Visa bildfrekvens,Show frame rate
-"Bilder per sekund och millisekunder per bild, nere till höger","Bilder per sekund och millisekunder per bild, nere till höger","Frames a second and milliseconds a frame, bottom right"
-"Inställningarna sparas på datorn, inte i ön. Bilder och filmer som exporteras får alltid full kvalitet.","Inställningarna sparas på datorn, inte i ön. Bilder och filmer som exporteras får alltid full kvalitet.","Settings are kept on this computer, not in the island. Exported pictures and films always get full quality."
-Klar,Klar,Done
-Version %s,Version %s,Version %s
-"Allt på ön, musiken och ljuden är skapat av programmet självt.","Allt på ön, musiken och ljuden är skapat av programmet självt.","Everything on the island, the music and the sounds are made by the program itself."
-"Typsnitt: IM FELL English av Igino Marini (iginomarini.com), SIL Open Font License 1.1.","Typsnitt: IM FELL English av Igino Marini (iginomarini.com), SIL Open Font License 1.1.","Typeface: IM FELL English by Igino Marini (iginomarini.com), SIL Open Font License 1.1."
-"Barkens strukturer: Quaternius (quaternius.com), CC0.","Barkens strukturer: Quaternius (quaternius.com), CC0.","Bark textures: Quaternius (quaternius.com), CC0."
-"Byggt med Godot Engine (godotengine.org), MIT-licens:","Byggt med Godot Engine (godotengine.org), MIT-licens:","Made with Godot Engine (godotengine.org), MIT licence:"
-Stäng,Stäng,Close
-Stäng ,Stäng ,Close
-Öarna sparas av sig själva medan du bygger.,Öarna sparas av sig själva medan du bygger.,Islands save themselves while you build.
+keys,sv,en,de,fr,es,pt_BR,it,pl,ru,tr,ja,ko,zh_CN,zh_TW
+Musik,Musik,Music,Musik,Musique,Música,Música,Musica,Muzyka,Музыка,Müzik,音楽,음악,音乐,音樂
+Natur,Natur,Nature,Natur,Nature,Naturaleza,Natureza,Natura,Natura,Природа,Doğa,自然,자연,自然,自然
+Effekter,Effekter,Effects,Effekte,Effets,Efectos,Efeitos,Effetti,Efekty,Эффекты,Efektler,効果,효과,效果,效果
+Sparad,Sparad,Saved,Gespeichert,Enregistré,Guardado,Salvo,Salvato,Zapisano,Сохранено,Kaydedildi,保存しました,저장됨,已保存,已儲存
+Kunde inte spara (%s),Kunde inte spara (%s),Could not save (%s),Konnte nicht speichern (%s),Impossible d'enregistrer (%s),No se pudo guardar (%s),Não foi possível salvar (%s),Impossibile salvare (%s),Nie udało się zapisać (%s),Не удалось сохранить (%s),Kaydedilemedi (%s),保存できませんでした（%s）,저장할 수 없음 (%s),无法保存（%s）,無法儲存（%s）
+Bygg en liten värld i skyn,Bygg en liten värld i skyn,Build a little world in the sky,Bau eine kleine Welt im Himmel,Construis un petit monde dans le ciel,Construye un pequeño mundo en el cielo,Construa um pequeno mundo no céu,Costruisci un piccolo mondo nel cielo,Zbuduj mały świat na niebie,Построй маленький мир в небе,Gökyüzünde küçük bir dünya kur,空に小さな世界をつくろう,하늘에 작은 세상을 지어 보세요,在天空中建造一个小世界,在天空中打造一個小世界
+Fortsätt,Fortsätt,Continue,Weiter,Continuer,Continuar,Continuar,Continua,Kontynuuj,Продолжить,Devam et,つづける,계속하기,继续,繼續
+Fortsätt där du slutade,Fortsätt där du slutade,Carry on where you left off,"Mach dort weiter, wo du aufgehört hast",Reprends là où tu t'étais arrêté,Sigue donde lo dejaste,Continue de onde parou,Riprendi da dove avevi lasciato,"Wróć tam, gdzie skończyłeś","Продолжи с того места, где остановился",Kaldığın yerden devam et,前回の続きから,멈췄던 곳에서 이어서,从上次离开的地方继续,從上次離開的地方繼續
+Ny ö,Ny ö,New island,Neue Insel,Nouvelle île,Isla nueva,Nova ilha,Nuova isola,Nowa wyspa,Новый остров,Yeni ada,新しい島,새 섬,新岛屿,新島嶼
+Börja på en ny ö. Den du har finns kvar under Mina öar,Börja på en ny ö. Den du har finns kvar under Mina öar,Start a new island. The one you have stays under My islands,Beginne eine neue Insel. Die jetzige bleibt unter Meine Inseln,Commencer une nouvelle île. Celle que tu as reste dans Mes îles,Empieza una isla nueva. La que tienes queda en Mis islas,Comece uma nova ilha. A que você tem fica em Minhas ilhas,Inizia una nuova isola. Quella che hai resta in Le mie isole,Zacznij nową wyspę. Obecna zostaje w Moich wyspach,Начать новый остров. Текущий останется в разделе «Мои острова»,Yeni bir ada başlat. Şu anki ada Adalarım'da kalır,新しい島を始めます。今の島は「わたしの島」に残ります,새 섬을 시작합니다. 지금 섬은 내 섬에 남습니다,开始一座新岛屿。现在的岛屿会留在“我的岛屿”中,開始一座新島嶼。現在的島嶼會留在「我的島嶼」中
+Mina öar,Mina öar,My islands,Meine Inseln,Mes îles,Mis islas,Minhas ilhas,Le mie isole,Moje wyspy,Мои острова,Adalarım,わたしの島,내 섬,我的岛屿,我的島嶼
+Mina öar ,Mina öar ,My islands,Meine Inseln,Mes îles,Mis islas,Minhas ilhas,Le mie isole,Moje wyspy,Мои острова,Adalarım,わたしの島,내 섬,我的岛屿,我的島嶼
+Alla öar du har byggt,Alla öar du har byggt,Every island you have built,"Alle Inseln, die du gebaut hast",Toutes les îles que tu as construites,Todas las islas que has construido,Todas as ilhas que você construiu,Tutte le isole che hai costruito,"Wszystkie wyspy, które zbudowałeś","Все острова, которые ты построил",Kurduğun tüm adalar,これまでにつくった島,지금까지 지은 모든 섬,你建造过的所有岛屿,你打造過的所有島嶼
+Inställningar,Inställningar,Settings,Einstellungen,Paramètres,Ajustes,Configurações,Impostazioni,Ustawienia,Настройки,Ayarlar,設定,설정,设置,設定
+Inställningar ,Inställningar ,Settings,Einstellungen,Paramètres,Ajustes,Configurações,Impostazioni,Ustawienia,Настройки,Ayarlar,設定,설정,设置,設定
+Avsluta,Avsluta,Quit,Beenden,Quitter,Salir,Sair,Esci,Wyjdź,Выход,Çık,終了,종료,退出,離開
+Avsluta ,Avsluta ,Quit,Beenden,Quitter,Salir,Sair,Esci,Wyjdź,Выход,Çık,終了,종료,退出,離開
+Börja bygga,Börja bygga,Start building,Losbauen,Commencer à construire,Empezar a construir,Começar a construir,Inizia a costruire,Zacznij budować,Начать строить,Kurmaya başla,つくりはじめる,짓기 시작,开始建造,開始建造
+Paus,Paus,Paused,Pause,Pause,Pausa,Pausado,In pausa,Pauza,Пауза,Duraklatıldı,一時停止,일시 정지,已暂停,已暫停
+Tillbaka till ön,Tillbaka till ön,Back to the island,Zurück zur Insel,Retour à l'île,Volver a la isla,Voltar para a ilha,Torna all'isola,Wróć na wyspę,Вернуться на остров,Adaya dön,島にもどる,섬으로 돌아가기,返回岛屿,回到島嶼
+Spara en kopia…,Spara en kopia…,Save a copy…,Kopie speichern…,Enregistrer une copie…,Guardar una copia…,Salvar uma cópia…,Salva una copia…,Zapisz kopię…,Сохранить копию…,Kopya kaydet…,コピーを保存…,사본 저장…,保存副本…,儲存副本…
+"Spara ön som en fil någon annanstans, till exempel för att skicka den till någon","Spara ön som en fil någon annanstans, till exempel för att skicka den till någon","Save the island as a file somewhere else, for instance to send it to someone","Die Insel als Datei woanders speichern, etwa um sie jemandem zu schicken","Enregistrer l'île dans un fichier ailleurs, par exemple pour l'envoyer à quelqu'un","Guardar la isla como archivo en otro sitio, por ejemplo para enviársela a alguien","Salvar a ilha como arquivo em outro lugar, por exemplo para enviar a alguém","Salva l'isola come file altrove, per esempio per inviarla a qualcuno","Zapisz wyspę jako plik w innym miejscu, na przykład żeby komuś ją wysłać","Сохранить остров файлом в другом месте, например чтобы отправить кому-то","Adayı başka bir yere dosya olarak kaydet, örneğin birine göndermek için",島をファイルとして別の場所に保存します。誰かに送るときなどに,섬을 다른 곳에 파일로 저장합니다. 누군가에게 보낼 때 등,把岛屿另存为文件，例如发给别人,把島嶼另存為檔案，例如寄給別人
+Öppna en fil…,Öppna en fil…,Open a file…,Datei öffnen…,Ouvrir un fichier…,Abrir un archivo…,Abrir um arquivo…,Apri un file…,Otwórz plik…,Открыть файл…,Dosya aç…,ファイルを開く…,파일 열기…,打开文件…,開啟檔案…
+Öppna en ö från en fil,Öppna en ö från en fil,Open an island from a file,Eine Insel aus einer Datei öffnen,Ouvrir une île depuis un fichier,Abrir una isla desde un archivo,Abrir uma ilha de um arquivo,Apri un'isola da un file,Otwórz wyspę z pliku,Открыть остров из файла,Bir dosyadan ada aç,ファイルから島を開く,파일에서 섬 열기,从文件打开岛屿,從檔案開啟島嶼
+Om Skyholm,Om Skyholm,About Skyholm,Über Skyholm,À propos de Skyholm,Acerca de Skyholm,Sobre Skyholm,Informazioni su Skyholm,O Skyholm,О Skyholm,Skyholm hakkında,Skyholmについて,Skyholm 정보,关于 Skyholm,關於 Skyholm
+"Vem som gjort vad, och licenserna","Vem som gjort vad, och licenserna","Who made what, and the licences","Wer was gemacht hat, und die Lizenzen","Qui a fait quoi, et les licences","Quién hizo qué, y las licencias","Quem fez o quê, e as licenças","Chi ha fatto cosa, e le licenze","Kto co zrobił, i licencje","Кто что сделал, и лицензии","Kim ne yaptı, ve lisanslar",制作者とライセンス,"누가 무엇을 만들었는지, 그리고 라이선스",谁做了什么，以及许可证,誰做了什麼，以及授權條款
+Till titelskärmen,Till titelskärmen,To the title screen,Zum Titelbildschirm,Vers l'écran titre,A la pantalla de título,Para a tela de título,Alla schermata del titolo,Do ekranu tytułowego,На титульный экран,Başlık ekranına,タイトル画面へ,타이틀 화면으로,返回标题画面,回到標題畫面
+Ön sparas av sig själv,Ön sparas av sig själv,The island saves itself,Die Insel speichert sich selbst,L'île s'enregistre toute seule,La isla se guarda sola,A ilha se salva sozinha,L'isola si salva da sola,Wyspa zapisuje się sama,Остров сохраняется сам,Ada kendini kaydeder,島は自動で保存されます,섬은 자동으로 저장됩니다,岛屿会自动保存,島嶼會自動儲存
+Ljud,Ljud,Sound,Ton,Son,Sonido,Som,Suono,Dźwięk,Звук,Ses,サウンド,소리,声音,聲音
+Bild,Bild,Picture,Bild,Image,Imagen,Imagem,Immagine,Obraz,Изображение,Görüntü,画面,화면,画面,畫面
+Helskärm,Helskärm,Full screen,Vollbild,Plein écran,Pantalla completa,Tela cheia,Schermo intero,Pełny ekran,Полный экран,Tam ekran,フルスクリーン,전체 화면,全屏,全螢幕
+Fyll hela skärmen (F11),Fyll hela skärmen (F11),Fill the whole screen (F11),Den ganzen Bildschirm füllen (F11),Remplir tout l'écran (F11),Llenar toda la pantalla (F11),Preencher a tela inteira (F11),Riempi tutto lo schermo (F11),Wypełnij cały ekran (F11),Заполнить весь экран (F11),Tüm ekranı kapla (F11),画面全体に表示（F11）,화면 전체 채우기 (F11),铺满整个屏幕（F11）,填滿整個螢幕（F11）
+Snabbläge,Snabbläge,Fast mode,Schnellmodus,Mode rapide,Modo rápido,Modo rápido,Modalità veloce,Tryb szybki,Быстрый режим,Hızlı mod,高速モード,빠른 모드,快速模式,快速模式
+"Billigare kantutjämning, inget studsande ljus, mindre och skarpare solskuggor, grövre dimma och skärpedjup: ungefär 3 ms snabbare per bild. Slås på av sig själv när datorn inte hinner med, tills du väljer här","Billigare kantutjämning, inget studsande ljus, mindre och skarpare solskuggor, grövre dimma och skärpedjup: ungefär 3 ms snabbare per bild. Slås på av sig själv när datorn inte hinner med, tills du väljer här","Cheaper edge smoothing, no bounced light, smaller and sharper sun shadows, coarser mist and depth of field: about 3 ms faster a frame. Turns itself on when the computer cannot keep up, until you choose here","Billigere Kantenglättung, kein indirektes Licht, kleinere und schärfere Sonnenschatten, gröberer Nebel und Tiefenschärfe: etwa 3 ms schneller pro Bild. Schaltet sich selbst ein, wenn der Computer nicht mitkommt, bis du hier wählst","Lissage des bords moins coûteux, pas de lumière réfléchie, ombres du soleil plus petites et plus nettes, brume et profondeur de champ plus grossières : environ 3 ms de moins par image. S'active tout seul quand l'ordinateur ne suit pas, jusqu'à ce que tu choisisses ici","Suavizado de bordes más barato, sin luz rebotada, sombras del sol más pequeñas y nítidas, niebla y profundidad de campo más toscas: unos 3 ms más rápido por fotograma. Se activa solo cuando el ordenador no da abasto, hasta que elijas aquí","Suavização de bordas mais barata, sem luz refletida, sombras do sol menores e mais nítidas, névoa e profundidade de campo mais grosseiras: cerca de 3 ms mais rápido por quadro. Liga sozinho quando o computador não acompanha, até você escolher aqui","Antialiasing più economico, niente luce riflessa, ombre del sole più piccole e nitide, nebbia e profondità di campo più grossolane: circa 3 ms più veloce per fotogramma. Si attiva da sola quando il computer non regge, finché non scegli qui","Tańsze wygładzanie krawędzi, bez odbitego światła, mniejsze i ostrzejsze cienie słońca, grubsza mgła i głębia ostrości: około 3 ms szybciej na klatkę. Włącza się sam, gdy komputer nie nadąża, dopóki nie wybierzesz tutaj","Более дешёвое сглаживание, без отражённого света, меньшие и более резкие тени от солнца, более грубые туман и глубина резкости: примерно на 3 мс быстрее на кадр. Включается сам, когда компьютер не справляется, пока ты не выберешь здесь","Daha ucuz kenar yumuşatma, yansıyan ışık yok, daha küçük ve keskin güneş gölgeleri, daha kaba sis ve alan derinliği: kare başına yaklaşık 3 ms daha hızlı. Bilgisayar yetişemediğinde kendiliğinden açılır, sen burada seçene kadar",軽いアンチエイリアス、反射光なし、小さく鋭い太陽の影、粗い霧と被写界深度：1フレームあたり約3ms速くなります。ここで選ぶまでは、パソコンが追いつかないと自動でオンになります,"더 가벼운 안티에일리어싱, 반사광 없음, 더 작고 선명한 햇빛 그림자, 더 거친 안개와 피사계 심도: 프레임당 약 3ms 빨라집니다. 여기서 고르기 전까지는 컴퓨터가 따라가지 못하면 저절로 켜집니다",更省的抗锯齿、无反射光、更小更锐利的阳光阴影、更粗糙的雾与景深：每帧约快 3 毫秒。在你于此处选择之前，电脑跟不上时会自动开启,較省的反鋸齒、無反射光、較小較銳利的陽光陰影、較粗糙的霧與景深：每格約快 3 毫秒。在你於此處選擇之前，電腦跟不上時會自動開啟
+Mjuka bladkanter,Mjuka bladkanter,Soft leaf edges,Weiche Blattkanten,Bords de feuilles doux,Bordes de hoja suaves,Bordas de folha suaves,Bordi delle foglie morbidi,Miękkie krawędzie liści,Мягкие края листьев,Yumuşak yaprak kenarları,やわらかい葉の縁,부드러운 잎 가장자리,柔和叶缘,柔和葉緣
+"Jämnare kanter på löven. Kronorna blir då ljusare och plattare inuti, och en skog kostar ungefär 2 ms mer per bild. Gör ingenting i Snabbläge","Jämnare kanter på löven. Kronorna blir då ljusare och plattare inuti, och en skog kostar ungefär 2 ms mer per bild. Gör ingenting i Snabbläge","Smoother leaf edges. Crowns then look lighter and flatter inside, and a wood costs about 2 ms more a frame. Does nothing in Fast mode","Glattere Blattkanten. Kronen wirken dann innen heller und flacher, und ein Wald kostet etwa 2 ms mehr pro Bild. Wirkungslos im Schnellmodus","Bords de feuilles plus lisses. Les couronnes paraissent alors plus claires et plus plates à l'intérieur, et un bois coûte environ 2 ms de plus par image. Sans effet en mode rapide","Bordes de hoja más suaves. Las copas se ven entonces más claras y planas por dentro, y un bosque cuesta unos 2 ms más por fotograma. No hace nada en modo rápido","Bordas de folha mais suaves. As copas ficam mais claras e planas por dentro, e um bosque custa cerca de 2 ms a mais por quadro. Não faz nada no modo rápido","Bordi delle foglie più lisci. Le chiome sembrano allora più chiare e piatte all'interno, e un bosco costa circa 2 ms in più per fotogramma. Non fa nulla in modalità veloce","Gładsze krawędzie liści. Korony wyglądają wtedy jaśniej i płasko w środku, a las kosztuje około 2 ms więcej na klatkę. Nie działa w trybie szybkim","Более гладкие края листьев. Кроны тогда выглядят светлее и площе внутри, а лес стоит примерно на 2 мс больше на кадр. Не работает в быстром режиме","Daha düzgün yaprak kenarları. Taçlar içeride daha açık ve düz görünür, bir koru kare başına yaklaşık 2 ms daha pahalıya gelir. Hızlı modda etkisi yoktur",葉の縁がなめらかになります。樹冠の内側は明るく平たく見え、森では1フレームあたり約2ms重くなります。高速モードでは効果なし,"잎 가장자리가 더 매끄러워집니다. 수관 안쪽이 더 밝고 평평해 보이고, 숲은 프레임당 약 2ms 더 듭니다. 빠른 모드에서는 효과 없음",更平滑的叶子边缘。树冠内部会显得更亮更平，一片树林每帧约多耗 2 毫秒。快速模式下无效,更平滑的葉子邊緣。樹冠內部會顯得更亮更平，一片樹林每格約多耗 2 毫秒。快速模式下無效
+Visa bildfrekvens,Visa bildfrekvens,Show frame rate,Bildrate anzeigen,Afficher la fréquence d'images,Mostrar fotogramas por segundo,Mostrar taxa de quadros,Mostra frequenza fotogrammi,Pokaż liczbę klatek,Показывать частоту кадров,Kare hızını göster,フレームレートを表示,프레임 속도 표시,显示帧率,顯示影格率
+"Bilder per sekund och millisekunder per bild, nere till höger","Bilder per sekund och millisekunder per bild, nere till höger","Frames a second and milliseconds a frame, bottom right","Bilder pro Sekunde und Millisekunden pro Bild, unten rechts","Images par seconde et millisecondes par image, en bas à droite","Fotogramas por segundo y milisegundos por fotograma, abajo a la derecha","Quadros por segundo e milissegundos por quadro, no canto inferior direito","Fotogrammi al secondo e millisecondi per fotogramma, in basso a destra","Klatki na sekundę i milisekundy na klatkę, w prawym dolnym rogu","Кадры в секунду и миллисекунды на кадр, внизу справа","Saniyedeki kare ve kare başına milisaniye, sağ altta",毎秒フレーム数と1フレームのミリ秒を右下に表示,"초당 프레임과 프레임당 밀리초, 오른쪽 아래",每秒帧数与每帧毫秒数，显示在右下角,每秒影格數與每格毫秒數，顯示在右下角
+"Inställningarna sparas på datorn, inte i ön. Bilder och filmer som exporteras får alltid full kvalitet.","Inställningarna sparas på datorn, inte i ön. Bilder och filmer som exporteras får alltid full kvalitet.","Settings are kept on this computer, not in the island. Exported pictures and films always get full quality.","Einstellungen werden auf diesem Computer gespeichert, nicht in der Insel. Exportierte Bilder und Filme bekommen immer volle Qualität.","Les paramètres sont gardés sur cet ordinateur, pas dans l'île. Les images et films exportés ont toujours la qualité maximale.","Los ajustes se guardan en este ordenador, no en la isla. Las imágenes y películas exportadas siempre tienen calidad completa.","As configurações ficam neste computador, não na ilha. Imagens e filmes exportados sempre têm qualidade máxima.","Le impostazioni restano su questo computer, non nell'isola. Immagini e filmati esportati hanno sempre la qualità massima.","Ustawienia są zapisane na tym komputerze, nie w wyspie. Eksportowane obrazy i filmy zawsze mają pełną jakość.","Настройки хранятся на этом компьютере, а не в острове. Экспортированные изображения и фильмы всегда в полном качестве.","Ayarlar adada değil, bu bilgisayarda saklanır. Dışa aktarılan resimler ve filmler her zaman tam kalitededir.",設定は島ではなくこのパソコンに保存されます。書き出した画像と動画は常に最高画質です。,설정은 섬이 아니라 이 컴퓨터에 저장됩니다. 내보낸 이미지와 영상은 항상 최고 화질입니다.,设置保存在这台电脑上，而不是岛屿里。导出的图片和影片始终为最高画质。,設定儲存在這台電腦上，而不是島嶼裡。匯出的圖片和影片永遠是最高畫質。
+Klar,Klar,Done,Fertig,Terminé,Hecho,Pronto,Fatto,Gotowe,Готово,Tamam,完了,완료,完成,完成
+Version %s,Version %s,Version %s,Version %s,Version %s,Versión %s,Versão %s,Versione %s,Wersja %s,Версия %s,Sürüm %s,バージョン %s,버전 %s,版本 %s,版本 %s
+"Allt på ön, musiken och ljuden är skapat av programmet självt.","Allt på ön, musiken och ljuden är skapat av programmet självt.","Everything on the island, the music and the sounds are made by the program itself.","Alles auf der Insel, die Musik und die Klänge erzeugt das Programm selbst.","Tout sur l'île, la musique et les sons sont créés par le programme lui-même.","Todo en la isla, la música y los sonidos los crea el propio programa.","Tudo na ilha, a música e os sons são feitos pelo próprio programa.","Tutto sull'isola, la musica e i suoni li crea il programma stesso.","Wszystko na wyspie, muzykę i dźwięki tworzy sam program.","Всё на острове, музыку и звуки создаёт сама программа.","Adadaki her şeyi, müziği ve sesleri programın kendisi üretir.",島のすべて、音楽と効果音は、プログラム自身がつくっています。,"섬의 모든 것, 음악과 소리는 프로그램이 직접 만듭니다.",岛上的一切、音乐和声音都由程序自己生成。,島上的一切、音樂和聲音都由程式自己產生。
+"Typsnitt: IM FELL English av Igino Marini (iginomarini.com), SIL Open Font License 1.1.","Typsnitt: IM FELL English av Igino Marini (iginomarini.com), SIL Open Font License 1.1.","Typeface: IM FELL English by Igino Marini (iginomarini.com), SIL Open Font License 1.1.","Schrift: IM FELL English von Igino Marini (iginomarini.com), SIL Open Font License 1.1.","Police : IM FELL English par Igino Marini (iginomarini.com), SIL Open Font License 1.1.","Tipografía: IM FELL English de Igino Marini (iginomarini.com), SIL Open Font License 1.1.","Fonte: IM FELL English de Igino Marini (iginomarini.com), SIL Open Font License 1.1.","Carattere: IM FELL English di Igino Marini (iginomarini.com), SIL Open Font License 1.1.","Krój pisma: IM FELL English autorstwa Igino Mariniego (iginomarini.com), SIL Open Font License 1.1.","Шрифт: IM FELL English, автор Igino Marini (iginomarini.com), SIL Open Font License 1.1.","Yazı tipi: Igino Marini'den IM FELL English (iginomarini.com), SIL Open Font License 1.1.",書体：IM FELL English（Igino Marini、iginomarini.com）、SIL Open Font License 1.1。,"서체: IM FELL English, Igino Marini (iginomarini.com), SIL Open Font License 1.1.",字体：IM FELL English，作者 Igino Marini（iginomarini.com），SIL Open Font License 1.1。,字型：IM FELL English，作者 Igino Marini（iginomarini.com），SIL Open Font License 1.1。
+"Barkens strukturer: Quaternius (quaternius.com), CC0.","Barkens strukturer: Quaternius (quaternius.com), CC0.","Bark textures: Quaternius (quaternius.com), CC0.","Rindentexturen: Quaternius (quaternius.com), CC0.","Textures d'écorce : Quaternius (quaternius.com), CC0.","Texturas de corteza: Quaternius (quaternius.com), CC0.","Texturas de casca: Quaternius (quaternius.com), CC0.","Texture della corteccia: Quaternius (quaternius.com), CC0.","Tekstury kory: Quaternius (quaternius.com), CC0.","Текстуры коры: Quaternius (quaternius.com), CC0.","Ağaç kabuğu dokuları: Quaternius (quaternius.com), CC0.",樹皮テクスチャ：Quaternius（quaternius.com）、CC0。,"나무껍질 텍스처: Quaternius (quaternius.com), CC0.",树皮纹理：Quaternius（quaternius.com），CC0。,樹皮材質：Quaternius（quaternius.com），CC0。
+"Byggt med Godot Engine (godotengine.org), MIT-licens:","Byggt med Godot Engine (godotengine.org), MIT-licens:","Made with Godot Engine (godotengine.org), MIT licence:","Erstellt mit Godot Engine (godotengine.org), MIT-Lizenz:","Fait avec Godot Engine (godotengine.org), licence MIT :","Hecho con Godot Engine (godotengine.org), licencia MIT:","Feito com Godot Engine (godotengine.org), licença MIT:","Realizzato con Godot Engine (godotengine.org), licenza MIT:","Stworzone w Godot Engine (godotengine.org), licencja MIT:","Сделано на Godot Engine (godotengine.org), лицензия MIT:","Godot Engine ile yapıldı (godotengine.org), MIT lisansı:",Godot Engine（godotengine.org）で制作、MITライセンス：,"Godot Engine (godotengine.org)으로 제작, MIT 라이선스:",使用 Godot Engine（godotengine.org）制作，MIT 许可证：,使用 Godot Engine（godotengine.org）製作，MIT 授權：
+Stäng,Stäng,Close,Schließen,Fermer,Cerrar,Fechar,Chiudi,Zamknij,Закрыть,Kapat,閉じる,닫기,关闭,關閉
+Stäng ,Stäng ,Close,Schließen,Fermer,Cerrar,Fechar,Chiudi,Zamknij,Закрыть,Kapat,閉じる,닫기,关闭,關閉
+Öarna sparas av sig själva medan du bygger.,Öarna sparas av sig själva medan du bygger.,Islands save themselves while you build.,"Inseln speichern sich selbst, während du baust.",Les îles s'enregistrent pendant que tu construis.,Las islas se guardan solas mientras construyes.,As ilhas se salvam enquanto você constrói.,Le isole si salvano da sole mentre costruisci.,"Wyspy zapisują się same, gdy budujesz.","Острова сохраняются сами, пока ты строишь.",Sen kurarken adalar kendini kaydeder.,島はつくっている間に自動で保存されます。,짓는 동안 섬은 자동으로 저장됩니다.,建造时岛屿会自动保存。,建造時島嶼會自動儲存。
 "+
 Ny ö","+
 Ny ö","+
-New island"
-Öppna,Öppna,Open
-"Byt namn, kopiera eller ta bort","Byt namn, kopiera eller ta bort","Rename, copy or remove"
-Byt namn,Byt namn,Rename
-Gör en kopia,Gör en kopia,Make a copy
-Ta bort,Ta bort,Remove
-Vad ska ön heta?,Vad ska ön heta?,What should the island be called?
-%s kopia,%s kopia,%s copy
-Ta bort %s? Den läggs i papperskorgen.,Ta bort %s? Den läggs i papperskorgen.,Remove %s? It goes to the recycle bin.
-Kunde inte öppna (%s),Kunde inte öppna (%s),Could not open (%s)
-Avbryt,Avbryt,Cancel
-Ön laddas ner som %s,Ön laddas ner som %s,The island downloads as %s
-Sparad: %s,Sparad: %s,Saved: %s
-Ön öppnades,Ön öppnades,The island opened
-Öppnade %s,Öppnade %s,Opened %s
-Ö,Ö,Island
-Standard,Standard,Standard
-Miniatyr,Miniatyr,Miniature
-Ovanifrån,Ovanifrån,From above
-Låg vinkel,Låg vinkel,Low angle
-Underifrån,Underifrån,From below
-Närbild,Närbild,Close-up
-Vidvinkel,Vidvinkel,Wide angle
-Teleobjektiv,Teleobjektiv,Telephoto
-Lövträd,Lövträd,Leafy tree
-Gran,Gran,Spruce
-Höstträd,Höstträd,Autumn tree
-Torrträd,Torrträd,Dead tree
-Sagoträd,Sagoträd,Fairy tree
-Buske,Buske,Bush
-Blombuske,Blombuske,Flowering bush
-Ormbunke,Ormbunke,Fern
-Högt gräs,Högt gräs,Tall grass
-Blommor,Blommor,Flowers
-Klöver,Klöver,Clover
-Svamp,Svamp,Mushroom
-Stenblock,Stenblock,Boulder
-Småsten,Småsten,Pebbles
-Trampstenar,Trampstenar,Stepping stones
-Berg,Berg,Rock
-Stock,Stock,Log
-Stubbe,Stubbe,Stump
-Eldstad,Eldstad,Fire pit
-Fackla,Fackla,Torch
-Stearinljus,Stearinljus,Candles
-Lykta,Lykta,Lantern
-Tält,Tält,Tent
-Ryggsäck,Ryggsäck,Backpack
-Koffert,Koffert,Chest
-Gryta,Gryta,Pot
-Picknickfilt,Picknickfilt,Picnic blanket
-Spade,Spade,Spade
-Hacka,Hacka,Pickaxe
-Yxa,Yxa,Axe
-Huggkubbe,Huggkubbe,Chopping block
-Flaskor,Flaskor,Bottles
-Böcker,Böcker,Books
-Korg,Korg,Basket
-Tunna,Tunna,Barrel
-Vedtrave,Vedtrave,Woodpile
-Rund vedtrave,Rund vedtrave,Round woodpile
-Skylt,Skylt,Signpost
-Vass,Vass,Reeds
-Näckros,Näckros,Water lily
-Storlek,Storlek,Size
-"Hur stora stenarna är, tvärs över","Hur stora stenarna är, tvärs över","How big the stones are, across"
-Variation,Variation,Variation
-Hur mycket de skiljer sig i storlek,Hur mycket de skiljer sig i storlek,How much they differ in size
-Kantighet,Kantighet,Angularity
-"Nötta och runda, eller huggna med skarpa kanter","Nötta och runda, eller huggna med skarpa kanter","Worn and round, or hewn with sharp edges"
-Platthet,Platthet,Flatness
-"Lika höga som breda, eller flata hällar","Lika höga som breda, eller flata hällar","As tall as they are wide, or flat slabs"
-Avlånghet,Avlånghet,Length
-"Runda, eller dubbelt så långa som breda","Runda, eller dubbelt så långa som breda","Round, or twice as long as wide"
-Mossa,Mossa,Moss
-Hur mycket mossa; mer nära vatten och under träd,Hur mycket mossa; mer nära vatten och under träd,How much moss; more near water and under trees
-Textur,Textur,Texture
-"Sprickor, gropar och kantlinjer i stenen","Sprickor, gropar och kantlinjer i stenen","Cracks, pits and edge lines in the stone"
-Relief,Relief,Relief
-Hur djupt sprickor och gropar syns i ljuset,Hur djupt sprickor och gropar syns i ljuset,How deep cracks and pits show in the light
-Höjd,Höjd,Height
-Hur högt trädet är,Hur högt trädet är,How tall the tree is
-Hur mycket träden skiljer sig i höjd,Hur mycket träden skiljer sig i höjd,How much the trees differ in height
-Stam,Stam,Trunk
-Stammens tjocklek vid roten,Stammens tjocklek vid roten,How thick the trunk is at its foot
-Krokighet,Krokighet,Crookedness
-"Raka stammar och grenar, eller vridna och knotiga","Raka stammar och grenar, eller vridna och knotiga","Straight trunks and branches, or twisted and gnarled"
-Grenar,Grenar,Branches
-Hur många huvudgrenar som går ut från stammen,Hur många huvudgrenar som går ut från stammen,How many main branches leave the trunk
-Förgrening,Förgrening,Forking
-Hur många led grenarna delar sig i,Hur många led grenarna delar sig i,How many times the branches divide
-Grenlängd,Grenlängd,Branch length
-Hur långa grenarna är,Hur långa grenarna är,How long the branches are
-Grenvinkel,Grenvinkel,Branch angle
-Vinkeln grenarna växer ut i från stammen,Vinkeln grenarna växer ut i från stammen,The angle branches grow out from the trunk at
-Kronform,Kronform,Crown shape
-"Spetsig som en gran, rund, eller bred som ett paraply","Spetsig som en gran, rund, eller bred som ett paraply","Pointed like a spruce, round, or wide like an umbrella"
-Stambas,Stambas,Clear trunk
-Hur högt upp de första grenarna sitter,Hur högt upp de första grenarna sitter,How high up the first branches are
-Lövmängd,Lövmängd,Foliage
-Hur tät kronan är; noll ger ett kalt träd,Hur tät kronan är; noll ger ett kalt träd,How dense the crown is; zero gives a bare tree
-Lövstorlek,Lövstorlek,Leaf size
-Hur stora lövklungorna är,Hur stora lövklungorna är,How big the leaf clusters are
-Frukt,Frukt,Fruit
-"Äpplen, bär eller blom i kronan","Äpplen, bär eller blom i kronan","Apples, berries or blossom in the crown"
-Fruktstorlek,Fruktstorlek,Fruit size
-Hur stora frukterna är,Hur stora frukterna är,How big the fruit is
-Mossa på grenarnas ovansida och runt foten; mycket mossa kryper fläckvis upp längs stammen till första förgreningen,Mossa på grenarnas ovansida och runt foten; mycket mossa kryper fläckvis upp längs stammen till första förgreningen,Moss on top of the branches and round the foot; a lot of moss creeps in patches up the trunk to the first fork
-Struktur,Struktur,Structure
-Hur tydligt barkens ådring och knutor syns,Hur tydligt barkens ådring och knutor syns,How clearly the bark's grain and knots show
-Hur djupt barken syns i ljuset,Hur djupt barken syns i ljuset,How deep the bark shows in the light
-Hur hög granen är,Hur hög granen är,How tall the spruce is
-Hur mycket granarna skiljer sig i höjd,Hur mycket granarna skiljer sig i höjd,How much the spruces differ in height
-Stammens tjocklek,Stammens tjocklek,How thick the trunk is
-Våningar,Våningar,Tiers
-Hur många grenvåningar granen har,Hur många grenvåningar granen har,How many tiers of branches the spruce has
-Bredd,Bredd,Width
-Hur breda våningarna är,Hur breda våningarna är,How wide the tiers are
-Hängning,Hängning,Droop
-Hur mycket grenarna hänger,Hur mycket grenarna hänger,How much the branches droop
-"Spetsig kon, eller rundare topp","Spetsig kon, eller rundare topp","A pointed cone, or a rounder top"
-Hur högt upp de nedersta grenarna sitter,Hur högt upp de nedersta grenarna sitter,How high up the lowest branches are
-Fransighet,Fransighet,Fringe
-"Släta kanter, eller fransiga och taggiga","Släta kanter, eller fransiga och taggiga","Smooth edges, or fringed and spiky"
-Rak eller lite krokig stam,Rak eller lite krokig stam,A straight or slightly crooked trunk
-Hur hög busken är,Hur hög busken är,How tall the bush is
-Hur mycket buskarna skiljer sig i höjd,Hur mycket buskarna skiljer sig i höjd,How much the bushes differ in height
-Raka eller knotiga grenar,Raka eller knotiga grenar,Straight or gnarled branches
-Hur många grenar som växer upp ur roten,Hur många grenar som växer upp ur roten,How many branches grow up from the root
-Upprätt eller utbredd,Upprätt eller utbredd,Upright or spreading
-Hur tät busken är,Hur tät busken är,How dense the bush is
-Blom/bär,Blom/bär,Blossom/berries
-Blommor eller bär på busken,Blommor eller bär på busken,Flowers or berries on the bush
-Hur stora blommorna eller bären är,Hur stora blommorna eller bären är,How big the flowers or berries are
-Hur hög ormbunken är,Hur hög ormbunken är,How tall the fern is
-Blad,Blad,Fronds
-Hur många blad som växer ur mitten,Hur många blad som växer ur mitten,How many fronds grow from the middle
-Böjning,Böjning,Bend
-Hur mycket bladen böjer sig ner,Hur mycket bladen böjer sig ner,How much the fronds bend down
-Hur breda bladen är,Hur breda bladen är,How wide the fronds are
-Hur höga blommorna är,Hur höga blommorna är,How tall the flowers are
-Hur mycket de skiljer sig i höjd,Hur mycket de skiljer sig i höjd,How much they differ in height
-Stjälkar,Stjälkar,Stems
-Hur många blommor i varje tuva,Hur många blommor i varje tuva,How many flowers in each tuft
-Kronblad,Kronblad,Petals
-Hur många kronblad varje blomma har,Hur många kronblad varje blomma har,How many petals each flower has
-Blomstorlek,Blomstorlek,Flower size
-Hur stora blommorna är,Hur stora blommorna är,How big the flowers are
-Kupning,Kupning,Cupping
-"Platta som en prästkrage, eller kupade som en tulpan","Platta som en prästkrage, eller kupade som en tulpan","Flat like a daisy, or cupped like a tulip"
-Hur stor varje klövertuva är,Hur stor varje klövertuva är,How big each clover tuft is
-Hur mycket tuvorna skiljer sig,Hur mycket tuvorna skiljer sig,How much the tufts differ
-Täthet,Täthet,Density
-Hur många blad i en tuva,Hur många blad i en tuva,How many leaves in a tuft
-Hur många blomhuvuden,Hur många blomhuvuden,How many flower heads
-Hur höga svamparna är,Hur höga svamparna är,How tall the mushrooms are
-Antal,Antal,Count
-Hur många svampar i varje klunga,Hur många svampar i varje klunga,How many mushrooms in each cluster
-Hattbredd,Hattbredd,Cap width
-Hur breda hattarna är,Hur breda hattarna är,How wide the caps are
-Hattform,Hattform,Cap shape
-"Platt, välvd eller klockformad hatt","Platt, välvd eller klockformad hatt","A flat, domed or bell-shaped cap"
-Prickar,Prickar,Spots
-"Vita prickar på hatten, som en flugsvamp","Vita prickar på hatten, som en flugsvamp","White spots on the cap, like a fly agaric"
-Hur högt gräset är,Hur högt gräset är,How tall the grass is
-Hur mycket tuvorna skiljer sig i höjd,Hur mycket tuvorna skiljer sig i höjd,How much the tufts differ in height
-Strån,Strån,Blades
-Hur många strån i varje tuva,Hur många strån i varje tuva,How many blades in each tuft
-"Raka strån, eller böjda som i vind","Raka strån, eller böjda som i vind","Straight blades, or bent as in wind"
-Hur breda strånа är,Hur breda strånа är,How wide the blades are
-Hur breda stråna är,Hur breda stråna är,How wide the blades are
-Spridning,Spridning,Spread
-"Tät tuva, eller utspridd","Tät tuva, eller utspridd","A tight tuft, or spread out"
-Vippor,Vippor,Seed heads
-Fröställningar ovanför stråna,Fröställningar ovanför stråna,Seed heads above the blades
-Gräsfärg,Gräsfärg,Grass colour
-Hur mycket gräset tar efter gräsmattan; noll ger den egna färgen,Hur mycket gräset tar efter gräsmattan; noll ger den egna färgen,How much it takes after the lawn; zero keeps its own colour
-Hur stor saken är,Hur stor saken är,How big the thing is
-Ljusstyrka,Ljusstyrka,Brightness
-Hur starkt det lyser,Hur starkt det lyser,How brightly it shines
-Hur stor den är,Hur stor den är,How big it is
-Tjocklek,Tjocklek,Thickness
-Hur grov den är,Hur grov den är,How thick it is
-Hur mossig den är,Hur mossig den är,How mossy it is
-Svampar,Svampar,Fungi
-Tickor som växer på den,Tickor som växer på den,Bracket fungi growing on it
-Ljus och eld,Ljus och eld,Light and fire
-Läger,Läger,Camp
-Ved och verktyg,Ved och verktyg,Wood and tools
-Smått,Smått,Small things
-Färg,Färg,Colour
-Färg 2,Färg 2,Colour 2
-Trä,Trä,Wood
-Löv,Löv,Leaves
-Barr,Barr,Needles
-Mitt,Mitt,Centre
-Blomma,Blomma,Flower
-Hatt,Hatt,Cap
-Fot,Fot,Stem
-Strå,Strå,Blade
-Vippa,Vippa,Seed head
-Träd,Träd,Trees
-Buskar,Buskar,Bushes
-Stenar,Stenar,Stones
-Död ved,Död ved,Dead wood
-Vid vattnet,Vid vattnet,By the water
-Gräs,Gräs,Grass
-Måla gräs,Måla gräs,Paint grass
-Plattor,Plattor,Paving
-Lagda stenplattor,Lagda stenplattor,Laid paving stones
-Lösa stenar i olika storlekar,Lösa stenar i olika storlekar,Loose stones of all sizes
-Sand,Sand,Sand
-Måla sand,Måla sand,Paint sand
-Måla mossa,Måla mossa,Paint moss
-Jord,Jord,Soil
-Måla jord,Måla jord,Paint soil
-Meny,Meny,Menu
-"Mina öar, inställningar och mer (Esc)","Mina öar, inställningar och mer (Esc)","My islands, settings and more (Esc)"
-Ångra,Ångra,Undo
-Gör om,Gör om,Redo
-Göm panelen (Tab),Göm panelen (Tab),Hide the panel (Tab)
-Mark,Mark,Ground
-Växter,Växter,Plants
-Ruiner,Ruiner,Ruins
-Prylar,Prylar,Things
-Väder,Väder,Weather
-Ljus,Ljus,Light
-Kamera,Kamera,Camera
-Export,Export,Export
-Verktyg  ›,Verktyg  ›,Tools  ›
-Visa panelen (Tab),Visa panelen (Tab),Show the panel (Tab)
-Forma,Forma,Shape
-Höj,Höj,Raise
-Höj marken (Shift: sänk),Höj marken (Shift: sänk),Raise the ground (Shift: lower)
-Sänk,Sänk,Lower
-Sänk marken (Shift: höj),Sänk marken (Shift: höj),Lower the ground (Shift: raise)
-Jämna,Jämna,Smooth
-Jämna ut gropar och toppar,Jämna ut gropar och toppar,Smooth out hollows and bumps
-Platta,Platta,Flatten
-Platta till på höjden där du börjar dra,Platta till på höjden där du börjar dra,Flatten to the height where you start
-Rita land,Rita land,Draw land
-Dra ut ön i luften (Shift: sudda),Dra ut ön i luften (Shift: sudda),Draw the island out into the air (Shift: erase)
-Sudda land,Sudda land,Erase land
-Ta bort land (Shift: rita),Ta bort land (Shift: rita),Remove land (Shift: draw)
-Undersida,Undersida,Underside
-Sudda under,Sudda under,Carve under
-"Sudda bort öns undersida nedifrån, upp till det ljusa berget under jorden. Fungerar bäst med kameran under ön (Shift: bygg på igen)","Sudda bort öns undersida nedifrån, upp till det ljusa berget under jorden. Fungerar bäst med kameran under ön (Shift: bygg på igen)","Carve away the island's underside from below, up to the pale rock under the soil. Works best with the camera under the island (Shift: build it back)"
-Rötter,Rötter,Roots
-"Rita rötter: på marken kryper de över gräs, sten och golv och tippar över kanten; på undersidan och klippan hänger de ner. Reglagen nedanför (Shift: sudda rötter)","Rita rötter: på marken kryper de över gräs, sten och golv och tippar över kanten; på undersidan och klippan hänger de ner. Reglagen nedanför (Shift: sudda rötter)","Draw roots: on the ground they crawl over grass, stone and floors and tip over the edge; on the underside and the cliff they hang down. Dials below (Shift: erase roots)"
-Sudda rötter,Sudda rötter,Erase roots
-Sudda bort delar av rötterna som penseln drar över; det som växer vidare därifrån försvinner också,Sudda bort delar av rötterna som penseln drar över; det som växer vidare därifrån försvinner också,Erase the parts of roots the brush passes over; whatever grows on from there goes too
-Vatten,Vatten,Water
-Gräv en damm eller bäck. Når vattnet kanten blir det vattenfall (Shift: torka),Gräv en damm eller bäck. Når vattnet kanten blir det vattenfall (Shift: torka),Dig a pond or a stream. Water that reaches the edge becomes a waterfall (Shift: dry)
-Torka,Torka,Dry
-Ta bort vatten och fyll igen gropen (Shift: vatten),Ta bort vatten och fyll igen gropen (Shift: vatten),Take the water away and fill the hollow (Shift: water)
-Måla,Måla,Paint
-Pensel,Pensel,Brush
-Styrka,Styrka,Strength
-Hur tätt det som målas ut står,Hur tätt det som målas ut står,How close together what is painted stands
-Klungor,Klungor,Clumps
-"Jämnt utspritt, eller samlat i grupper; småsten samlas kring stenblockens fot","Jämnt utspritt, eller samlat i grupper; småsten samlas kring stenblockens fot","Evenly spread, or gathered in groups; pebbles gather round the boulders"
-Vänster: verktyg   Shift: omvänt   Höger: rotera   Mitten: panorera   Hjul: zooma   [ ]: storlek   Q E: vrid   Tab: göm panelen,Vänster: verktyg   Shift: omvänt   Höger: rotera   Mitten: panorera   Hjul: zooma   [ ]: storlek   Q E: vrid   Tab: göm panelen,Left: tool   Shift: reverse   Right: orbit   Middle: pan   Wheel: zoom   [ ]: size   Q E: turn   Tab: hide panel
-Ta bort allt under penseln,Ta bort allt under penseln,Remove everything under the brush
-Verktyg,Verktyg,Tools
-Ta bort saker,Ta bort saker,Remove things
-. Ändrar också det senast målade,. Ändrar också det senast målade,. Also changes what was painted last
-Grundstil,Grundstil,Default style
-Himmel,Himmel,Sky
-Tid,Tid,Time
-Måne,Måne,Moon
-Moln,Moln,Clouds
-Dimma,Dimma,Mist
-Regn,Regn,Rain
-Snö,Snö,Snow
-Liv,Liv,Life
-Vind,Vind,Wind
-Eldflugor,Eldflugor,Fireflies
-Låt tiden gå,Låt tiden gå,Let time pass
-"Ett dygn tar fyra minuter, och månen går genom sina faser på åtta dygn","Ett dygn tar fyra minuter, och månen går genom sina faser på åtta dygn","A day takes four minutes, and the moon goes through its phases in eight days"
-Färgton,Färgton,Tint
-Horisont,Horisont,Horizon
-Under,Under,Below
-Sol,Sol,Sun
-Vit lämnar dygnets färg som den är,Vit lämnar dygnets färg som den är,White leaves the day's colour as it is
-Omgivning,Omgivning,Ambient
-Exponering,Exponering,Exposure
-Återställ ljuset,Återställ ljuset,Reset the light
-Lins,Lins,Lens
-Brännvidd,Brännvidd,Focal length
-Fokus,Fokus,Focus
-Bländare,Bländare,Aperture
-"Färdiga kameravyer med vinkel, höjd, zoom och lins. Standard är startvyn","Färdiga kameravyer med vinkel, höjd, zoom och lins. Standard är startvyn","Ready camera views with angle, height, zoom and lens. Standard is the starting view"
-Kameravy,Kameravy,Camera view
-Zoom,Zoom,Zoom
-Vinkel,Vinkel,Angle
-Återställ kameran,Återställ kameran,Reset the camera
-"Tillbaka till den valda kameravyn, eller till Standard om ingen är vald. Rotationen ändras inte","Tillbaka till den valda kameravyn, eller till Standard om ingen är vald. Rotationen ändras inte","Back to the chosen camera view, or to Standard if none is chosen. The rotation is left as it is"
-Rotation,Rotation,Rotation
-Fart,Fart,Speed
-Motsols,Motsols,Anticlockwise
-Medsols,Medsols,Clockwise
-"Vilket håll kameran går runt ön, sett uppifrån","Vilket håll kameran går runt ön, sett uppifrån","Which way the camera circles the island, seen from above"
-Fartens våg: dra punkterna för att forma den,Fartens våg: dra punkterna för att forma den,The speed's wave: drag the points to shape it
-Höjdvåg,Höjdvåg,Height wave
-Kamerans väg upp och ner: dra punkterna för att forma den,Kamerans väg upp och ner: dra punkterna för att forma den,The camera's wave up and down: drag the points to shape it
-Glöd,Glöd,Glow
-Hur mycket ljusa ytor glöder,Hur mycket ljusa ytor glöder,How much bright surfaces glow
-Bloom,Bloom,Bloom
-"Låter hela bilden blöda lite ljus, inte bara det starkaste","Låter hela bilden blöda lite ljus, inte bara det starkaste","Lets the whole picture bleed a little light, not just the brightest"
-Tröskel,Tröskel,Threshold
-Hur ljust något måste vara för att glöda,Hur ljust något måste vara för att glöda,How bright something must be to glow
-Ljusstrålar,Ljusstrålar,Light rays
-Strålar,Strålar,Rays
-Solstrålar som strömmar ut från solen när den syns i bild,Solstrålar som strömmar ut från solen när den syns i bild,Sunbeams streaming from the sun when it is in view
-Längd,Längd,Length
-Hur långt strålarna når från solen,Hur långt strålarna når från solen,How far the rays reach from the sun
-Volymljus,Volymljus,Volumetric light
-"Ett dis i luften som solen lyser upp, så att ljuset faller i skaft mellan träd och murar","Ett dis i luften som solen lyser upp, så att ljuset faller i skaft mellan träd och murar","A haze in the air that the sun lights up, so light falls in shafts between trees and walls"
-Ljus i dis,Ljus i dis,Light in haze
-Hur starkt solen och månen lyser upp diset,Hur starkt solen och månen lyser upp diset,How brightly the sun and moon light the haze
-Kontrast,Kontrast,Contrast
-Ljushet,Ljushet,Brightness
-Mättnad,Mättnad,Saturation
-Mer eller mindre färg; dygnet ändrar den också,Mer eller mindre färg; dygnet ändrar den också,More or less colour; the time of day changes it too
-Temperatur,Temperatur,Temperature
-"Kallare åt vänster, varmare åt höger","Kallare åt vänster, varmare åt höger","Cooler to the left, warmer to the right"
-"Grönare åt vänster, mer magenta åt höger","Grönare åt vänster, mer magenta åt höger","Greener to the left, more magenta to the right"
-Skuggor,Skuggor,Shadows
-Högdagrar,Högdagrar,Highlights
-En färgton i ,En färgton i ,A tint in the 
-; vit lämnar dem som de är,; vit lämnar dem som de är,; white leaves them as they are
-Lins och film,Lins och film,Lens and film
-Vinjett,Vinjett,Vignette
-Mörkare hörn,Mörkare hörn,Darker corners
-Filmkorn,Filmkorn,Film grain
-Korn som på film,Korn som på film,Grain as on film
-Färgfransar,Färgfransar,Colour fringes
-"Färgerna glider isär ut mot hörnen, som i en enkel lins","Färgerna glider isär ut mot hörnen, som i en enkel lins","Colours drift apart toward the corners, as in a simple lens"
-Skärpa,Skärpa,Sharpness
-Skärper kanterna,Skärper kanterna,Sharpens the edges
-Hörnskugga,Hörnskugga,Ambient occlusion
-Skuggan i vrår och där saker möter marken,Skuggan i vrår och där saker möter marken,The shade in corners and where things meet the ground
-Återställ effekterna,Återställ effekterna,Reset the effects
-"Skalar hela rotsystemet: längd, bredd och tjocklek tillsammans, så formen blir densamma","Skalar hela rotsystemet: längd, bredd och tjocklek tillsammans, så formen blir densamma","Scales the whole root system: length, width and thickness together, so the shape stays the same"
-Hur långt rötterna når,Hur långt rötterna når,How far the roots reach
-Hur brett de breder ut sig,Hur brett de breder ut sig,How wide they spread
-Hur grova de är,Hur grova de är,How thick they are
-"Hur tätt rötterna söker sig fram: glest ger få långa rötter, tätt ett fint nät","Hur tätt rötterna söker sig fram: glest ger få långa rötter, tätt ett fint nät","How densely the roots seek their way: sparse gives a few long roots, dense a fine net"
-Högst så många grenar ur varje klyka; 1 ger ogrenade rötter,Högst så många grenar ur varje klyka; 1 ger ogrenade rötter,At most this many branches from each fork; 1 gives unbranched roots
-Mellanrum,Mellanrum,Spacing
-Minsta sträcka längs en rot mellan två klykor,Minsta sträcka längs en rot mellan två klykor,The least distance along a root between two forks
-Vinkeln som en ny gren lämnar sin rot i,Vinkeln som en ny gren lämnar sin rot i,The angle a new branch leaves its root at
-Djup,Djup,Depth
-"Hur många gånger en rot får dela sig, led efter led","Hur många gånger en rot får dela sig, led efter led","How many times a root may divide, step after step"
-Slingring,Slingring,Winding
-"Raka, eller slingrande som ormar","Raka, eller slingrande som ormar","Straight, or winding like snakes"
-Klättra,Klättra,Climb
-"Hur gärna rötterna klättrar över murar, pelare och stenar i stället för att gå runt dem","Hur gärna rötterna klättrar över murar, pelare och stenar i stället för att gå runt dem","How readily the roots climb over walls, pillars and stones instead of going round them"
-Tyngd,Tyngd,Weight
-"Hängande rötter: rakt ner, eller ut åt sidan. På marken: hur långt de faller över kanten","Hängande rötter: rakt ner, eller ut åt sidan. På marken: hur långt de faller över kanten","Hanging roots: straight down, or out to the side. On the ground: how far they fall over the edge"
-"Slät målad färg, eller full barktextur","Slät målad färg, eller full barktextur","Smooth painted colour, or full bark texture"
-"Mossa ovanpå rötterna, samma som på stenarna","Mossa ovanpå rötterna, samma som på stenarna","Moss on top of the roots, as on the stones"
-Hur tydligt åsar och fåror syns,Hur tydligt åsar och fåror syns,How clearly ridges and furrows show
-Hur djupt fårorna syns i ljuset,Hur djupt fårorna syns i ljuset,How deep the furrows show in the light
-. Ändrar också de senast ritade rötterna,. Ändrar också de senast ritade rötterna,. Also changes the roots drawn last
-Rötternas färg,Rötternas färg,The roots' colour
-Stiliserat,Stiliserat,Stylised
-"Tillbaka till grundstilen: grova, mjuka och få grenar","Tillbaka till grundstilen: grova, mjuka och få grenar","Back to the default style: thick, smooth and few branches"
-Upplösning och längd,Upplösning och längd,Size and length
-Exportera,Exportera,Export
-Spara en stillbild utan panelen,Spara en stillbild utan panelen,Save a still picture without the panel
-Bilden laddas ner: ,Bilden laddas ner: ,The picture downloads: 
-Bilden sparades: ,Bilden sparades: ,Picture saved: 
-Film,Film,Film
-"Spela in kamerans rotation och höjdvåg i ett eget fönster, så lång som Längd","Spela in kamerans rotation och höjdvåg i ett eget fönster, så lång som Längd","Record the camera's rotation and height wave in a window of its own, as long as Length"
-Filmen spelas in i ett eget fönster: ,Filmen spelas in i ett eget fönster: ,The film records in a window of its own: 
-Bakgrund,Bakgrund,Wallpaper
-"En sömlös loop: ett helt varv runt ön med hela vågor, eller en höjdvåg om kameran står still","En sömlös loop: ett helt varv runt ön med hela vågor, eller en höjdvåg om kameran står still","A seamless loop: one full turn round the island with whole waves, or a height wave if the camera stands still"
-Loopen spelas in: ,Loopen spelas in: ,The loop records: 
-. Lägg den i Lively Wallpaper som bakgrund.,. Lägg den i Lively Wallpaper som bakgrund.,. Use it as a background in Lively Wallpaper.
-"Filmer spelas in i ett eget fönster, ungefär fem gånger långsammare än filmen är lång. Bakgrunden blir en loop för Lively Wallpaper (gratis) eller Wallpaper Engine.","Filmer spelas in i ett eget fönster, ungefär fem gånger långsammare än filmen är lång. Bakgrunden blir en loop för Lively Wallpaper (gratis) eller Wallpaper Engine.","Films record in a window of their own, about five times slower than the film is long. The wallpaper is a loop for Lively Wallpaper (free) or Wallpaper Engine."
-Bilden laddas ner av webbläsaren. Filmer och bakgrunder finns i versionerna för Windows och Linux.,Bilden laddas ner av webbläsaren. Filmer och bakgrunder finns i versionerna för Windows och Linux.,The browser downloads the picture. Films and wallpapers are in the Windows and Linux versions.
-Sinus,Sinus,Sine
-Tillbaka till en ren sinusvåg,Tillbaka till en ren sinusvåg,Back to a plain sine wave
-%d bilder/s  ·  %.1f ms,%d bilder/s  ·  %.1f ms,%d fps  ·  %.1f ms
-Bygg,Bygg,Build
-Mur,Mur,Wall
-Dra en mur längs marken; börja eller sluta vid en annan bit så hänger de ihop,Dra en mur längs marken; börja eller sluta vid en annan bit så hänger de ihop,Draw a wall along the ground; start or end at another piece and they join
-Pelare,Pelare,Pillar
-Klicka för en pelare,Klicka för en pelare,Click for a pillar
-Valv,Valv,Arch
-Dra från den ena foten till den andra. Längs en mur blir valvet en öppning i muren,Dra från den ena foten till den andra. Längs en mur blir valvet en öppning i muren,Drag from one foot to the other. Along a wall the arch becomes an opening in it
-Trappa,Trappa,Stairs
-Dra från nedersta steget uppåt,Dra från nedersta steget uppåt,Drag from the bottom step up
-Golv,Golv,Floor
-"Måla stengolv på marken, eller mer av en våning du börjar på","Måla stengolv på marken, eller mer av en våning du börjar på","Paint stone floor on the ground, or more of a storey you start on"
-Övervåning,Övervåning,Upper storey
-"Klicka på en trappa, pelare, mur eller ett golv och måla: en ny våning läggs på dess topp. På bar mark hamnar den en Höjd upp","Klicka på en trappa, pelare, mur eller ett golv och måla: en ny våning läggs på dess topp. På bar mark hamnar den en Höjd upp","Click on stairs, a pillar, a wall or a floor and paint: a new storey is laid on its top. On bare ground it goes one Height up"
-Öppningar,Öppningar,Openings
-Dörr,Dörr,Door
-"Klicka på en mur för en dörröppning, dra längs muren för fler","Klicka på en mur för en dörröppning, dra längs muren för fler","Click on a wall for a doorway, drag along it for more"
-Fönster,Fönster,Window
-"Klicka på en mur för ett fönster, dra längs muren för fler","Klicka på en mur för ett fönster, dra längs muren för fler","Click on a wall for a window, drag along it for more"
-Riv,Riv,Demolish
-Riv det som står under penseln; murar kapas bara där,Riv det som står under penseln; murar kapas bara där,Demolish what is under the brush; walls are cut only there
-Ruin,Ruin,Ruin
-Ålder,Ålder,Age
-Fyrkantig pensel,Fyrkantig pensel,Square brush
-"Golv och övervåningar målas med en fyrkantig pensel längs rutnätet, så de får raka sidor och långa väggar. Håll Shift för raka streck (även murar)","Golv och övervåningar målas med en fyrkantig pensel längs rutnätet, så de får raka sidor och långa väggar. Håll Shift för raka streck (även murar)","Floors and upper storeys are painted with a square brush along the grid, so they get straight sides and long walls. Hold Shift for straight lines (walls too)"
-": klicka för en, håll och dra för fler (Shift: ta bort ",": klicka för en, håll och dra för fler (Shift: ta bort ",": click for one, hold and drag for more (Shift: remove "
-Nymåne,Nymåne,New moon
-Växande,Växande,Waxing
-Halvmåne,Halvmåne,Half moon
-Fullmåne,Fullmåne,Full moon
-Avtagande,Avtagande,Waning
-Snabbläge är på: grafiken är inbyggd i processorn. Du kan slå av det under Inställningar.,Snabbläge är på: grafiken är inbyggd i processorn. Du kan slå av det under Inställningar.,Fast mode is on: the graphics are built into the processor. You can turn it off under Settings.
-Snabbläge är på: datorn hann inte med bilden. Du kan slå av det under Inställningar.,Snabbläge är på: datorn hann inte med bilden. Du kan slå av det under Inställningar.,Fast mode is on: the computer could not keep up. You can turn it off under Settings.
-Ön vaknar. Första gången på en ny dator tar det en stund.,Ön vaknar. Första gången på en ny dator tar det en stund.,The island is waking. The first time on a new computer takes a little while.
-Välj ett verktyg i panelen och dra med vänster musknapp över ön.,Välj ett verktyg i panelen och dra med vänster musknapp över ön.,Pick a tool in the panel and drag with the left mouse button over the island.
-Håll höger musknapp och dra för att vrida på ön. Hjulet zoomar.,Håll höger musknapp och dra för att vrida på ön. Hjulet zoomar.,Hold the right mouse button and drag to turn the island. The wheel zooms.
-"Under Växter finns träd, buskar och blommor. Klicka på ön för att plantera.","Under Växter finns träd, buskar och blommor. Klicka på ön för att plantera.","Plants has trees, bushes and flowers. Click on the island to plant."
-Väder och Ljus ändrar stämningen: prova en kväll med eldflugor.,Väder och Ljus ändrar stämningen: prova en kväll med eldflugor.,Weather and Light change the mood: try an evening with fireflies.
-"När du är nöjd sparar Export bilder, filmer och bakgrunder av ön.","När du är nöjd sparar Export bilder, filmer och bakgrunder av ön.","When you are happy, Export saves pictures, films and wallpapers of the island."
-Inga fler tips,Inga fler tips,No more tips
-Fyrkantigt hus,Fyrkantigt hus,Square house
-Runt hus,Runt hus,Round house
-Hus,Hus,Houses
-Tak,Tak,Roof
-Tegeltak,Tegeltak,Tiles
-Halmtak,Halmtak,Thatch
-Tak av lerpannor,Tak av lerpannor,A roof of clay tiles
-Tak av halm,Tak av halm,A roof of thatch
-. Gäller nya hus och det hus du har valt,. Gäller nya hus och det hus du har valt,. For new houses and the one picked
-Tak av lerpannor. Gäller nya hus och det hus du har valt,Tak av lerpannor. Gäller nya hus och det hus du har valt,A roof of clay tiles. For new houses and the one picked
-Tak av halm. Gäller nya hus och det hus du har valt,Tak av halm. Gäller nya hus och det hus du har valt,A roof of thatch. For new houses and the one picked
-"Klicka på marken för ett hus, klicka på ett hus för att välja det. Dra i handtagen: rött bredare, blått djupare, grönt högre (en våning per 2,4 m), vitt eller huset självt flyttar det. Q E vrider, Delete tar bort","Klicka på marken för ett hus, klicka på ett hus för att välja det. Dra i handtagen: rött bredare, blått djupare, grönt högre (en våning per 2,4 m), vitt eller huset självt flyttar det. Q E vrider, Delete tar bort","Click on the ground for a house, click on a house to pick it. Drag the handles: red wider, blue deeper, green taller (a storey per 2.4 m), white or the house itself moves it. Q E turn it, Delete removes it"
-Språk,Språk,Language
-Svenska,Svenska,Svenska
-English,English,English
+New island","+
+Neue Insel","+
+Nouvelle île","+
+Isla nueva","+
+Nova ilha","+
+Nuova isola","+
+Nowa wyspa","+
+Новый остров","+
+Yeni ada","+
+新しい島","+
+새 섬","+
+新岛屿","+
+新島嶼"
+Öppna,Öppna,Open,Öffnen,Ouvrir,Abrir,Abrir,Apri,Otwórz,Открыть,Aç,開く,열기,打开,開啟
+"Byt namn, kopiera eller ta bort","Byt namn, kopiera eller ta bort","Rename, copy or remove","Umbenennen, kopieren oder entfernen","Renommer, copier ou supprimer","Renombrar, copiar o eliminar","Renomear, copiar ou remover","Rinomina, copia o rimuovi","Zmień nazwę, kopiuj lub usuń","Переименовать, копировать или удалить","Yeniden adlandır, kopyala veya kaldır",名前の変更、コピー、削除,"이름 바꾸기, 복사 또는 삭제",重命名、复制或删除,重新命名、複製或刪除
+Byt namn,Byt namn,Rename,Umbenennen,Renommer,Renombrar,Renomear,Rinomina,Zmień nazwę,Переименовать,Yeniden adlandır,名前を変更,이름 바꾸기,重命名,重新命名
+Gör en kopia,Gör en kopia,Make a copy,Kopie anlegen,Faire une copie,Hacer una copia,Fazer uma cópia,Fai una copia,Zrób kopię,Сделать копию,Kopya oluştur,コピーをつくる,사본 만들기,复制一份,複製一份
+Ta bort,Ta bort,Remove,Entfernen,Supprimer,Eliminar,Remover,Rimuovi,Usuń,Удалить,Kaldır,削除,삭제,删除,刪除
+Vad ska ön heta?,Vad ska ön heta?,What should the island be called?,Wie soll die Insel heißen?,Comment l'île doit-elle s'appeler ?,¿Cómo debe llamarse la isla?,Como a ilha deve se chamar?,Come si deve chiamare l'isola?,Jak ma się nazywać wyspa?,Как назвать остров?,Adanın adı ne olsun?,島の名前は？,섬 이름을 무엇으로 할까요?,这座岛屿叫什么名字？,這座島嶼要叫什麼名字？
+%s kopia,%s kopia,%s copy,%s Kopie,%s copie,%s copia,%s cópia,%s copia,%s kopia,%s копия,%s kopya,%s のコピー,%s 사본,%s 副本,%s 副本
+Ta bort %s? Den läggs i papperskorgen.,Ta bort %s? Den läggs i papperskorgen.,Remove %s? It goes to the recycle bin.,%s entfernen? Sie kommt in den Papierkorb.,Supprimer %s ? Elle va dans la corbeille.,¿Eliminar %s? Va a la papelera de reciclaje.,Remover %s? Vai para a lixeira.,Rimuovere %s? Finisce nel cestino.,Usunąć %s? Trafi do kosza.,Удалить %s? Он попадёт в корзину.,%s kaldırılsın mı? Geri dönüşüm kutusuna gider.,%s を削除しますか？ごみ箱に移動します。,%s을(를) 삭제할까요? 휴지통으로 이동합니다.,删除 %s？它会被移到回收站。,刪除 %s？它會被移到資源回收筒。
+Kunde inte öppna (%s),Kunde inte öppna (%s),Could not open (%s),Konnte nicht öffnen (%s),Impossible d'ouvrir (%s),No se pudo abrir (%s),Não foi possível abrir (%s),Impossibile aprire (%s),Nie udało się otworzyć (%s),Не удалось открыть (%s),Açılamadı (%s),開けませんでした（%s）,열 수 없음 (%s),无法打开（%s）,無法開啟（%s）
+Avbryt,Avbryt,Cancel,Abbrechen,Annuler,Cancelar,Cancelar,Annulla,Anuluj,Отмена,İptal,キャンセル,취소,取消,取消
+Ön laddas ner som %s,Ön laddas ner som %s,The island downloads as %s,Die Insel wird als %s heruntergeladen,L'île est téléchargée sous le nom %s,La isla se descarga como %s,A ilha é baixada como %s,L'isola viene scaricata come %s,Wyspa pobiera się jako %s,Остров скачивается как %s,Ada %s olarak indiriliyor,島は %s としてダウンロードされます,섬이 %s(으)로 다운로드됩니다,岛屿将下载为 %s,島嶼將下載為 %s
+Sparad: %s,Sparad: %s,Saved: %s,Gespeichert: %s,Enregistré : %s,Guardado: %s,Salvo: %s,Salvato: %s,Zapisano: %s,Сохранено: %s,Kaydedildi: %s,保存しました：%s,저장됨: %s,已保存：%s,已儲存：%s
+Ön öppnades,Ön öppnades,The island opened,Die Insel wurde geöffnet,L'île est ouverte,La isla se abrió,A ilha foi aberta,L'isola è stata aperta,Wyspa została otwarta,Остров открыт,Ada açıldı,島を開きました,섬을 열었습니다,岛屿已打开,島嶼已開啟
+Öppnade %s,Öppnade %s,Opened %s,%s geöffnet,%s ouvert,Abierto %s,%s aberto,Aperto %s,Otwarto %s,Открыт %s,%s açıldı,%s を開きました,%s 열림,已打开 %s,已開啟 %s
+Ö,Ö,Island,Insel,Île,Isla,Ilha,Isola,Wyspa,Остров,Ada,島,섬,岛屿,島嶼
+Standard,Standard,Standard,Standard,Standard,Estándar,Padrão,Standard,Standardowy,Стандарт,Standart,標準,기본,标准,標準
+Miniatyr,Miniatyr,Miniature,Miniatur,Miniature,Miniatura,Miniatura,Miniatura,Miniatura,Миниатюра,Minyatür,ミニチュア,미니어처,微缩,微縮
+Ovanifrån,Ovanifrån,From above,Von oben,Vue du dessus,Desde arriba,De cima,Dall'alto,Z góry,Сверху,Yukarıdan,真上から,위에서,俯视,俯視
+Låg vinkel,Låg vinkel,Low angle,Flacher Winkel,Contre-plongée,Ángulo bajo,Ângulo baixo,Angolo basso,Niski kąt,Низкий ракурс,Alçak açı,ローアングル,로우 앵글,低角度,低角度
+Underifrån,Underifrån,From below,Von unten,Vue du dessous,Desde abajo,De baixo,Dal basso,Z dołu,Снизу,Aşağıdan,下から,아래에서,仰视,仰視
+Närbild,Närbild,Close-up,Nahaufnahme,Gros plan,Primer plano,Close,Primo piano,Zbliżenie,Крупный план,Yakın çekim,クローズアップ,클로즈업,特写,特寫
+Vidvinkel,Vidvinkel,Wide angle,Weitwinkel,Grand angle,Gran angular,Grande angular,Grandangolo,Szeroki kąt,Широкий угол,Geniş açı,広角,광각,广角,廣角
+Teleobjektiv,Teleobjektiv,Telephoto,Tele,Téléobjectif,Teleobjetivo,Teleobjetiva,Teleobiettivo,Teleobiektyw,Телеобъектив,Telefoto,望遠,망원,长焦,望遠
+Lövträd,Lövträd,Leafy tree,Laubbaum,Feuillu,Árbol frondoso,Árvore frondosa,Latifoglia,Drzewo liściaste,Лиственное дерево,Yapraklı ağaç,広葉樹,활엽수,阔叶树,闊葉樹
+Gran,Gran,Spruce,Fichte,Épicéa,Abeto,Abeto,Abete,Świerk,Ель,Ladin,トウヒ,가문비나무,云杉,雲杉
+Höstträd,Höstträd,Autumn tree,Herbstbaum,Arbre d'automne,Árbol otoñal,Árvore de outono,Albero autunnale,Jesienne drzewo,Осеннее дерево,Sonbahar ağacı,紅葉の木,가을 나무,秋树,秋樹
+Torrträd,Torrträd,Dead tree,Toter Baum,Arbre mort,Árbol muerto,Árvore morta,Albero morto,Martwe drzewo,Сухое дерево,Kuru ağaç,枯れ木,죽은 나무,枯树,枯樹
+Sagoträd,Sagoträd,Fairy tree,Feenbaum,Arbre féerique,Árbol de hadas,Árvore encantada,Albero fatato,Baśniowe drzewo,Волшебное дерево,Peri ağacı,妖精の木,요정 나무,仙树,仙樹
+Buske,Buske,Bush,Busch,Buisson,Arbusto,Arbusto,Cespuglio,Krzew,Куст,Çalı,低木,덤불,灌木,灌木
+Blombuske,Blombuske,Flowering bush,Blühender Busch,Buisson en fleurs,Arbusto en flor,Arbusto florido,Cespuglio fiorito,Kwitnący krzew,Цветущий куст,Çiçekli çalı,花咲く低木,꽃 피는 덤불,开花灌木,開花灌木
+Ormbunke,Ormbunke,Fern,Farn,Fougère,Helecho,Samambaia,Felce,Paproć,Папоротник,Eğrelti otu,シダ,고사리,蕨类,蕨類
+Högt gräs,Högt gräs,Tall grass,Hohes Gras,Herbes hautes,Hierba alta,Capim alto,Erba alta,Wysoka trawa,Высокая трава,Uzun çimen,背の高い草,키 큰 풀,高草,高草
+Blommor,Blommor,Flowers,Blumen,Fleurs,Flores,Flores,Fiori,Kwiaty,Цветы,Çiçekler,花,꽃,花,花
+Klöver,Klöver,Clover,Klee,Trèfle,Trébol,Trevo,Trifoglio,Koniczyna,Клевер,Yonca,クローバー,클로버,三叶草,三葉草
+Svamp,Svamp,Mushroom,Pilz,Champignon,Seta,Cogumelo,Fungo,Grzyb,Гриб,Mantar,キノコ,버섯,蘑菇,蘑菇
+Stenblock,Stenblock,Boulder,Findling,Rocher,Peñasco,Pedregulho,Masso,Głaz,Валун,Kaya parçası,大岩,큰 바위,巨石,巨石
+Småsten,Småsten,Pebbles,Kiesel,Galets,Guijarros,Seixos,Ciottoli,Kamyki,Галька,Çakıllar,小石,조약돌,卵石,卵石
+Trampstenar,Trampstenar,Stepping stones,Trittsteine,Pas japonais,Pasaderas,Pedras de passagem,Pietre di passaggio,Kamienie przejściowe,Камни-ступени,Basamak taşları,飛び石,징검돌,踏脚石,踏腳石
+Berg,Berg,Rock,Fels,Roche,Roca,Rocha,Roccia,Skała,Скала,Kaya,岩,바위,岩石,岩石
+Stock,Stock,Log,Baumstamm,Rondin,Tronco,Tora,Tronco,Kłoda,Бревно,Kütük,丸太,통나무,原木,原木
+Stubbe,Stubbe,Stump,Stumpf,Souche,Tocón,Toco,Ceppo,Pień,Пень,Kesik kütük,切り株,그루터기,树桩,樹樁
+Eldstad,Eldstad,Fire pit,Feuerstelle,Foyer,Hoguera,Fogueira,Focolare,Palenisko,Костровище,Ateş çukuru,焚き火台,화덕,火坑,火坑
+Fackla,Fackla,Torch,Fackel,Torche,Antorcha,Tocha,Torcia,Pochodnia,Факел,Meşale,たいまつ,횃불,火把,火把
+Stearinljus,Stearinljus,Candles,Kerzen,Bougies,Velas,Velas,Candele,Świece,Свечи,Mumlar,ろうそく,양초,蜡烛,蠟燭
+Lykta,Lykta,Lantern,Laterne,Lanterne,Farol,Lanterna,Lanterna,Latarnia,Фонарь,Fener,ランタン,랜턴,灯笼,燈籠
+Tält,Tält,Tent,Zelt,Tente,Tienda,Barraca,Tenda,Namiot,Палатка,Çadır,テント,텐트,帐篷,帳篷
+Ryggsäck,Ryggsäck,Backpack,Rucksack,Sac à dos,Mochila,Mochila,Zaino,Plecak,Рюкзак,Sırt çantası,リュック,배낭,背包,背包
+Koffert,Koffert,Chest,Truhe,Coffre,Cofre,Baú,Baule,Skrzynia,Сундук,Sandık,宝箱,상자,箱子,箱子
+Gryta,Gryta,Pot,Topf,Marmite,Olla,Panela,Pentola,Garnek,Котелок,Kazan,鍋,냄비,锅,鍋
+Picknickfilt,Picknickfilt,Picnic blanket,Picknickdecke,Couverture de pique-nique,Manta de pícnic,Toalha de piquenique,Coperta da picnic,Koc piknikowy,Плед для пикника,Piknik örtüsü,ピクニックシート,피크닉 담요,野餐毯,野餐墊
+Spade,Spade,Spade,Spaten,Bêche,Pala,Pá,Vanga,Szpadel,Лопата,Kürek,シャベル,삽,铁锹,鐵鍬
+Hacka,Hacka,Pickaxe,Spitzhacke,Pioche,Pico,Picareta,Piccone,Kilof,Кирка,Kazma,つるはし,곡괭이,镐,十字鎬
+Yxa,Yxa,Axe,Axt,Hache,Hacha,Machado,Ascia,Siekiera,Топор,Balta,斧,도끼,斧头,斧頭
+Huggkubbe,Huggkubbe,Chopping block,Hackklotz,Billot,Tajo,Cepo,Ceppo da taglio,Pieniek do rąbania,Колода для рубки,Odun kütüğü,薪割り台,장작 받침,劈柴墩,劈柴墩
+Flaskor,Flaskor,Bottles,Flaschen,Bouteilles,Botellas,Garrafas,Bottiglie,Butelki,Бутылки,Şişeler,瓶,병,瓶子,瓶子
+Böcker,Böcker,Books,Bücher,Livres,Libros,Livros,Libri,Książki,Книги,Kitaplar,本,책,书,書
+Korg,Korg,Basket,Korb,Panier,Cesta,Cesto,Cesto,Kosz,Корзина,Sepet,かご,바구니,篮子,籃子
+Tunna,Tunna,Barrel,Fass,Tonneau,Barril,Barril,Barile,Beczka,Бочка,Fıçı,樽,통,木桶,木桶
+Vedtrave,Vedtrave,Woodpile,Holzstapel,Tas de bois,Pila de leña,Pilha de lenha,Catasta di legna,Stos drewna,Поленница,Odun yığını,薪の山,장작더미,柴堆,柴堆
+Rund vedtrave,Rund vedtrave,Round woodpile,Runder Holzstapel,Tas de bois rond,Pila de leña redonda,Pilha de lenha redonda,Catasta rotonda,Okrągły stos drewna,Круглая поленница,Yuvarlak odun yığını,丸い薪の山,둥근 장작더미,圆柴堆,圓柴堆
+Skylt,Skylt,Signpost,Wegweiser,Panneau,Poste indicador,Placa,Cartello,Drogowskaz,Указатель,Yol tabelası,道しるべ,이정표,路牌,路標
+Vass,Vass,Reeds,Schilf,Roseaux,Juncos,Juncos,Canne,Trzcina,Камыш,Sazlar,葦,갈대,芦苇,蘆葦
+Näckros,Näckros,Water lily,Seerose,Nénuphar,Nenúfar,Vitória-régia,Ninfea,Lilia wodna,Кувшинка,Nilüfer,睡蓮,수련,睡莲,睡蓮
+Storlek,Storlek,Size,Größe,Taille,Tamaño,Tamanho,Dimensione,Rozmiar,Размер,Boyut,大きさ,크기,大小,大小
+"Hur stora stenarna är, tvärs över","Hur stora stenarna är, tvärs över","How big the stones are, across",Wie groß die Steine im Durchmesser sind,La largeur des pierres,Lo grandes que son las piedras de ancho,O tamanho das pedras de largura,Quanto sono larghe le pietre,Jak szerokie są kamienie,Какой ширины камни,Taşların genişliği,石の幅,돌의 폭,石头的宽度,石頭的寬度
+Variation,Variation,Variation,Variation,Variation,Variación,Variação,Variazione,Zróżnicowanie,Разброс,Çeşitlilik,ばらつき,변화,变化,變化
+Hur mycket de skiljer sig i storlek,Hur mycket de skiljer sig i storlek,How much they differ in size,Wie sehr sie sich in der Größe unterscheiden,À quel point leurs tailles diffèrent,Cuánto difieren en tamaño,Quanto diferem em tamanho,Quanto differiscono di dimensione,Jak bardzo różnią się wielkością,Насколько они различаются по размеру,Boyutlarının ne kadar farklı olduğu,大きさの違い,크기 차이,大小相差多少,大小相差多少
+Kantighet,Kantighet,Angularity,Kantigkeit,Angularité,Angulosidad,Angulosidade,Spigolosità,Kanciastość,Угловатость,Köşelilik,角ばり,모난 정도,棱角,稜角
+"Nötta och runda, eller huggna med skarpa kanter","Nötta och runda, eller huggna med skarpa kanter","Worn and round, or hewn with sharp edges","Abgeschliffen und rund, oder behauen mit scharfen Kanten","Usées et rondes, ou taillées aux arêtes vives","Gastadas y redondas, o talladas con aristas vivas","Gastas e redondas, ou talhadas com arestas vivas","Consumate e rotonde, o squadrate con spigoli vivi","Obtoczone i okrągłe, albo ciosane z ostrymi krawędziami","Стёртые и круглые, или тёсаные с острыми краями","Aşınmış ve yuvarlak, ya da keskin kenarlı yontulmuş",すり減って丸い、または鋭い角に削られた,"닳아서 둥글거나, 날카로운 모서리로 깎이거나",磨圆的，或凿出锋利棱角的,磨圓的，或鑿出銳利稜角的
+Platthet,Platthet,Flatness,Flachheit,Aplatissement,Planitud,Achatamento,Piattezza,Płaskość,Плоскость,Düzlük,平たさ,납작함,扁平,扁平
+"Lika höga som breda, eller flata hällar","Lika höga som breda, eller flata hällar","As tall as they are wide, or flat slabs","So hoch wie breit, oder flache Platten","Aussi hautes que larges, ou dalles plates","Tan altas como anchas, o losas planas","Tão altas quanto largas, ou lajes planas","Alte quanto larghe, o lastre piatte","Tak wysokie jak szerokie, albo płaskie płyty","Высотой с ширину, или плоские плиты","Genişliği kadar yüksek, ya da düz levhalar",幅と同じ高さ、または平たい板石,"폭만큼 높거나, 납작한 판석",高宽相同，或扁平石板,高寬相同，或扁平石板
+Avlånghet,Avlånghet,Length,Länge,Longueur,Longitud,Comprimento,Lunghezza,Długość,Длина,Uzunluk,長さ,길이,长度,長度
+"Runda, eller dubbelt så långa som breda","Runda, eller dubbelt så långa som breda","Round, or twice as long as wide","Rund, oder doppelt so lang wie breit","Rondes, ou deux fois plus longues que larges","Redondas, o el doble de largas que de anchas","Redondas, ou duas vezes mais longas que largas","Rotonde, o lunghe il doppio della larghezza","Okrągłe, albo dwa razy dłuższe niż szerokie","Круглые, или вдвое длиннее, чем шире","Yuvarlak, ya da genişliğinin iki katı uzun",丸い、または幅の2倍の長さ,"둥글거나, 폭의 두 배 길이",圆的，或长度是宽度的两倍,圓的，或長度是寬度的兩倍
+Mossa,Mossa,Moss,Moos,Mousse,Musgo,Musgo,Muschio,Mech,Мох,Yosun,苔,이끼,苔藓,苔蘚
+Hur mycket mossa; mer nära vatten och under träd,Hur mycket mossa; mer nära vatten och under träd,How much moss; more near water and under trees,Wie viel Moos; mehr am Wasser und unter Bäumen,Quantité de mousse ; plus près de l'eau et sous les arbres,Cuánto musgo; más cerca del agua y bajo los árboles,Quanto musgo; mais perto da água e sob as árvores,Quanto muschio; di più vicino all'acqua e sotto gli alberi,Ile mchu; więcej przy wodzie i pod drzewami,Сколько мха; больше у воды и под деревьями,Ne kadar yosun; suya yakın ve ağaçların altında daha fazla,苔の量。水辺や木の下ほど多くなります,이끼의 양. 물가와 나무 아래일수록 많아집니다,苔藓多少；靠近水边和树下更多,苔蘚多寡；靠近水邊和樹下更多
+Textur,Textur,Texture,Textur,Texture,Textura,Textura,Texture,Faktura,Текстура,Doku,質感,질감,质感,質感
+"Sprickor, gropar och kantlinjer i stenen","Sprickor, gropar och kantlinjer i stenen","Cracks, pits and edge lines in the stone","Risse, Löcher und Kantenlinien im Stein","Fissures, creux et arêtes dans la pierre","Grietas, hoyos y aristas en la piedra","Rachaduras, buracos e arestas na pedra","Crepe, buchi e linee di spigolo nella pietra","Pęknięcia, dziury i linie krawędzi w kamieniu","Трещины, выбоины и линии рёбер на камне","Taştaki çatlaklar, oyuklar ve kenar çizgileri",石のひび、くぼみ、稜線,"돌의 금, 패임, 모서리 선",石头上的裂缝、凹坑和棱线,石頭上的裂縫、凹坑和稜線
+Relief,Relief,Relief,Relief,Relief,Relieve,Relevo,Rilievo,Relief,Рельеф,Kabartma,起伏,요철,起伏,起伏
+Hur djupt sprickor och gropar syns i ljuset,Hur djupt sprickor och gropar syns i ljuset,How deep cracks and pits show in the light,Wie tief Risse und Löcher im Licht wirken,La profondeur des fissures et des creux à la lumière,Lo profundas que se ven las grietas y los hoyos con la luz,Quão fundo rachaduras e buracos aparecem na luz,Quanto appaiono profonde crepe e buchi alla luce,Jak głęboko widać pęknięcia i dziury w świetle,Насколько глубокими кажутся трещины и выбоины на свету,Çatlakların ve oyukların ışıkta ne kadar derin göründüğü,光の中でひびやくぼみがどれだけ深く見えるか,빛 속에서 금과 패임이 얼마나 깊어 보이는지,裂缝和凹坑在光下显得多深,裂縫和凹坑在光下顯得多深
+Höjd,Höjd,Height,Höhe,Hauteur,Altura,Altura,Altezza,Wysokość,Высота,Yükseklik,高さ,높이,高度,高度
+Hur högt trädet är,Hur högt trädet är,How tall the tree is,Wie hoch der Baum ist,La hauteur de l'arbre,Lo alto que es el árbol,A altura da árvore,Quanto è alto l'albero,Jak wysokie jest drzewo,Какой высоты дерево,Ağacın ne kadar uzun olduğu,木の高さ,나무의 높이,树有多高,樹有多高
+Hur mycket träden skiljer sig i höjd,Hur mycket träden skiljer sig i höjd,How much the trees differ in height,Wie sehr sich die Bäume in der Höhe unterscheiden,À quel point les arbres diffèrent en hauteur,Cuánto difieren los árboles en altura,Quanto as árvores diferem em altura,Quanto differiscono gli alberi in altezza,Jak bardzo drzewa różnią się wysokością,Насколько деревья различаются по высоте,Ağaçların boyca ne kadar farklı olduğu,木ごとの高さの違い,나무끼리의 높이 차이,树与树的高度相差多少,樹與樹的高度相差多少
+Stam,Stam,Trunk,Stamm,Tronc,Tronco,Tronco,Tronco,Pień,Ствол,Gövde,幹,줄기,树干,樹幹
+Stammens tjocklek vid roten,Stammens tjocklek vid roten,How thick the trunk is at its foot,Wie dick der Stamm am Fuß ist,L'épaisseur du tronc à sa base,Lo grueso que es el tronco en la base,A grossura do tronco na base,Quanto è spesso il tronco alla base,Jak gruby jest pień u podstawy,Какой толщины ствол у основания,Gövdenin dibinde ne kadar kalın olduğu,根元の幹の太さ,밑동의 줄기 굵기,树干根部的粗细,樹幹根部的粗細
+Krokighet,Krokighet,Crookedness,Krummheit,Tortuosité,Torcedura,Tortuosidade,Tortuosità,Krzywizna,Кривизна,Eğrilik,曲がり,구불구불함,弯曲,彎曲
+"Raka stammar och grenar, eller vridna och knotiga","Raka stammar och grenar, eller vridna och knotiga","Straight trunks and branches, or twisted and gnarled","Gerade Stämme und Äste, oder verdreht und knorrig","Troncs et branches droits, ou tordus et noueux","Troncos y ramas rectos, o retorcidos y nudosos","Troncos e galhos retos, ou torcidos e nodosos","Tronchi e rami dritti, o contorti e nodosi","Proste pnie i gałęzie, albo skręcone i sękate","Прямые стволы и ветви, или скрученные и корявые","Düz gövde ve dallar, ya da bükülmüş ve boğumlu",まっすぐな幹と枝、またはねじれてごつごつ,"곧은 줄기와 가지, 또는 비틀리고 울퉁불퉁",笔直的树干和树枝，或扭曲多节,筆直的樹幹和樹枝，或扭曲多節
+Grenar,Grenar,Branches,Äste,Branches,Ramas,Galhos,Rami,Gałęzie,Ветви,Dallar,枝,가지,树枝,樹枝
+Hur många huvudgrenar som går ut från stammen,Hur många huvudgrenar som går ut från stammen,How many main branches leave the trunk,Wie viele Hauptäste vom Stamm abgehen,Combien de branches maîtresses partent du tronc,Cuántas ramas principales salen del tronco,Quantos galhos principais saem do tronco,Quanti rami principali partono dal tronco,Ile głównych gałęzi wychodzi z pnia,Сколько главных ветвей отходит от ствола,Gövdeden kaç ana dal çıktığı,幹から出る太い枝の数,줄기에서 나오는 큰 가지의 수,从树干伸出的主枝数量,從樹幹伸出的主枝數量
+Förgrening,Förgrening,Forking,Verzweigung,Ramification,Ramificación,Ramificação,Ramificazione,Rozgałęzienie,Ветвление,Çatallanma,分かれ,갈라짐,分叉,分岔
+Hur många led grenarna delar sig i,Hur många led grenarna delar sig i,How many times the branches divide,Wie oft sich die Äste teilen,Combien de fois les branches se divisent,Cuántas veces se dividen las ramas,Quantas vezes os galhos se dividem,Quante volte i rami si dividono,Ile razy gałęzie się dzielą,Сколько раз ветви делятся,Dalların kaç kez bölündüğü,枝が分かれる回数,가지가 갈라지는 횟수,树枝分叉的次数,樹枝分岔的次數
+Grenlängd,Grenlängd,Branch length,Astlänge,Longueur des branches,Largo de rama,Comprimento dos galhos,Lunghezza dei rami,Długość gałęzi,Длина ветвей,Dal uzunluğu,枝の長さ,가지 길이,枝长,枝長
+Hur långa grenarna är,Hur långa grenarna är,How long the branches are,Wie lang die Äste sind,La longueur des branches,Lo largas que son las ramas,O comprimento dos galhos,Quanto sono lunghi i rami,Jak długie są gałęzie,Какой длины ветви,Dalların ne kadar uzun olduğu,枝の長さ,가지의 길이,树枝有多长,樹枝有多長
+Grenvinkel,Grenvinkel,Branch angle,Astwinkel,Angle des branches,Ángulo de rama,Ângulo dos galhos,Angolo dei rami,Kąt gałęzi,Угол ветвей,Dal açısı,枝の角度,가지 각도,枝角,枝角
+Vinkeln grenarna växer ut i från stammen,Vinkeln grenarna växer ut i från stammen,The angle branches grow out from the trunk at,"Der Winkel, in dem die Äste aus dem Stamm wachsen",L'angle auquel les branches sortent du tronc,El ángulo con el que las ramas salen del tronco,O ângulo em que os galhos saem do tronco,L'angolo con cui i rami escono dal tronco,"Kąt, pod jakim gałęzie wyrastają z pnia","Угол, под которым ветви растут из ствола",Dalların gövdeden çıktığı açı,枝が幹から伸びる角度,가지가 줄기에서 뻗어 나오는 각도,树枝从树干长出的角度,樹枝從樹幹長出的角度
+Kronform,Kronform,Crown shape,Kronenform,Forme de la couronne,Forma de copa,Forma da copa,Forma della chioma,Kształt korony,Форма кроны,Taç şekli,樹冠の形,수관 모양,树冠形状,樹冠形狀
+"Spetsig som en gran, rund, eller bred som ett paraply","Spetsig som en gran, rund, eller bred som ett paraply","Pointed like a spruce, round, or wide like an umbrella","Spitz wie eine Fichte, rund, oder breit wie ein Schirm","Pointue comme un épicéa, ronde, ou large comme un parasol","Puntiaguda como un abeto, redonda, o ancha como un paraguas","Pontuda como um abeto, redonda, ou larga como um guarda-chuva","Appuntita come un abete, rotonda, o larga come un ombrello","Szpiczasta jak świerk, okrągła, albo szeroka jak parasol","Острая, как у ели, круглая, или широкая, как зонт","Ladin gibi sivri, yuvarlak, ya da şemsiye gibi geniş",トウヒのようにとがる、丸い、または傘のように広い,"가문비나무처럼 뾰족하게, 둥글게, 또는 우산처럼 넓게",像云杉一样尖、圆形，或像伞一样宽,像雲杉一樣尖、圓形，或像傘一樣寬
+Stambas,Stambas,Clear trunk,Freier Stamm,Fût dégagé,Fuste libre,Tronco livre,Fusto libero,Wolny pień,Чистый ствол,Açık gövde,枝下,맨 줄기,净干高,淨幹高
+Hur högt upp de första grenarna sitter,Hur högt upp de första grenarna sitter,How high up the first branches are,Wie hoch die ersten Äste sitzen,À quelle hauteur sont les premières branches,A qué altura están las primeras ramas,A que altura ficam os primeiros galhos,A che altezza sono i primi rami,Jak wysoko są pierwsze gałęzie,На какой высоте первые ветви,İlk dalların ne kadar yukarıda olduğu,最初の枝の高さ,첫 가지가 있는 높이,第一批树枝有多高,第一批樹枝有多高
+Lövmängd,Lövmängd,Foliage,Laub,Feuillage,Follaje,Folhagem,Fogliame,Listowie,Листва,Yapraklar,葉の茂り,잎,叶量,葉量
+Hur tät kronan är; noll ger ett kalt träd,Hur tät kronan är; noll ger ett kalt träd,How dense the crown is; zero gives a bare tree,Wie dicht die Krone ist; null ergibt einen kahlen Baum,La densité de la couronne ; zéro donne un arbre nu,Lo densa que es la copa; cero da un árbol desnudo,A densidade da copa; zero dá uma árvore nua,Quanto è fitta la chioma; zero dà un albero spoglio,Jak gęsta jest korona; zero daje nagie drzewo,Насколько густа крона; ноль даёт голое дерево,Tacın ne kadar sık olduğu; sıfır çıplak bir ağaç verir,樹冠の密度。ゼロで葉のない木になります,수관의 빽빽함. 0이면 잎 없는 나무,树冠有多密；为零时是光秃的树,樹冠有多密；為零時是光禿的樹
+Lövstorlek,Lövstorlek,Leaf size,Blattgröße,Taille des feuilles,Tamaño de hoja,Tamanho das folhas,Dimensione delle foglie,Wielkość liści,Размер листьев,Yaprak boyutu,葉の大きさ,잎 크기,叶片大小,葉片大小
+Hur stora lövklungorna är,Hur stora lövklungorna är,How big the leaf clusters are,Wie groß die Blattbüschel sind,La taille des touffes de feuilles,Lo grandes que son los racimos de hojas,O tamanho dos cachos de folhas,Quanto sono grandi i ciuffi di foglie,Jak duże są kępki liści,Насколько велики пучки листьев,Yaprak kümelerinin ne kadar büyük olduğu,葉の房の大きさ,잎 뭉치의 크기,叶簇有多大,葉簇有多大
+Frukt,Frukt,Fruit,Früchte,Fruits,Fruta,Frutos,Frutti,Owoce,Плоды,Meyve,実,열매,果实,果實
+"Äpplen, bär eller blom i kronan","Äpplen, bär eller blom i kronan","Apples, berries or blossom in the crown","Äpfel, Beeren oder Blüten in der Krone","Pommes, baies ou fleurs dans la couronne","Manzanas, bayas o flores en la copa","Maçãs, frutinhas ou flores na copa","Mele, bacche o fiori nella chioma","Jabłka, jagody lub kwiaty w koronie","Яблоки, ягоды или цветы в кроне","Taçta elmalar, böğürtlenler veya çiçekler",樹冠のりんご、ベリー、花,"수관의 사과, 베리 또는 꽃",树冠上的苹果、浆果或花,樹冠上的蘋果、漿果或花
+Fruktstorlek,Fruktstorlek,Fruit size,Fruchtgröße,Taille des fruits,Tamaño de fruta,Tamanho dos frutos,Dimensione dei frutti,Wielkość owoców,Размер плодов,Meyve boyutu,実の大きさ,열매 크기,果实大小,果實大小
+Hur stora frukterna är,Hur stora frukterna är,How big the fruit is,Wie groß die Früchte sind,La taille des fruits,Lo grande que es la fruta,O tamanho dos frutos,Quanto sono grandi i frutti,Jak duże są owoce,Насколько велики плоды,Meyvenin ne kadar büyük olduğu,実の大きさ,열매의 크기,果实有多大,果實有多大
+Mossa på grenarnas ovansida och runt foten; mycket mossa kryper fläckvis upp längs stammen till första förgreningen,Mossa på grenarnas ovansida och runt foten; mycket mossa kryper fläckvis upp längs stammen till första förgreningen,Moss on top of the branches and round the foot; a lot of moss creeps in patches up the trunk to the first fork,Moos oben auf den Ästen und um den Fuß; viel Moos kriecht in Flecken den Stamm hinauf bis zur ersten Gabelung,Mousse sur le dessus des branches et autour du pied ; beaucoup de mousse grimpe par plaques le long du tronc jusqu'à la première fourche,Musgo sobre las ramas y alrededor del pie; mucho musgo trepa a manchas por el tronco hasta la primera horquilla,Musgo em cima dos galhos e ao redor do pé; muito musgo sobe em manchas pelo tronco até a primeira bifurcação,Muschio sopra i rami e attorno al piede; molto muschio sale a chiazze lungo il tronco fino alla prima biforcazione,Mech na wierzchu gałęzi i wokół podstawy; dużo mchu wspina się płatami po pniu aż do pierwszego rozwidlenia,Мох на верху ветвей и у основания; много мха ползёт пятнами вверх по стволу до первой развилки,Dalların üstünde ve dibin çevresinde yosun; çok yosun gövdeden ilk çatala kadar yamalar halinde tırmanır,枝の上と根元の苔。多いと幹をまだらに這い上がり、最初の分かれ目まで届きます,가지 위와 밑동 둘레의 이끼. 이끼가 많으면 줄기를 따라 얼룩덜룩 첫 갈림까지 올라갑니다,树枝顶部和根部周围的苔藓；苔藓多时会成片爬上树干，直到第一个分叉,樹枝頂部和根部周圍的苔蘚；苔蘚多時會成片爬上樹幹，直到第一個分岔
+Struktur,Struktur,Structure,Struktur,Structure,Estructura,Estrutura,Struttura,Struktura,Структура,Yapı,木目,결,纹理,紋理
+Hur tydligt barkens ådring och knutor syns,Hur tydligt barkens ådring och knutor syns,How clearly the bark's grain and knots show,Wie deutlich Maserung und Astlöcher der Rinde zu sehen sind,La netteté du grain et des nœuds de l'écorce,Lo claras que se ven la veta y los nudos de la corteza,Quão nítidos aparecem o veio e os nós da casca,Quanto si vedono la venatura e i nodi della corteccia,Jak wyraźnie widać słoje i sęki kory,Насколько чётко видны волокна и сучки коры,Kabuğun damarlarının ve budaklarının ne kadar net göründüğü,樹皮の木目と節がどれだけはっきり見えるか,나무껍질의 결과 옹이가 얼마나 뚜렷한지,树皮的纹路和树节有多清晰,樹皮的紋路和樹節有多清楚
+Hur djupt barken syns i ljuset,Hur djupt barken syns i ljuset,How deep the bark shows in the light,Wie tief die Rinde im Licht wirkt,La profondeur de l'écorce à la lumière,Lo profunda que se ve la corteza con la luz,Quão funda a casca aparece na luz,Quanto appare profonda la corteccia alla luce,Jak głęboko widać korę w świetle,Насколько глубокой кажется кора на свету,Kabuğun ışıkta ne kadar derin göründüğü,光の中で樹皮がどれだけ深く見えるか,빛 속에서 나무껍질이 얼마나 깊어 보이는지,树皮在光下显得多深,樹皮在光下顯得多深
+Hur hög granen är,Hur hög granen är,How tall the spruce is,Wie hoch die Fichte ist,La hauteur de l'épicéa,Lo alto que es el abeto,A altura do abeto,Quanto è alto l'abete,Jak wysoki jest świerk,Какой высоты ель,Ladinin ne kadar uzun olduğu,トウヒの高さ,가문비나무의 높이,云杉有多高,雲杉有多高
+Hur mycket granarna skiljer sig i höjd,Hur mycket granarna skiljer sig i höjd,How much the spruces differ in height,Wie sehr sich die Fichten in der Höhe unterscheiden,À quel point les épicéas diffèrent en hauteur,Cuánto difieren los abetos en altura,Quanto os abetos diferem em altura,Quanto differiscono gli abeti in altezza,Jak bardzo świerki różnią się wysokością,Насколько ели различаются по высоте,Ladinlerin boyca ne kadar farklı olduğu,トウヒごとの高さの違い,가문비나무끼리의 높이 차이,云杉之间的高度相差多少,雲杉之間的高度相差多少
+Stammens tjocklek,Stammens tjocklek,How thick the trunk is,Wie dick der Stamm ist,L'épaisseur du tronc,Lo grueso que es el tronco,A grossura do tronco,Quanto è spesso il tronco,Jak gruby jest pień,Какой толщины ствол,Gövdenin ne kadar kalın olduğu,幹の太さ,줄기의 굵기,树干有多粗,樹幹有多粗
+Våningar,Våningar,Tiers,Etagen,Étages,Pisos,Andares,Palchi,Piętra,Ярусы,Katlar,段,층,层数,層數
+Hur många grenvåningar granen har,Hur många grenvåningar granen har,How many tiers of branches the spruce has,Wie viele Astetagen die Fichte hat,Combien d'étages de branches a l'épicéa,Cuántos pisos de ramas tiene el abeto,Quantos andares de galhos o abeto tem,Quanti palchi di rami ha l'abete,Ile pięter gałęzi ma świerk,Сколько ярусов ветвей у ели,Ladinin kaç kat dalı olduğu,トウヒの枝の段数,가문비나무 가지의 층수,云杉有几层树枝,雲杉有幾層樹枝
+Bredd,Bredd,Width,Breite,Largeur,Anchura,Largura,Larghezza,Szerokość,Ширина,Genişlik,幅,폭,宽度,寬度
+Hur breda våningarna är,Hur breda våningarna är,How wide the tiers are,Wie breit die Etagen sind,La largeur des étages,Lo anchos que son los pisos,A largura dos andares,Quanto sono larghi i palchi,Jak szerokie są piętra,Какой ширины ярусы,Katların ne kadar geniş olduğu,段の幅,층의 폭,每层有多宽,每層有多寬
+Hängning,Hängning,Droop,Hängen,Retombée,Caída,Caimento,Pendenza,Zwis,Провисание,Sarkma,垂れ,처짐,下垂,下垂
+Hur mycket grenarna hänger,Hur mycket grenarna hänger,How much the branches droop,Wie stark die Äste hängen,À quel point les branches retombent,Cuánto cuelgan las ramas,Quanto os galhos pendem,Quanto pendono i rami,Jak bardzo gałęzie zwisają,Насколько свисают ветви,Dalların ne kadar sarktığı,枝の垂れ具合,가지가 처지는 정도,树枝下垂多少,樹枝下垂多少
+"Spetsig kon, eller rundare topp","Spetsig kon, eller rundare topp","A pointed cone, or a rounder top","Ein spitzer Kegel, oder eine rundere Spitze","Un cône pointu, ou un sommet plus rond","Un cono puntiagudo, o una copa más redonda","Um cone pontudo, ou um topo mais redondo","Un cono appuntito, o una cima più rotonda","Szpiczasty stożek, albo bardziej okrągły wierzchołek","Острый конус, или более круглая верхушка","Sivri bir koni, ya da daha yuvarlak bir tepe",とがった円錐、または丸みのある先端,"뾰족한 원뿔, 또는 더 둥근 꼭대기",尖锥形，或更圆的顶部,尖錐形，或較圓的頂部
+Hur högt upp de nedersta grenarna sitter,Hur högt upp de nedersta grenarna sitter,How high up the lowest branches are,Wie hoch die untersten Äste sitzen,À quelle hauteur sont les branches les plus basses,A qué altura están las ramas más bajas,A que altura ficam os galhos mais baixos,A che altezza sono i rami più bassi,Jak wysoko są najniższe gałęzie,На какой высоте самые нижние ветви,En alt dalların ne kadar yukarıda olduğu,いちばん下の枝の高さ,가장 낮은 가지의 높이,最低的树枝有多高,最低的樹枝有多高
+Fransighet,Fransighet,Fringe,Fransen,Frange,Fleco,Franja,Frangia,Frędzle,Бахрома,Saçak,ふさ,술,流苏,流蘇
+"Släta kanter, eller fransiga och taggiga","Släta kanter, eller fransiga och taggiga","Smooth edges, or fringed and spiky","Glatte Ränder, oder fransig und stachelig","Bords lisses, ou frangés et piquants","Bordes lisos, o deshilachados y puntiagudos","Bordas lisas, ou franjadas e espinhosas","Bordi lisci, o sfrangiati e pungenti","Gładkie brzegi, albo postrzępione i kolczaste","Гладкие края, или бахромчатые и колючие","Düz kenarlar, ya da saçaklı ve dikenli",なめらかな縁、またはふさふさでとげとげ,"매끄러운 가장자리, 또는 술이 있고 뾰족뾰족",光滑的边缘，或带流苏和尖刺,光滑的邊緣，或帶流蘇和尖刺
+Rak eller lite krokig stam,Rak eller lite krokig stam,A straight or slightly crooked trunk,Ein gerader oder leicht krummer Stamm,Un tronc droit ou légèrement tordu,Un tronco recto o algo torcido,Um tronco reto ou levemente torto,Un tronco dritto o un po' storto,Prosty albo lekko krzywy pień,Прямой или слегка кривой ствол,Düz ya da hafif eğri bir gövde,まっすぐ、または少し曲がった幹,곧거나 살짝 휜 줄기,笔直或略弯的树干,筆直或略彎的樹幹
+Hur hög busken är,Hur hög busken är,How tall the bush is,Wie hoch der Busch ist,La hauteur du buisson,Lo alto que es el arbusto,A altura do arbusto,Quanto è alto il cespuglio,Jak wysoki jest krzew,Какой высоты куст,Çalının ne kadar uzun olduğu,低木の高さ,덤불의 높이,灌木有多高,灌木有多高
+Hur mycket buskarna skiljer sig i höjd,Hur mycket buskarna skiljer sig i höjd,How much the bushes differ in height,Wie sehr sich die Büsche in der Höhe unterscheiden,À quel point les buissons diffèrent en hauteur,Cuánto difieren los arbustos en altura,Quanto os arbustos diferem em altura,Quanto differiscono i cespugli in altezza,Jak bardzo krzewy różnią się wysokością,Насколько кусты различаются по высоте,Çalıların boyca ne kadar farklı olduğu,低木ごとの高さの違い,덤불끼리의 높이 차이,灌木之间的高度相差多少,灌木之間的高度相差多少
+Raka eller knotiga grenar,Raka eller knotiga grenar,Straight or gnarled branches,Gerade oder knorrige Äste,Branches droites ou noueuses,Ramas rectas o nudosas,Galhos retos ou nodosos,Rami dritti o nodosi,Proste albo sękate gałęzie,Прямые или корявые ветви,Düz ya da boğumlu dallar,まっすぐ、またはごつごつした枝,곧거나 울퉁불퉁한 가지,笔直或多节的树枝,筆直或多節的樹枝
+Hur många grenar som växer upp ur roten,Hur många grenar som växer upp ur roten,How many branches grow up from the root,Wie viele Äste aus der Wurzel wachsen,Combien de branches poussent depuis la racine,Cuántas ramas crecen desde la raíz,Quantos galhos crescem da raiz,Quanti rami crescono dalla radice,Ile gałęzi wyrasta z korzenia,Сколько ветвей растёт от корня,Kökten kaç dal çıktığı,根元から伸びる枝の数,뿌리에서 자라는 가지의 수,从根部长出多少树枝,從根部長出多少樹枝
+Upprätt eller utbredd,Upprätt eller utbredd,Upright or spreading,Aufrecht oder ausladend,Dressé ou étalé,Erguido o extendido,Ereto ou espalhado,Eretto o allargato,Wzniesiony albo rozłożysty,Прямой или раскидистый,Dik ya da yayvan,直立、または横に広がる,곧게 서거나 옆으로 퍼지거나,直立或展开,直立或展開
+Hur tät busken är,Hur tät busken är,How dense the bush is,Wie dicht der Busch ist,La densité du buisson,Lo denso que es el arbusto,A densidade do arbusto,Quanto è fitto il cespuglio,Jak gęsty jest krzew,Насколько густой куст,Çalının ne kadar sık olduğu,低木の密度,덤불의 빽빽함,灌木有多密,灌木有多密
+Blom/bär,Blom/bär,Blossom/berries,Blüten/Beeren,Fleurs/baies,Flores/bayas,Flores/frutinhas,Fiori/bacche,Kwiaty/jagody,Цветы/ягоды,Çiçek/meyve,花／実,꽃/열매,花/浆果,花/漿果
+Blommor eller bär på busken,Blommor eller bär på busken,Flowers or berries on the bush,Blüten oder Beeren am Busch,Des fleurs ou des baies sur le buisson,Flores o bayas en el arbusto,Flores ou frutinhas no arbusto,Fiori o bacche sul cespuglio,Kwiaty lub jagody na krzewie,Цветы или ягоды на кусте,Çalıda çiçekler veya meyveler,低木の花や実,덤불의 꽃이나 열매,灌木上的花或浆果,灌木上的花或漿果
+Hur stora blommorna eller bären är,Hur stora blommorna eller bären är,How big the flowers or berries are,Wie groß die Blüten oder Beeren sind,La taille des fleurs ou des baies,Lo grandes que son las flores o bayas,O tamanho das flores ou frutinhas,Quanto sono grandi fiori o bacche,Jak duże są kwiaty lub jagody,Насколько велики цветы или ягоды,Çiçeklerin veya meyvelerin ne kadar büyük olduğu,花や実の大きさ,꽃이나 열매의 크기,花或浆果有多大,花或漿果有多大
+Hur hög ormbunken är,Hur hög ormbunken är,How tall the fern is,Wie hoch der Farn ist,La hauteur de la fougère,Lo alto que es el helecho,A altura da samambaia,Quanto è alta la felce,Jak wysoka jest paproć,Какой высоты папоротник,Eğrelti otunun ne kadar uzun olduğu,シダの高さ,고사리의 높이,蕨类有多高,蕨類有多高
+Blad,Blad,Fronds,Wedel,Frondes,Frondas,Frondes,Fronde,Liście,Вайи,Yapraklar,葉,잎,叶片,葉片
+Hur många blad som växer ur mitten,Hur många blad som växer ur mitten,How many fronds grow from the middle,Wie viele Wedel aus der Mitte wachsen,Combien de frondes poussent du centre,Cuántas frondas crecen del centro,Quantas frondes crescem do centro,Quante fronde crescono dal centro,Ile liści wyrasta ze środka,Сколько вай растёт из центра,Ortadan kaç yaprak çıktığı,中心から伸びる葉の数,가운데서 자라는 잎의 수,从中心长出多少叶片,從中心長出多少葉片
+Böjning,Böjning,Bend,Biegung,Courbure,Curvatura,Curvatura,Curvatura,Wygięcie,Изгиб,Bükülme,しなり,휨,弯垂,彎垂
+Hur mycket bladen böjer sig ner,Hur mycket bladen böjer sig ner,How much the fronds bend down,Wie stark sich die Wedel nach unten biegen,À quel point les frondes se courbent vers le bas,Cuánto se doblan las frondas hacia abajo,Quanto as frondes se curvam para baixo,Quanto si piegano in giù le fronde,Jak bardzo liście wyginają się w dół,Насколько вайи изгибаются вниз,Yaprakların aşağı ne kadar büküldüğü,葉が下にしなる具合,잎이 아래로 휘는 정도,叶片向下弯多少,葉片向下彎多少
+Hur breda bladen är,Hur breda bladen är,How wide the fronds are,Wie breit die Wedel sind,La largeur des frondes,Lo anchas que son las frondas,A largura das frondes,Quanto sono larghe le fronde,Jak szerokie są liście,Какой ширины вайи,Yaprakların ne kadar geniş olduğu,葉の幅,잎의 폭,叶片有多宽,葉片有多寬
+Hur höga blommorna är,Hur höga blommorna är,How tall the flowers are,Wie hoch die Blumen sind,La hauteur des fleurs,Lo altas que son las flores,A altura das flores,Quanto sono alti i fiori,Jak wysokie są kwiaty,Какой высоты цветы,Çiçeklerin ne kadar uzun olduğu,花の高さ,꽃의 높이,花有多高,花有多高
+Hur mycket de skiljer sig i höjd,Hur mycket de skiljer sig i höjd,How much they differ in height,Wie sehr sie sich in der Höhe unterscheiden,À quel point elles diffèrent en hauteur,Cuánto difieren en altura,Quanto diferem em altura,Quanto differiscono in altezza,Jak bardzo różnią się wysokością,Насколько они различаются по высоте,Boyca ne kadar farklı oldukları,高さの違い,높이 차이,高度相差多少,高度相差多少
+Stjälkar,Stjälkar,Stems,Stiele,Tiges,Tallos,Hastes,Steli,Łodygi,Стебли,Saplar,茎,줄기,花茎,花莖
+Hur många blommor i varje tuva,Hur många blommor i varje tuva,How many flowers in each tuft,Wie viele Blumen in jedem Büschel,Combien de fleurs par touffe,Cuántas flores en cada mata,Quantas flores em cada tufo,Quanti fiori in ogni ciuffo,Ile kwiatów w każdej kępce,Сколько цветов в каждом пучке,Her öbekte kaç çiçek olduğu,株ごとの花の数,포기마다 꽃의 수,每丛有多少朵花,每叢有多少朵花
+Kronblad,Kronblad,Petals,Blütenblätter,Pétales,Pétalos,Pétalas,Petali,Płatki,Лепестки,Taç yapraklar,花びら,꽃잎,花瓣,花瓣
+Hur många kronblad varje blomma har,Hur många kronblad varje blomma har,How many petals each flower has,Wie viele Blütenblätter jede Blume hat,Combien de pétales a chaque fleur,Cuántos pétalos tiene cada flor,Quantas pétalas cada flor tem,Quanti petali ha ogni fiore,Ile płatków ma każdy kwiat,Сколько лепестков у каждого цветка,Her çiçeğin kaç taç yaprağı olduğu,花ごとの花びらの数,꽃마다 꽃잎의 수,每朵花有多少花瓣,每朵花有多少花瓣
+Blomstorlek,Blomstorlek,Flower size,Blütengröße,Taille des fleurs,Tamaño de flor,Tamanho da flor,Dimensione del fiore,Wielkość kwiatów,Размер цветка,Çiçek boyutu,花の大きさ,꽃 크기,花朵大小,花朵大小
+Hur stora blommorna är,Hur stora blommorna är,How big the flowers are,Wie groß die Blüten sind,La taille des fleurs,Lo grandes que son las flores,O tamanho das flores,Quanto sono grandi i fiori,Jak duże są kwiaty,Насколько велики цветы,Çiçeklerin ne kadar büyük olduğu,花の大きさ,꽃의 크기,花有多大,花有多大
+Kupning,Kupning,Cupping,Wölbung,Creusement,Copa,Concavidade,Coppa,Wklęsłość,Чашечка,Çanaklık,くぼみ,오목함,杯状,杯狀
+"Platta som en prästkrage, eller kupade som en tulpan","Platta som en prästkrage, eller kupade som en tulpan","Flat like a daisy, or cupped like a tulip","Flach wie ein Gänseblümchen, oder gewölbt wie eine Tulpe","Plate comme une marguerite, ou creuse comme une tulipe","Plana como una margarita, o en copa como un tulipán","Plana como uma margarida, ou em taça como uma tulipa","Piatto come una margherita, o a coppa come un tulipano","Płaski jak stokrotka, albo w kształcie kielicha jak tulipan","Плоский, как ромашка, или чашей, как тюльпан","Papatya gibi düz, ya da lale gibi çanak",デイジーのように平ら、またはチューリップのようにカップ状,"데이지처럼 납작하게, 또는 튤립처럼 오목하게",像雏菊一样平，或像郁金香一样呈杯状,像雛菊一樣平，或像鬱金香一樣呈杯狀
+Hur stor varje klövertuva är,Hur stor varje klövertuva är,How big each clover tuft is,Wie groß jedes Kleebüschel ist,La taille de chaque touffe de trèfle,Lo grande que es cada mata de trébol,O tamanho de cada tufo de trevo,Quanto è grande ogni ciuffo di trifoglio,Jak duża jest każda kępka koniczyny,Насколько велик каждый пучок клевера,Her yonca öbeğinin ne kadar büyük olduğu,クローバーの株の大きさ,클로버 포기의 크기,每丛三叶草有多大,每叢三葉草有多大
+Hur mycket tuvorna skiljer sig,Hur mycket tuvorna skiljer sig,How much the tufts differ,Wie sehr sich die Büschel unterscheiden,À quel point les touffes diffèrent,Cuánto difieren las matas,Quanto os tufos diferem,Quanto differiscono i ciuffi,Jak bardzo kępki się różnią,Насколько различаются пучки,Öbeklerin ne kadar farklı olduğu,株ごとの違い,포기끼리의 차이,各丛相差多少,各叢相差多少
+Täthet,Täthet,Density,Dichte,Densité,Densidad,Densidade,Densità,Gęstość,Плотность,Yoğunluk,密度,밀도,密度,密度
+Hur många blad i en tuva,Hur många blad i en tuva,How many leaves in a tuft,Wie viele Blätter in einem Büschel,Combien de feuilles par touffe,Cuántas hojas en una mata,Quantas folhas em um tufo,Quante foglie in un ciuffo,Ile liści w kępce,Сколько листьев в пучке,Bir öbekte kaç yaprak olduğu,株ごとの葉の数,포기마다 잎의 수,每丛有多少叶子,每叢有多少葉子
+Hur många blomhuvuden,Hur många blomhuvuden,How many flower heads,Wie viele Blütenköpfe,Combien de têtes de fleurs,Cuántas cabezuelas,Quantas cabeças de flor,Quante teste di fiore,Ile główek kwiatów,Сколько соцветий,Kaç çiçek başı olduğu,花の数,꽃송이의 수,有多少花头,有多少花頭
+Hur höga svamparna är,Hur höga svamparna är,How tall the mushrooms are,Wie hoch die Pilze sind,La hauteur des champignons,Lo altas que son las setas,A altura dos cogumelos,Quanto sono alti i funghi,Jak wysokie są grzyby,Какой высоты грибы,Mantarların ne kadar uzun olduğu,キノコの高さ,버섯의 높이,蘑菇有多高,蘑菇有多高
+Antal,Antal,Count,Anzahl,Nombre,Cantidad,Quantidade,Numero,Liczba,Количество,Sayı,数,개수,数量,數量
+Hur många svampar i varje klunga,Hur många svampar i varje klunga,How many mushrooms in each cluster,Wie viele Pilze in jeder Gruppe,Combien de champignons par groupe,Cuántas setas en cada grupo,Quantos cogumelos em cada grupo,Quanti funghi in ogni gruppo,Ile grzybów w każdej grupie,Сколько грибов в каждой группе,Her kümede kaç mantar olduğu,かたまりごとのキノコの数,무리마다 버섯의 수,每簇有多少蘑菇,每簇有多少蘑菇
+Hattbredd,Hattbredd,Cap width,Hutbreite,Largeur du chapeau,Ancho del sombrero,Largura do chapéu,Larghezza del cappello,Szerokość kapelusza,Ширина шляпки,Şapka genişliği,かさの幅,갓 폭,菌盖宽度,菌傘寬度
+Hur breda hattarna är,Hur breda hattarna är,How wide the caps are,Wie breit die Hüte sind,La largeur des chapeaux,Lo anchos que son los sombreros,A largura dos chapéus,Quanto sono larghi i cappelli,Jak szerokie są kapelusze,Какой ширины шляпки,Şapkaların ne kadar geniş olduğu,かさの幅,갓의 폭,菌盖有多宽,菌傘有多寬
+Hattform,Hattform,Cap shape,Hutform,Forme du chapeau,Forma del sombrero,Forma do chapéu,Forma del cappello,Kształt kapelusza,Форма шляпки,Şapka şekli,かさの形,갓 모양,菌盖形状,菌傘形狀
+"Platt, välvd eller klockformad hatt","Platt, välvd eller klockformad hatt","A flat, domed or bell-shaped cap","Ein flacher, gewölbter oder glockenförmiger Hut","Un chapeau plat, bombé ou en cloche","Un sombrero plano, abombado o acampanado","Um chapéu plano, abaulado ou em sino","Un cappello piatto, a cupola o a campana","Płaski, wypukły albo dzwonkowaty kapelusz","Плоская, выпуклая или колокольчатая шляпка","Düz, kubbeli ya da çan biçimli bir şapka",平ら、ドーム型、または釣り鐘型のかさ,"납작한, 둥근 또는 종 모양의 갓",扁平、圆顶或钟形的菌盖,扁平、圓頂或鐘形的菌傘
+Prickar,Prickar,Spots,Punkte,Points,Motas,Pintas,Puntini,Kropki,Крапинки,Benekler,斑点,점,斑点,斑點
+"Vita prickar på hatten, som en flugsvamp","Vita prickar på hatten, som en flugsvamp","White spots on the cap, like a fly agaric","Weiße Punkte auf dem Hut, wie beim Fliegenpilz","Des points blancs sur le chapeau, comme une amanite tue-mouches","Motas blancas en el sombrero, como una amanita","Pintas brancas no chapéu, como um agário-das-moscas","Puntini bianchi sul cappello, come un'amanita muscaria","Białe kropki na kapeluszu, jak u muchomora","Белые крапинки на шляпке, как у мухомора",Şapkada sinek mantarı gibi beyaz benekler,ベニテングタケのような白い斑点,광대버섯처럼 갓의 흰 점,菌盖上的白色斑点，像毒蝇伞,菌傘上的白色斑點，像毒蠅傘
+Hur högt gräset är,Hur högt gräset är,How tall the grass is,Wie hoch das Gras ist,La hauteur de l'herbe,Lo alta que es la hierba,A altura do capim,Quanto è alta l'erba,Jak wysoka jest trawa,Какой высоты трава,Çimenin ne kadar uzun olduğu,草の高さ,풀의 높이,草有多高,草有多高
+Hur mycket tuvorna skiljer sig i höjd,Hur mycket tuvorna skiljer sig i höjd,How much the tufts differ in height,Wie sehr sich die Büschel in der Höhe unterscheiden,À quel point les touffes diffèrent en hauteur,Cuánto difieren las matas en altura,Quanto os tufos diferem em altura,Quanto differiscono i ciuffi in altezza,Jak bardzo kępki różnią się wysokością,Насколько пучки различаются по высоте,Öbeklerin boyca ne kadar farklı olduğu,株ごとの高さの違い,포기끼리의 높이 차이,草丛之间的高度相差多少,草叢之間的高度相差多少
+Strån,Strån,Blades,Halme,Brins,Briznas,Folhas,Fili,Źdźbła,Травинки,Çim yaprakları,葉,풀잎,草叶,草葉
+Hur många strån i varje tuva,Hur många strån i varje tuva,How many blades in each tuft,Wie viele Halme in jedem Büschel,Combien de brins par touffe,Cuántas briznas en cada mata,Quantas folhas em cada tufo,Quanti fili in ogni ciuffo,Ile źdźbeł w każdej kępce,Сколько травинок в каждом пучке,Her öbekte kaç çim yaprağı olduğu,株ごとの葉の数,포기마다 풀잎의 수,每丛有多少草叶,每叢有多少草葉
+"Raka strån, eller böjda som i vind","Raka strån, eller böjda som i vind","Straight blades, or bent as in wind","Gerade Halme, oder gebogen wie im Wind","Brins droits, ou courbés comme dans le vent","Briznas rectas, o dobladas como por el viento","Folhas retas, ou dobradas como no vento","Fili dritti, o piegati come dal vento","Proste źdźbła, albo wygięte jak na wietrze","Прямые травинки, или согнутые, как от ветра","Düz yapraklar, ya da rüzgârdaki gibi eğik",まっすぐな葉、または風になびくように曲がった葉,"곧은 풀잎, 또는 바람에 휜 듯한 풀잎",笔直的草叶，或像被风吹弯,筆直的草葉，或像被風吹彎
+Hur breda strånа är,Hur breda strånа är,How wide the blades are,Wie breit die Halme sind,La largeur des brins,Lo anchas que son las briznas,A largura das folhas,Quanto sono larghi i fili,Jak szerokie są źdźbła,Какой ширины травинки,Çim yapraklarının ne kadar geniş olduğu,葉の幅,풀잎의 폭,草叶有多宽,草葉有多寬
+Hur breda stråna är,Hur breda stråna är,How wide the blades are,Wie breit die Halme sind,La largeur des brins,Lo anchas que son las briznas,A largura das folhas,Quanto sono larghi i fili,Jak szerokie są źdźbła,Какой ширины травинки,Çim yapraklarının ne kadar geniş olduğu,葉の幅,풀잎의 폭,草叶有多宽,草葉有多寬
+Spridning,Spridning,Spread,Streuung,Étalement,Dispersión,Espalhamento,Dispersione,Rozłożenie,Разброс,Yayılma,広がり,퍼짐,散开,散開
+"Tät tuva, eller utspridd","Tät tuva, eller utspridd","A tight tuft, or spread out","Ein dichtes Büschel, oder ausgebreitet","Une touffe serrée, ou étalée","Una mata apretada, o extendida","Um tufo apertado, ou espalhado","Un ciuffo stretto, o sparso","Zwarta kępka, albo rozłożona","Плотный пучок, или раскинутый","Sıkı bir öbek, ya da yayılmış",ぎゅっとした株、または広がった株,"촘촘한 포기, 또는 퍼진 포기",紧密的一丛，或散开,緊密的一叢，或散開
+Vippor,Vippor,Seed heads,Samenstände,Épis,Espigas,Sementes,Spighe,Kłosy,Колоски,Tohum başları,穂,이삭,穗,穗
+Fröställningar ovanför stråna,Fröställningar ovanför stråna,Seed heads above the blades,Samenstände über den Halmen,Des épis au-dessus des brins,Espigas sobre las briznas,Espigas de sementes acima das folhas,Spighe sopra i fili,Kłosy nad źdźbłami,Колоски над травинками,Çim yapraklarının üstünde tohum başları,葉の上の穂,풀잎 위의 이삭,草叶上方的穗,草葉上方的穗
+Gräsfärg,Gräsfärg,Grass colour,Grasfarbe,Couleur de l'herbe,Color de la hierba,Cor do capim,Colore dell'erba,Kolor trawy,Цвет травы,Çim rengi,草の色,풀 색,草色,草色
+Hur mycket gräset tar efter gräsmattan; noll ger den egna färgen,Hur mycket gräset tar efter gräsmattan; noll ger den egna färgen,How much it takes after the lawn; zero keeps its own colour,Wie sehr es dem Rasen ähnelt; null behält die eigene Farbe,À quel point elle ressemble à la pelouse ; zéro garde sa propre couleur,Cuánto se parece al césped; cero conserva su propio color,Quanto se parece com o gramado; zero mantém a própria cor,Quanto somiglia al prato; zero mantiene il suo colore,Jak bardzo przypomina trawnik; zero zachowuje własny kolor,Насколько она похожа на газон; ноль сохраняет свой цвет,Çimenliğe ne kadar benzediği; sıfır kendi rengini korur,芝生の色にどれだけ合わせるか。ゼロで元の色のまま,잔디 색을 얼마나 따를지. 0이면 제 색을 유지,有多像草坪；为零时保持自己的颜色,有多像草坪；為零時保持自己的顏色
+Hur stor saken är,Hur stor saken är,How big the thing is,Wie groß das Ding ist,La taille de l'objet,Lo grande que es la cosa,O tamanho da coisa,Quanto è grande la cosa,Jak duża jest rzecz,Насколько велика вещь,Şeyin ne kadar büyük olduğu,物の大きさ,물건의 크기,这个东西有多大,這個東西有多大
+Ljusstyrka,Ljusstyrka,Brightness,Helligkeit,Luminosité,Brillo,Brilho,Luminosità,Jasność,Яркость,Parlaklık,明るさ,밝기,亮度,亮度
+Hur starkt det lyser,Hur starkt det lyser,How brightly it shines,Wie hell es leuchtet,L'intensité de sa lueur,Con qué intensidad brilla,Quão forte brilha,Quanto brilla,Jak jasno świeci,Насколько ярко светит,Ne kadar parlak ışıldadığı,光の強さ,빛나는 세기,发光多亮,發光多亮
+Hur stor den är,Hur stor den är,How big it is,Wie groß es ist,Sa taille,Lo grande que es,O tamanho,Quanto è grande,Jak duże to jest,Насколько велико,Ne kadar büyük olduğu,大きさ,크기,有多大,有多大
+Tjocklek,Tjocklek,Thickness,Dicke,Épaisseur,Grosor,Espessura,Spessore,Grubość,Толщина,Kalınlık,太さ,두께,厚度,厚度
+Hur grov den är,Hur grov den är,How thick it is,Wie dick es ist,Son épaisseur,Lo grueso que es,A espessura,Quanto è spesso,Jak grube to jest,Насколько толсто,Ne kadar kalın olduğu,太さ,두께,有多厚,有多厚
+Hur mossig den är,Hur mossig den är,How mossy it is,Wie moosig es ist,À quel point il est moussu,Lo musgoso que está,Quão musgoso está,Quanto è muschioso,Jak bardzo jest omszałe,Насколько замшело,Ne kadar yosunlu olduğu,苔むし具合,이끼 낀 정도,有多少苔藓,有多少苔蘚
+Svampar,Svampar,Fungi,Pilze,Champignons,Hongos,Fungos,Funghi,Huby,Грибы-трутовики,Mantarlar,キノコ,버섯,菌类,菌類
+Tickor som växer på den,Tickor som växer på den,Bracket fungi growing on it,"Baumpilze, die darauf wachsen",Des polypores qui y poussent,Hongos de repisa que crecen en él,Orelhas-de-pau crescendo nele,Funghi a mensola che ci crescono sopra,Huby rosnące na nim,"Трутовики, растущие на нём",Üzerinde büyüyen raf mantarları,生えているサルノコシカケ,위에 자라는 선반버섯,长在上面的层孔菌,長在上面的層孔菌
+Ljus och eld,Ljus och eld,Light and fire,Licht und Feuer,Lumière et feu,Luz y fuego,Luz e fogo,Luce e fuoco,Światło i ogień,Свет и огонь,Işık ve ateş,光と火,빛과 불,光与火,光與火
+Läger,Läger,Camp,Lager,Camp,Campamento,Acampamento,Accampamento,Obóz,Лагерь,Kamp,キャンプ,야영,营地,營地
+Ved och verktyg,Ved och verktyg,Wood and tools,Holz und Werkzeug,Bois et outils,Madera y herramientas,Madeira e ferramentas,Legno e attrezzi,Drewno i narzędzia,Дерево и инструменты,Odun ve aletler,木と道具,나무와 도구,木头与工具,木頭與工具
+Smått,Smått,Small things,Kleinkram,Petites choses,Cosas pequeñas,Coisas pequenas,Piccole cose,Drobiazgi,Мелочи,Küçük şeyler,小物,작은 물건,小物件,小物件
+Färg,Färg,Colour,Farbe,Couleur,Color,Cor,Colore,Kolor,Цвет,Renk,色,색,颜色,顏色
+Färg 2,Färg 2,Colour 2,Farbe 2,Couleur 2,Color 2,Cor 2,Colore 2,Kolor 2,Цвет 2,Renk 2,色2,색 2,颜色 2,顏色 2
+Trä,Trä,Wood,Holz,Bois,Madera,Madeira,Legno,Drewno,Дерево,Odun,木,나무,木头,木頭
+Löv,Löv,Leaves,Blätter,Feuilles,Hojas,Folhas,Foglie,Liście,Листья,Yapraklar,葉,잎,叶子,葉子
+Barr,Barr,Needles,Nadeln,Aiguilles,Agujas,Agulhas,Aghi,Igły,Хвоя,İğneler,針葉,솔잎,针叶,針葉
+Mitt,Mitt,Centre,Mitte,Cœur,Centro,Centro,Centro,Środek,Центр,Orta,中心,가운데,中心,中心
+Blomma,Blomma,Flower,Blüte,Fleur,Flor,Flor,Fiore,Kwiat,Цветок,Çiçek,花,꽃,花,花
+Hatt,Hatt,Cap,Hut,Chapeau,Sombrero,Chapéu,Cappello,Kapelusz,Шляпка,Şapka,かさ,갓,菌盖,菌傘
+Fot,Fot,Stem,Stiel,Tige,Tallo,Haste,Gambo,Trzon,Ножка,Sap,柄,대,茎,莖
+Strå,Strå,Blade,Halm,Brin,Brizna,Folha,Filo,Źdźbło,Травинка,Çim yaprağı,葉,풀잎,草叶,草葉
+Vippa,Vippa,Seed head,Samenstand,Épi,Espiga,Espiga,Spiga,Kłos,Колосок,Tohum başı,穂,이삭,穗,穗
+Träd,Träd,Trees,Bäume,Arbres,Árboles,Árvores,Alberi,Drzewa,Деревья,Ağaçlar,木,나무,树木,樹木
+Buskar,Buskar,Bushes,Büsche,Buissons,Arbustos,Arbustos,Cespugli,Krzewy,Кусты,Çalılar,低木,덤불,灌木,灌木
+Stenar,Stenar,Stones,Steine,Pierres,Piedras,Pedras,Pietre,Kamienie,Камни,Taşlar,石,돌,石头,石頭
+Död ved,Död ved,Dead wood,Totholz,Bois mort,Madera muerta,Madeira morta,Legno morto,Martwe drewno,Сухостой,Kuru odun,枯れ木,죽은 나무,枯木,枯木
+Vid vattnet,Vid vattnet,By the water,Am Wasser,Au bord de l'eau,Junto al agua,Perto da água,Vicino all'acqua,Nad wodą,У воды,Su kenarında,水辺,물가,水边,水邊
+Gräs,Gräs,Grass,Gras,Herbe,Hierba,Grama,Erba,Trawa,Трава,Çimen,草,풀,草,草
+Måla gräs,Måla gräs,Paint grass,Gras malen,Peindre l'herbe,Pintar hierba,Pintar grama,Dipingi erba,Maluj trawę,Рисовать траву,Çimen boya,草を塗る,풀 칠하기,绘制草地,繪製草地
+Plattor,Plattor,Paving,Pflaster,Pavés,Empedrado,Calçamento,Lastricato,Bruk,Мощение,Kaldırım,石畳,포장,铺路,鋪面
+Lagda stenplattor,Lagda stenplattor,Laid paving stones,Verlegte Pflastersteine,Pavés posés,Adoquines colocados,Pedras de calçamento assentadas,Lastre posate,Ułożone kamienie brukowe,Уложенная брусчатка,Döşenmiş kaldırım taşları,敷いた敷石,깐 포장석,铺好的铺路石,鋪好的鋪路石
+Lösa stenar i olika storlekar,Lösa stenar i olika storlekar,Loose stones of all sizes,Lose Steine in allen Größen,Pierres en vrac de toutes tailles,Piedras sueltas de todos los tamaños,Pedras soltas de todos os tamanhos,Pietre sciolte di ogni misura,Luźne kamienie wszelkich rozmiarów,Россыпь камней всех размеров,Her boyda gevşek taşlar,いろいろな大きさの石,온갖 크기의 흩어진 돌,各种大小的散石,各種大小的散石
+Sand,Sand,Sand,Sand,Sable,Arena,Areia,Sabbia,Piasek,Песок,Kum,砂,모래,沙,沙
+Måla sand,Måla sand,Paint sand,Sand malen,Peindre le sable,Pintar arena,Pintar areia,Dipingi sabbia,Maluj piasek,Рисовать песок,Kum boya,砂を塗る,모래 칠하기,绘制沙地,繪製沙地
+Måla mossa,Måla mossa,Paint moss,Moos malen,Peindre la mousse,Pintar musgo,Pintar musgo,Dipingi muschio,Maluj mech,Рисовать мох,Yosun boya,苔を塗る,이끼 칠하기,绘制苔藓,繪製苔蘚
+Jord,Jord,Soil,Erde,Terre,Tierra,Terra,Terra,Ziemia,Земля,Toprak,土,흙,泥土,泥土
+Måla jord,Måla jord,Paint soil,Erde malen,Peindre la terre,Pintar tierra,Pintar terra,Dipingi terra,Maluj ziemię,Рисовать землю,Toprak boya,土を塗る,흙 칠하기,绘制泥土,繪製泥土
+Meny,Meny,Menu,Menü,Menu,Menú,Menu,Menu,Menu,Меню,Menü,メニュー,메뉴,菜单,選單
+"Mina öar, inställningar och mer (Esc)","Mina öar, inställningar och mer (Esc)","My islands, settings and more (Esc)","Meine Inseln, Einstellungen und mehr (Esc)","Mes îles, paramètres et plus (Échap)","Mis islas, ajustes y más (Esc)","Minhas ilhas, configurações e mais (Esc)","Le mie isole, impostazioni e altro (Esc)","Moje wyspy, ustawienia i więcej (Esc)","Мои острова, настройки и прочее (Esc)","Adalarım, ayarlar ve dahası (Esc)",わたしの島、設定など（Esc）,"내 섬, 설정 등 (Esc)",我的岛屿、设置等（Esc）,我的島嶼、設定等（Esc）
+Ångra,Ångra,Undo,Rückgängig,Annuler,Deshacer,Desfazer,Annulla,Cofnij,Отменить,Geri al,元に戻す,실행 취소,撤销,復原
+Gör om,Gör om,Redo,Wiederholen,Rétablir,Rehacer,Refazer,Ripeti,Ponów,Повторить,Yinele,やり直す,다시 실행,重做,重做
+Göm panelen (Tab),Göm panelen (Tab),Hide the panel (Tab),Leiste ausblenden (Tab),Masquer le panneau (Tab),Ocultar el panel (Tab),Esconder o painel (Tab),Nascondi il pannello (Tab),Ukryj panel (Tab),Скрыть панель (Tab),Paneli gizle (Tab),パネルを隠す（Tab）,패널 숨기기 (Tab),隐藏面板（Tab）,隱藏面板（Tab）
+Mark,Mark,Ground,Boden,Sol,Terreno,Terreno,Terreno,Teren,Земля,Zemin,地面,땅,地面,地面
+Växter,Växter,Plants,Pflanzen,Plantes,Plantas,Plantas,Piante,Rośliny,Растения,Bitkiler,植物,식물,植物,植物
+Ruiner,Ruiner,Ruins,Ruinen,Ruines,Ruinas,Ruínas,Rovine,Ruiny,Руины,Harabeler,遺跡,유적,遗迹,遺跡
+Prylar,Prylar,Things,Dinge,Objets,Objetos,Objetos,Oggetti,Rzeczy,Вещи,Eşyalar,小物,물건,物品,物品
+Väder,Väder,Weather,Wetter,Météo,Clima,Clima,Meteo,Pogoda,Погода,Hava,天気,날씨,天气,天氣
+Ljus,Ljus,Light,Licht,Lumière,Luz,Luz,Luce,Światło,Свет,Işık,光,빛,光照,光線
+Kamera,Kamera,Camera,Kamera,Caméra,Cámara,Câmera,Fotocamera,Kamera,Камера,Kamera,カメラ,카메라,镜头,鏡頭
+Export,Export,Export,Export,Exporter,Exportar,Exportar,Esporta,Eksport,Экспорт,Dışa aktar,書き出し,내보내기,导出,匯出
+Verktyg  ›,Verktyg  ›,Tools  ›,Werkzeuge  ›,Outils  ›,Herramientas  ›,Ferramentas  ›,Strumenti  ›,Narzędzia  ›,Инструменты  ›,Araçlar  ›,ツール  ›,도구  ›,工具  ›,工具  ›
+Visa panelen (Tab),Visa panelen (Tab),Show the panel (Tab),Leiste einblenden (Tab),Afficher le panneau (Tab),Mostrar el panel (Tab),Mostrar o painel (Tab),Mostra il pannello (Tab),Pokaż panel (Tab),Показать панель (Tab),Paneli göster (Tab),パネルを表示（Tab）,패널 보이기 (Tab),显示面板（Tab）,顯示面板（Tab）
+Forma,Forma,Shape,Form,Forme,Forma,Forma,Forma,Kształt,Форма,Şekil,形,모양,形状,形狀
+Höj,Höj,Raise,Anheben,Élever,Elevar,Elevar,Alza,Podnieś,Поднять,Yükselt,盛る,높이기,抬高,抬高
+Höj marken (Shift: sänk),Höj marken (Shift: sänk),Raise the ground (Shift: lower),Den Boden anheben (Umschalt: absenken),Élever le sol (Maj : abaisser),Elevar el terreno (Mayús: bajar),Elevar o terreno (Shift: baixar),Alza il terreno (Maiusc: abbassa),Podnieś teren (Shift: obniż),Поднять землю (Shift: опустить),Zemini yükselt (Shift: alçalt),地面を盛る（Shift：掘る）,땅 높이기 (Shift: 낮추기),抬高地面（Shift：降低）,抬高地面（Shift：降低）
+Sänk,Sänk,Lower,Absenken,Abaisser,Bajar,Baixar,Abbassa,Obniż,Опустить,Alçalt,掘る,낮추기,降低,降低
+Sänk marken (Shift: höj),Sänk marken (Shift: höj),Lower the ground (Shift: raise),Den Boden absenken (Umschalt: anheben),Abaisser le sol (Maj : élever),Bajar el terreno (Mayús: elevar),Baixar o terreno (Shift: elevar),Abbassa il terreno (Maiusc: alza),Obniż teren (Shift: podnieś),Опустить землю (Shift: поднять),Zemini alçalt (Shift: yükselt),地面を掘る（Shift：盛る）,땅 낮추기 (Shift: 높이기),降低地面（Shift：抬高）,降低地面（Shift：抬高）
+Jämna,Jämna,Smooth,Glätten,Lisser,Suavizar,Suavizar,Leviga,Wygładź,Сгладить,Düzelt,ならす,고르기,平滑,平滑
+Jämna ut gropar och toppar,Jämna ut gropar och toppar,Smooth out hollows and bumps,Mulden und Buckel glätten,Lisser les creux et les bosses,Suavizar hoyos y bultos,Suavizar buracos e saliências,Leviga buche e gobbe,Wygładź dołki i garby,Сгладить ямы и бугры,Çukurları ve tümsekleri düzelt,くぼみやでこぼこをならす,움푹한 곳과 혹을 고르게,抚平凹坑和凸起,撫平凹坑和凸起
+Platta,Platta,Flatten,Ebnen,Aplanir,Aplanar,Nivelar,Spiana,Spłaszcz,Выровнять,Düzle,平らにする,평평하게,整平,整平
+Platta till på höjden där du börjar dra,Platta till på höjden där du börjar dra,Flatten to the height where you start,"Auf die Höhe ebnen, wo du anfängst",Aplanir à la hauteur où tu commences,Aplanar a la altura donde empiezas,Nivelar na altura onde você começa,Spiana all'altezza da cui parti,"Spłaszcz do wysokości, od której zaczynasz","Выровнять до высоты, с которой начинаешь",Başladığın yükseklikte düzle,始めた場所の高さで平らにする,시작한 곳의 높이로 평평하게,整平到你开始处的高度,整平到你開始處的高度
+Rita land,Rita land,Draw land,Land zeichnen,Dessiner la terre,Dibujar tierra,Desenhar terra,Disegna terra,Rysuj ląd,Рисовать сушу,Kara çiz,陸を描く,땅 그리기,绘制陆地,繪製陸地
+Dra ut ön i luften (Shift: sudda),Dra ut ön i luften (Shift: sudda),Draw the island out into the air (Shift: erase),Die Insel in die Luft hinaus zeichnen (Umschalt: radieren),Dessiner l'île dans les airs (Maj : effacer),Dibujar la isla hacia el aire (Mayús: borrar),Desenhar a ilha para fora no ar (Shift: apagar),Disegna l'isola verso l'aria (Maiusc: cancella),Rysuj wyspę w powietrze (Shift: wymaż),Нарисовать остров в воздух (Shift: стереть),Adayı havaya doğru çiz (Shift: sil),島を空中へ描き足す（Shift：消す）,섬을 공중으로 그려 넓히기 (Shift: 지우기),把岛屿向空中画出去（Shift：擦除）,把島嶼向空中畫出去（Shift：擦除）
+Sudda land,Sudda land,Erase land,Land radieren,Effacer la terre,Borrar tierra,Apagar terra,Cancella terra,Wymaż ląd,Стереть сушу,Kara sil,陸を消す,땅 지우기,擦除陆地,擦除陸地
+Ta bort land (Shift: rita),Ta bort land (Shift: rita),Remove land (Shift: draw),Land entfernen (Umschalt: zeichnen),Retirer de la terre (Maj : dessiner),Quitar tierra (Mayús: dibujar),Remover terra (Shift: desenhar),Rimuovi terra (Maiusc: disegna),Usuń ląd (Shift: rysuj),Убрать сушу (Shift: рисовать),Kara kaldır (Shift: çiz),陸を取り除く（Shift：描く）,땅 없애기 (Shift: 그리기),移除陆地（Shift：绘制）,移除陸地（Shift：繪製）
+Undersida,Undersida,Underside,Unterseite,Dessous,Parte inferior,Parte de baixo,Lato inferiore,Spód,Низ,Alt taraf,裏側,밑면,底部,底部
+Sudda under,Sudda under,Carve under,Unterhöhlen,Creuser dessous,Tallar por debajo,Escavar por baixo,Scava sotto,Rzeźb od spodu,Вырезать снизу,Alttan oy,下から削る,아래 깎기,从下方雕刻,從下方雕刻
+"Sudda bort öns undersida nedifrån, upp till det ljusa berget under jorden. Fungerar bäst med kameran under ön (Shift: bygg på igen)","Sudda bort öns undersida nedifrån, upp till det ljusa berget under jorden. Fungerar bäst med kameran under ön (Shift: bygg på igen)","Carve away the island's underside from below, up to the pale rock under the soil. Works best with the camera under the island (Shift: build it back)","Die Unterseite der Insel von unten wegschnitzen, bis zum hellen Fels unter der Erde. Am besten mit der Kamera unter der Insel (Umschalt: wieder aufbauen)","Creuser le dessous de l'île par en bas, jusqu'à la roche claire sous la terre. Marche mieux avec la caméra sous l'île (Maj : reconstruire)","Tallar la parte inferior de la isla desde abajo, hasta la roca clara bajo la tierra. Funciona mejor con la cámara bajo la isla (Mayús: reconstruir)","Escavar a parte de baixo da ilha, até a rocha clara sob a terra. Funciona melhor com a câmera sob a ilha (Shift: reconstruir)","Scava il lato inferiore dell'isola da sotto, fino alla roccia chiara sotto la terra. Funziona meglio con la fotocamera sotto l'isola (Maiusc: ricostruisci)","Wyrzeźb spód wyspy od dołu, aż do jasnej skały pod ziemią. Najlepiej z kamerą pod wyspą (Shift: odbuduj)","Вырезать низ острова снизу, до светлой скалы под землёй. Лучше всего с камерой под островом (Shift: вернуть)","Adanın alt tarafını aşağıdan, topraktaki açık renkli kayaya kadar oy. En iyi kamera adanın altındayken çalışır (Shift: geri yap)",島の裏側を下から削り、土の下の明るい岩まで掘ります。カメラを島の下に置くと使いやすいです（Shift：元に戻す）,섬 밑면을 아래에서 깎아 흙 아래의 밝은 바위까지 파냅니다. 카메라를 섬 아래에 두면 가장 좋습니다 (Shift: 되돌리기),从下方雕去岛屿底部，直到泥土下浅色的岩石。镜头在岛屿下方时效果最好（Shift：恢复）,從下方雕去島嶼底部，直到泥土下淺色的岩石。鏡頭在島嶼下方時效果最好（Shift：恢復）
+Rötter,Rötter,Roots,Wurzeln,Racines,Raíces,Raízes,Radici,Korzenie,Корни,Kökler,根,뿌리,树根,樹根
+"Rita rötter: på marken kryper de över gräs, sten och golv och tippar över kanten; på undersidan och klippan hänger de ner. Reglagen nedanför (Shift: sudda rötter)","Rita rötter: på marken kryper de över gräs, sten och golv och tippar över kanten; på undersidan och klippan hänger de ner. Reglagen nedanför (Shift: sudda rötter)","Draw roots: on the ground they crawl over grass, stone and floors and tip over the edge; on the underside and the cliff they hang down. Dials below (Shift: erase roots)","Wurzeln zeichnen: auf dem Boden kriechen sie über Gras, Stein und Böden und kippen über den Rand; an der Unterseite und der Klippe hängen sie herab. Regler unten (Umschalt: Wurzeln radieren)","Dessiner des racines : au sol elles rampent sur l'herbe, la pierre et les sols et basculent par-dessus le bord ; sous l'île et sur la falaise elles pendent. Réglages en dessous (Maj : effacer les racines)","Dibujar raíces: en el suelo reptan sobre hierba, piedra y suelos y caen por el borde; en la parte inferior y el acantilado cuelgan. Controles abajo (Mayús: borrar raíces)","Desenhar raízes: no chão rastejam sobre grama, pedra e pisos e tombam pela borda; na parte de baixo e no penhasco ficam penduradas. Controles abaixo (Shift: apagar raízes)","Disegna radici: sul terreno strisciano su erba, pietra e pavimenti e scavalcano il bordo; sotto l'isola e sulla scogliera pendono. Controlli sotto (Maiusc: cancella radici)","Rysuj korzenie: na ziemi pełzną po trawie, kamieniu i podłogach i przewieszają się przez krawędź; na spodzie i klifie zwisają. Suwaki poniżej (Shift: wymaż korzenie)","Рисовать корни: на земле они ползут по траве, камню и полу и переваливаются через край; снизу и на обрыве свисают. Регуляторы ниже (Shift: стереть корни)","Kök çiz: zeminde çimen, taş ve zeminler üzerinde sürünür ve kenardan devrilirler; alt tarafta ve uçurumda aşağı sarkarlar. Ayarlar aşağıda (Shift: kök sil)",根を描きます：地面では草や石や床の上を這い、縁から垂れ下がります。裏側や崖では下に垂れます。設定は下にあります（Shift：根を消す）,"뿌리 그리기: 땅에서는 풀, 돌, 바닥 위를 기어가다 가장자리 너머로 넘어가고, 밑면과 절벽에서는 아래로 늘어집니다. 조절은 아래에 (Shift: 뿌리 지우기)",绘制树根：在地面上它们爬过草地、石头和地板并翻过边缘；在底部和悬崖上则向下垂挂。调节项在下方（Shift：擦除树根）,繪製樹根：在地面上它們爬過草地、石頭和地板並翻過邊緣；在底部和懸崖上則向下垂掛。調整項在下方（Shift：擦除樹根）
+Sudda rötter,Sudda rötter,Erase roots,Wurzeln radieren,Effacer les racines,Borrar raíces,Apagar raízes,Cancella radici,Wymaż korzenie,Стереть корни,Kök sil,根を消す,뿌리 지우기,擦除树根,擦除樹根
+Sudda bort delar av rötterna som penseln drar över; det som växer vidare därifrån försvinner också,Sudda bort delar av rötterna som penseln drar över; det som växer vidare därifrån försvinner också,Erase the parts of roots the brush passes over; whatever grows on from there goes too,"Die Teile der Wurzeln radieren, über die der Pinsel fährt; was von dort weiterwächst, verschwindet auch",Effacer les parties de racines où passe le pinceau ; ce qui en repousse disparaît aussi,Borra las partes de raíces por las que pasa el pincel; lo que crece desde ahí también desaparece,Apaga as partes das raízes por onde o pincel passa; o que cresce dali em diante também some,Cancella le parti di radici su cui passa il pennello; anche ciò che cresce da lì sparisce,"Wymaż części korzeni, nad którymi przejdzie pędzel; to, co z nich dalej rośnie, też znika","Стереть части корней, по которым проходит кисть; то, что растёт оттуда дальше, тоже исчезает",Fırçanın geçtiği kök kısımlarını sil; oradan sonra büyüyen her şey de gider,ブラシが通った部分の根を消します。そこから先に伸びた根も消えます,브러시가 지나간 뿌리 부분을 지웁니다. 거기서 뻗어 나간 것도 사라집니다,擦除画笔经过的树根部分；从那里继续长出的也会消失,擦除筆刷經過的樹根部分；從那裡繼續長出的也會消失
+Vatten,Vatten,Water,Wasser,Eau,Agua,Água,Acqua,Woda,Вода,Su,水,물,水,水
+Gräv en damm eller bäck. Når vattnet kanten blir det vattenfall (Shift: torka),Gräv en damm eller bäck. Når vattnet kanten blir det vattenfall (Shift: torka),Dig a pond or a stream. Water that reaches the edge becomes a waterfall (Shift: dry),"Einen Teich oder Bach graben. Wasser, das den Rand erreicht, wird zum Wasserfall (Umschalt: trocknen)",Creuser un étang ou un ruisseau. L'eau qui atteint le bord devient une cascade (Maj : assécher),Cava un estanque o un arroyo. El agua que llega al borde se vuelve cascada (Mayús: secar),Cave um lago ou um riacho. A água que chega à borda vira cachoeira (Shift: secar),Scava uno stagno o un ruscello. L'acqua che raggiunge il bordo diventa una cascata (Maiusc: prosciuga),"Wykop staw albo strumień. Woda, która dotrze do krawędzi, staje się wodospadem (Shift: osusz)","Выкопать пруд или ручей. Вода, достигшая края, становится водопадом (Shift: осушить)",Bir gölet ya da dere kaz. Kenara ulaşan su şelale olur (Shift: kurut),池や小川を掘ります。縁まで届いた水は滝になります（Shift：干す）,연못이나 개울을 팝니다. 가장자리에 닿은 물은 폭포가 됩니다 (Shift: 말리기),挖一个池塘或小溪。流到边缘的水会变成瀑布（Shift：抽干）,挖一個池塘或小溪。流到邊緣的水會變成瀑布（Shift：抽乾）
+Torka,Torka,Dry,Trocknen,Assécher,Secar,Secar,Prosciuga,Osusz,Осушить,Kurut,干す,말리기,抽干,抽乾
+Ta bort vatten och fyll igen gropen (Shift: vatten),Ta bort vatten och fyll igen gropen (Shift: vatten),Take the water away and fill the hollow (Shift: water),Das Wasser wegnehmen und die Mulde füllen (Umschalt: Wasser),Retirer l'eau et combler le creux (Maj : eau),Quitar el agua y rellenar el hueco (Mayús: agua),Tirar a água e preencher o buraco (Shift: água),Togli l'acqua e riempi la buca (Maiusc: acqua),Zabierz wodę i zasyp zagłębienie (Shift: woda),Убрать воду и засыпать яму (Shift: вода),Suyu al ve çukuru doldur (Shift: su),水を抜いてくぼみを埋める（Shift：水）,물을 빼고 움푹한 곳을 메우기 (Shift: 물),抽走水并填平凹坑（Shift：水）,抽走水並填平凹坑（Shift：水）
+Måla,Måla,Paint,Malen,Peindre,Pintar,Pintar,Dipingi,Maluj,Рисовать,Boya,塗る,칠하기,绘制,繪製
+Pensel,Pensel,Brush,Pinsel,Pinceau,Pincel,Pincel,Pennello,Pędzel,Кисть,Fırça,ブラシ,브러시,画笔,筆刷
+Styrka,Styrka,Strength,Stärke,Force,Fuerza,Força,Forza,Siła,Сила,Güç,強さ,세기,强度,強度
+Hur tätt det som målas ut står,Hur tätt det som målas ut står,How close together what is painted stands,Wie dicht das Gemalte steht,À quel point ce qui est peint est serré,Lo juntas que quedan las cosas pintadas,Quão próximo fica o que é pintado,Quanto è fitto ciò che viene dipinto,"Jak gęsto stoi to, co namalowane",Насколько густо стоит нарисованное,Boyananın ne kadar sık durduğu,塗ったものの間隔,칠한 것이 얼마나 촘촘한지,绘制的东西排得多密,繪製的東西排得多密
+Klungor,Klungor,Clumps,Gruppen,Groupes,Grupos,Grupos,Gruppi,Kępy,Скопления,Öbekler,まとまり,무리,成簇,成叢
+"Jämnt utspritt, eller samlat i grupper; småsten samlas kring stenblockens fot","Jämnt utspritt, eller samlat i grupper; småsten samlas kring stenblockens fot","Evenly spread, or gathered in groups; pebbles gather round the boulders","Gleichmäßig verteilt, oder in Gruppen gesammelt; Kiesel sammeln sich um die Findlinge","Réparti uniformément, ou rassemblé en groupes ; les galets se rassemblent autour des rochers","Repartido por igual, o reunido en grupos; los guijarros se reúnen alrededor de los peñascos","Espalhado por igual, ou reunido em grupos; os seixos se juntam ao redor dos pedregulhos","Distribuito in modo uniforme, o raccolto in gruppi; i ciottoli si raccolgono attorno ai massi","Równomiernie rozłożone, albo zebrane w grupy; kamyki gromadzą się wokół głazów","Равномерно, или собрано в группы; галька собирается вокруг валунов","Eşit dağılmış, ya da gruplar halinde toplanmış; çakıllar kaya parçalarının çevresinde toplanır",均等に散らすか、まとめて置くか。小石は大岩のまわりに集まります,"고르게 흩거나, 무리 지어 모으거나. 조약돌은 큰 바위 둘레에 모입니다",均匀分布，或聚成一群；卵石会聚在巨石周围,均勻分布，或聚成一群；卵石會聚在巨石周圍
+Vänster: verktyg   Shift: omvänt   Höger: rotera   Mitten: panorera   Hjul: zooma   [ ]: storlek   Q E: vrid   Tab: göm panelen,Vänster: verktyg   Shift: omvänt   Höger: rotera   Mitten: panorera   Hjul: zooma   [ ]: storlek   Q E: vrid   Tab: göm panelen,Left: tool   Shift: reverse   Right: orbit   Middle: pan   Wheel: zoom   [ ]: size   Q E: turn   Tab: hide panel,Links: Werkzeug   Umschalt: umkehren   Rechts: drehen   Mitte: verschieben   Rad: zoomen   [ ]: Größe   Q E: drehen   Tab: Leiste ausblenden,Gauche : outil   Maj : inverser   Droite : tourner   Milieu : déplacer   Molette : zoom   [ ] : taille   Q E : pivoter   Tab : masquer le panneau,Izq.: herramienta   Mayús: invertir   Der.: girar   Medio: desplazar   Rueda: zoom   [ ]: tamaño   Q E: rotar   Tab: ocultar panel,Esq.: ferramenta   Shift: inverter   Dir.: orbitar   Meio: mover   Roda: zoom   [ ]: tamanho   Q E: girar   Tab: esconder painel,Sinistro: strumento   Maiusc: inverti   Destro: ruota   Centrale: sposta   Rotella: zoom   [ ]: dimensione   Q E: gira   Tab: nascondi pannello,Lewy: narzędzie   Shift: odwróć   Prawy: obrót   Środkowy: przesuń   Kółko: zoom   [ ]: rozmiar   Q E: obróć   Tab: ukryj panel,Левая: инструмент   Shift: наоборот   Правая: вращать   Средняя: сдвигать   Колесо: масштаб   [ ]: размер   Q E: поворот   Tab: скрыть панель,Sol: araç   Shift: tersine   Sağ: döndür   Orta: kaydır   Teker: yakınlaştır   [ ]: boyut   Q E: çevir   Tab: paneli gizle,左：ツール   Shift：反転   右：回転   中：移動   ホイール：ズーム   [ ]：大きさ   Q E：回す   Tab：パネルを隠す,왼쪽: 도구   Shift: 반대로   오른쪽: 회전   가운데: 이동   휠: 확대   [ ]: 크기   Q E: 돌리기   Tab: 패널 숨기기,左键：工具   Shift：反向   右键：环绕   中键：平移   滚轮：缩放   [ ]：大小   Q E：旋转   Tab：隐藏面板,左鍵：工具   Shift：反向   右鍵：環繞   中鍵：平移   滾輪：縮放   [ ]：大小   Q E：旋轉   Tab：隱藏面板
+Ta bort allt under penseln,Ta bort allt under penseln,Remove everything under the brush,Alles unter dem Pinsel entfernen,Tout retirer sous le pinceau,Quitar todo bajo el pincel,Remover tudo sob o pincel,Rimuovi tutto sotto il pennello,Usuń wszystko pod pędzlem,Убрать всё под кистью,Fırçanın altındaki her şeyi kaldır,ブラシの下をすべて取り除く,브러시 아래 모두 없애기,移除画笔下的所有东西,移除筆刷下的所有東西
+Verktyg,Verktyg,Tools,Werkzeuge,Outils,Herramientas,Ferramentas,Strumenti,Narzędzia,Инструменты,Araçlar,ツール,도구,工具,工具
+Ta bort saker,Ta bort saker,Remove things,Dinge entfernen,Retirer des objets,Quitar objetos,Remover objetos,Rimuovi oggetti,Usuń rzeczy,Убрать вещи,Eşyaları kaldır,物を取り除く,물건 없애기,移除物品,移除物品
+. Ändrar också det senast målade,. Ändrar också det senast målade,. Also changes what was painted last,. Ändert auch das zuletzt Gemalte,. Change aussi ce qui a été peint en dernier,. También cambia lo último que se pintó,. Também muda o que foi pintado por último,. Cambia anche ciò che è stato dipinto per ultimo,". Zmienia też to, co namalowano ostatnio",". Также меняет то, что нарисовано последним",. Son boyananı da değiştirir,。最後に塗ったものも変わります,. 마지막에 칠한 것도 바뀝니다,。也会改变最后绘制的内容,。也會改變最後繪製的內容
+Grundstil,Grundstil,Default style,Standardstil,Style par défaut,Estilo por defecto,Estilo padrão,Stile predefinito,Styl domyślny,Стиль по умолчанию,Varsayılan stil,標準スタイル,기본 스타일,默认样式,預設樣式
+Himmel,Himmel,Sky,Himmel,Ciel,Cielo,Céu,Cielo,Niebo,Небо,Gökyüzü,空,하늘,天空,天空
+Tid,Tid,Time,Zeit,Heure,Hora,Hora,Ora,Czas,Время,Zaman,時刻,시간,时间,時間
+Måne,Måne,Moon,Mond,Lune,Luna,Lua,Luna,Księżyc,Луна,Ay,月,달,月亮,月亮
+Moln,Moln,Clouds,Wolken,Nuages,Nubes,Nuvens,Nuvole,Chmury,Облака,Bulutlar,雲,구름,云,雲
+Dimma,Dimma,Mist,Nebel,Brume,Niebla,Névoa,Nebbia,Mgła,Туман,Sis,霧,안개,雾,霧
+Regn,Regn,Rain,Regen,Pluie,Lluvia,Chuva,Pioggia,Deszcz,Дождь,Yağmur,雨,비,雨,雨
+Snö,Snö,Snow,Schnee,Neige,Nieve,Neve,Neve,Śnieg,Снег,Kar,雪,눈,雪,雪
+Liv,Liv,Life,Leben,Vie,Vida,Vida,Vita,Życie,Жизнь,Yaşam,生き物,생명,生灵,生靈
+Vind,Vind,Wind,Wind,Vent,Viento,Vento,Vento,Wiatr,Ветер,Rüzgâr,風,바람,风,風
+Eldflugor,Eldflugor,Fireflies,Glühwürmchen,Lucioles,Luciérnagas,Vaga-lumes,Lucciole,Świetliki,Светлячки,Ateşböcekleri,ホタル,반딧불이,萤火虫,螢火蟲
+Låt tiden gå,Låt tiden gå,Let time pass,Zeit vergehen lassen,Laisser passer le temps,Dejar pasar el tiempo,Deixar o tempo passar,Lascia scorrere il tempo,Niech czas płynie,Пусть время идёт,Zaman aksın,時を流す,시간 흐르게 하기,让时间流逝,讓時間流逝
+"Ett dygn tar fyra minuter, och månen går genom sina faser på åtta dygn","Ett dygn tar fyra minuter, och månen går genom sina faser på åtta dygn","A day takes four minutes, and the moon goes through its phases in eight days","Ein Tag dauert vier Minuten, und der Mond durchläuft seine Phasen in acht Tagen","Un jour dure quatre minutes, et la lune passe par ses phases en huit jours","Un día dura cuatro minutos, y la luna pasa por sus fases en ocho días","Um dia dura quatro minutos, e a lua passa pelas fases em oito dias","Un giorno dura quattro minuti, e la luna passa le sue fasi in otto giorni","Dzień trwa cztery minuty, a księżyc przechodzi swoje fazy w osiem dni","День длится четыре минуты, а луна проходит свои фазы за восемь дней","Bir gün dört dakika sürer, ay da evrelerini sekiz günde tamamlar",1日は4分、月は8日で満ち欠けします,"하루는 4분이고, 달은 8일 동안 모양이 바뀝니다",一天持续四分钟，月亮在八天内完成盈亏,一天持續四分鐘，月亮在八天內完成盈虧
+Färgton,Färgton,Tint,Tönung,Teinte,Tinte,Matiz,Tinta,Odcień,Оттенок,Ton,色味,색조,色调,色調
+Horisont,Horisont,Horizon,Horizont,Horizon,Horizonte,Horizonte,Orizzonte,Horyzont,Горизонт,Ufuk,地平線,지평선,地平线,地平線
+Under,Under,Below,Unten,Dessous,Abajo,Abaixo,Sotto,Dół,Низ,Alt,下,아래,下方,下方
+Sol,Sol,Sun,Sonne,Soleil,Sol,Sol,Sole,Słońce,Солнце,Güneş,太陽,해,太阳,太陽
+Vit lämnar dygnets färg som den är,Vit lämnar dygnets färg som den är,White leaves the day's colour as it is,"Weiß lässt die Farbe des Tages, wie sie ist",Le blanc laisse la couleur du jour telle quelle,El blanco deja el color del día tal cual,Branco deixa a cor do dia como está,Il bianco lascia il colore del giorno com'è,Biały zostawia kolor dnia bez zmian,Белый оставляет цвет дня как есть,"Beyaz, günün rengini olduğu gibi bırakır",白なら日の色はそのまま,흰색이면 낮의 색 그대로,白色会保持当天的颜色,白色會保持當天的顏色
+Omgivning,Omgivning,Ambient,Umgebung,Ambiance,Ambiente,Ambiente,Ambiente,Otoczenie,Окружение,Ortam,環境光,주변광,环境光,環境光
+Exponering,Exponering,Exposure,Belichtung,Exposition,Exposición,Exposição,Esposizione,Ekspozycja,Экспозиция,Pozlama,露出,노출,曝光,曝光
+Återställ ljuset,Återställ ljuset,Reset the light,Licht zurücksetzen,Réinitialiser la lumière,Restablecer la luz,Redefinir a luz,Reimposta la luce,Resetuj światło,Сбросить свет,Işığı sıfırla,光をリセット,빛 초기화,重置光照,重設光線
+Lins,Lins,Lens,Objektiv,Objectif,Lente,Lente,Obiettivo,Obiektyw,Объектив,Objektif,レンズ,렌즈,镜头,鏡頭
+Brännvidd,Brännvidd,Focal length,Brennweite,Focale,Distancia focal,Distância focal,Lunghezza focale,Ogniskowa,Фокусное расстояние,Odak uzaklığı,焦点距離,초점 거리,焦距,焦距
+Fokus,Fokus,Focus,Fokus,Mise au point,Enfoque,Foco,Messa a fuoco,Ostrość,Фокус,Odak,ピント,초점,对焦,對焦
+Bländare,Bländare,Aperture,Blende,Ouverture,Apertura,Abertura,Apertura,Przysłona,Диафрагма,Diyafram,絞り,조리개,光圈,光圈
+"Färdiga kameravyer med vinkel, höjd, zoom och lins. Standard är startvyn","Färdiga kameravyer med vinkel, höjd, zoom och lins. Standard är startvyn","Ready camera views with angle, height, zoom and lens. Standard is the starting view","Fertige Kameraansichten mit Winkel, Höhe, Zoom und Objektiv. Standard ist die Startansicht","Vues de caméra prêtes avec angle, hauteur, zoom et objectif. Standard est la vue de départ","Vistas de cámara listas con ángulo, altura, zoom y lente. Estándar es la vista inicial","Vistas de câmera prontas com ângulo, altura, zoom e lente. Padrão é a vista inicial","Viste pronte con angolo, altezza, zoom e obiettivo. Standard è la vista iniziale","Gotowe widoki kamery z kątem, wysokością, zoomem i obiektywem. Standardowy to widok startowy","Готовые виды камеры с углом, высотой, масштабом и объективом. Стандарт — начальный вид","Açı, yükseklik, yakınlaştırma ve objektifli hazır kamera görünümleri. Standart başlangıç görünümüdür",角度、高さ、ズーム、レンズを決めたカメラビュー。標準が最初のビューです,"각도, 높이, 확대, 렌즈를 정한 카메라 시점. 기본이 시작 시점입니다",带角度、高度、缩放和镜头的预设视角。标准是初始视角,帶角度、高度、縮放和鏡頭的預設視角。標準是初始視角
+Kameravy,Kameravy,Camera view,Kameraansicht,Vue de caméra,Vista de cámara,Vista da câmera,Vista,Widok kamery,Вид камеры,Kamera görünümü,カメラビュー,카메라 시점,镜头视角,鏡頭視角
+Zoom,Zoom,Zoom,Zoom,Zoom,Zoom,Zoom,Zoom,Zoom,Масштаб,Yakınlaştırma,ズーム,확대,缩放,縮放
+Vinkel,Vinkel,Angle,Winkel,Angle,Ángulo,Ângulo,Angolo,Kąt,Угол,Açı,角度,각도,角度,角度
+Återställ kameran,Återställ kameran,Reset the camera,Kamera zurücksetzen,Réinitialiser la caméra,Restablecer la cámara,Redefinir a câmera,Reimposta la fotocamera,Resetuj kamerę,Сбросить камеру,Kamerayı sıfırla,カメラをリセット,카메라 초기화,重置镜头,重設鏡頭
+"Tillbaka till den valda kameravyn, eller till Standard om ingen är vald. Rotationen ändras inte","Tillbaka till den valda kameravyn, eller till Standard om ingen är vald. Rotationen ändras inte","Back to the chosen camera view, or to Standard if none is chosen. The rotation is left as it is","Zurück zur gewählten Kameraansicht, oder zu Standard, wenn keine gewählt ist. Die Drehung bleibt, wie sie ist","Revenir à la vue de caméra choisie, ou à Standard si aucune n'est choisie. La rotation reste telle quelle","Volver a la vista de cámara elegida, o a Estándar si no hay ninguna. La rotación queda como está","Voltar à vista de câmera escolhida, ou a Padrão se nenhuma foi escolhida. A rotação fica como está","Torna alla vista scelta, o a Standard se non ne è scelta nessuna. La rotazione resta com'è","Wróć do wybranego widoku kamery, albo do Standardowego, jeśli żaden nie jest wybrany. Obrót zostaje bez zmian","Вернуться к выбранному виду камеры или к Стандарту, если ничего не выбрано. Поворот остаётся как есть","Seçilen kamera görünümüne, hiçbiri seçili değilse Standart'a dön. Dönüş olduğu gibi kalır",選んだカメラビューに戻ります。何も選んでいなければ標準に。回転はそのままです,"고른 카메라 시점으로, 없으면 기본으로 돌아갑니다. 회전은 그대로입니다",回到所选视角，若未选择则回到标准。旋转保持不变,回到所選視角，若未選擇則回到標準。旋轉保持不變
+Rotation,Rotation,Rotation,Drehung,Rotation,Rotación,Rotação,Rotazione,Obrót,Вращение,Dönüş,回転,회전,旋转,旋轉
+Fart,Fart,Speed,Tempo,Vitesse,Velocidad,Velocidade,Velocità,Prędkość,Скорость,Hız,速さ,속도,速度,速度
+Motsols,Motsols,Anticlockwise,Gegen den Uhrzeigersinn,Sens antihoraire,Antihorario,Anti-horário,Antiorario,Przeciwnie do wskazówek zegara,Против часовой стрелки,Saat yönünün tersine,反時計回り,반시계 방향,逆时针,逆時針
+Medsols,Medsols,Clockwise,Im Uhrzeigersinn,Sens horaire,Horario,Horário,Orario,Zgodnie ze wskazówkami zegara,По часовой стрелке,Saat yönünde,時計回り,시계 방향,顺时针,順時針
+"Vilket håll kameran går runt ön, sett uppifrån","Vilket håll kameran går runt ön, sett uppifrån","Which way the camera circles the island, seen from above","In welche Richtung die Kamera die Insel umkreist, von oben gesehen","Dans quel sens la caméra tourne autour de l'île, vu du dessus","En qué sentido rodea la cámara la isla, visto desde arriba","Em que sentido a câmera circula a ilha, vista de cima","In che verso la fotocamera gira attorno all'isola, vista dall'alto","W którą stronę kamera okrąża wyspę, patrząc z góry","В какую сторону камера облетает остров, если смотреть сверху",Yukarıdan bakınca kameranın adanın çevresinde hangi yöne döndüğü,上から見て、カメラが島を回る向き,위에서 볼 때 카메라가 섬을 도는 방향,从上方看，镜头绕岛屿旋转的方向,從上方看，鏡頭繞島嶼旋轉的方向
+Fartens våg: dra punkterna för att forma den,Fartens våg: dra punkterna för att forma den,The speed's wave: drag the points to shape it,"Die Welle des Tempos: zieh die Punkte, um sie zu formen",L'onde de la vitesse : déplace les points pour la façonner,La onda de la velocidad: arrastra los puntos para darle forma,A onda da velocidade: arraste os pontos para moldá-la,L'onda della velocità: trascina i punti per modellarla,"Fala prędkości: przeciągnij punkty, żeby ją ukształtować","Волна скорости: перетаскивай точки, чтобы придать ей форму",Hızın dalgası: şekillendirmek için noktaları sürükle,速さの波：点をドラッグして形を変えます,속도의 물결: 점을 끌어 모양을 만드세요,速度的波形：拖动点来塑造它,速度的波形：拖曳點來塑造它
+Höjdvåg,Höjdvåg,Height wave,Höhenwelle,Onde de hauteur,Onda de altura,Onda de altura,Onda d'altezza,Fala wysokości,Волна высоты,Yükseklik dalgası,高さの波,높이 물결,高度波形,高度波形
+Kamerans väg upp och ner: dra punkterna för att forma den,Kamerans väg upp och ner: dra punkterna för att forma den,The camera's wave up and down: drag the points to shape it,"Die Welle der Kamera auf und ab: zieh die Punkte, um sie zu formen",L'onde de la caméra vers le haut et le bas : déplace les points pour la façonner,La onda de la cámara arriba y abajo: arrastra los puntos para darle forma,A onda da câmera para cima e para baixo: arraste os pontos para moldá-la,L'onda della fotocamera su e giù: trascina i punti per modellarla,"Fala kamery w górę i w dół: przeciągnij punkty, żeby ją ukształtować","Волна камеры вверх и вниз: перетаскивай точки, чтобы придать ей форму",Kameranın aşağı yukarı dalgası: şekillendirmek için noktaları sürükle,カメラの上下の波：点をドラッグして形を変えます,카메라가 오르내리는 물결: 점을 끌어 모양을 만드세요,镜头上下的波形：拖动点来塑造它,鏡頭上下的波形：拖曳點來塑造它
+Glöd,Glöd,Glow,Leuchten,Lueur,Resplandor,Brilho,Bagliore,Poświata,Свечение,Parıltı,グロー,광채,辉光,輝光
+Hur mycket ljusa ytor glöder,Hur mycket ljusa ytor glöder,How much bright surfaces glow,Wie stark helle Flächen leuchten,À quel point les surfaces claires brillent,Cuánto brillan las superficies claras,Quanto as superfícies claras brilham,Quanto brillano le superfici chiare,Jak bardzo jasne powierzchnie świecą,Насколько светятся яркие поверхности,Parlak yüzeylerin ne kadar parladığı,明るい面がどれだけ光るか,밝은 표면이 얼마나 빛나는지,亮面发光的程度,亮面發光的程度
+Bloom,Bloom,Bloom,Bloom,Halo,Bloom,Bloom,Bloom,Bloom,Ореол,Bloom,ブルーム,블룸,泛光,泛光
+"Låter hela bilden blöda lite ljus, inte bara det starkaste","Låter hela bilden blöda lite ljus, inte bara det starkaste","Lets the whole picture bleed a little light, not just the brightest","Lässt das ganze Bild ein wenig Licht ausstrahlen, nicht nur das Hellste","Laisse toute l'image diffuser un peu de lumière, pas seulement le plus clair","Hace que toda la imagen desprenda un poco de luz, no solo lo más claro","Faz a imagem inteira irradiar um pouco de luz, não só o mais claro","Fa irradiare un po' di luce a tutta l'immagine, non solo alle parti più chiare","Sprawia, że cały obraz lekko promieniuje światłem, nie tylko najjaśniejsze miejsca","Позволяет всему изображению слегка излучать свет, а не только самому яркому","Sadece en parlakların değil, tüm resmin biraz ışık yaymasını sağlar",いちばん明るい所だけでなく、画面全体を少しにじませます,가장 밝은 곳만이 아니라 화면 전체가 빛을 조금 번지게 합니다,让整个画面都透出一点光，而不只是最亮处,讓整個畫面都透出一點光，而不只是最亮處
+Tröskel,Tröskel,Threshold,Schwelle,Seuil,Umbral,Limiar,Soglia,Próg,Порог,Eşik,しきい値,문턱값,阈值,閾值
+Hur ljust något måste vara för att glöda,Hur ljust något måste vara för att glöda,How bright something must be to glow,"Wie hell etwas sein muss, um zu leuchten",À quel point quelque chose doit être clair pour briller,Lo claro que debe ser algo para brillar,Quão claro algo precisa ser para brilhar,Quanto deve essere chiaro qualcosa per brillare,"Jak jasne musi być coś, żeby świecić","Насколько ярким должно быть что-то, чтобы светиться",Bir şeyin parlamak için ne kadar parlak olması gerektiği,光るのに必要な明るさ,빛나려면 얼마나 밝아야 하는지,需要多亮才会发光,需要多亮才會發光
+Ljusstrålar,Ljusstrålar,Light rays,Lichtstrahlen,Rayons de lumière,Rayos de luz,Raios de luz,Raggi di luce,Promienie światła,Лучи света,Işık huzmeleri,光線,빛줄기,光线,光線
+Strålar,Strålar,Rays,Strahlen,Rayons,Rayos,Raios,Raggi,Promienie,Лучи,Huzmeler,光線,빛줄기,光束,光束
+Solstrålar som strömmar ut från solen när den syns i bild,Solstrålar som strömmar ut från solen när den syns i bild,Sunbeams streaming from the sun when it is in view,"Sonnenstrahlen, die von der Sonne ausgehen, wenn sie im Bild ist",Des rayons qui jaillissent du soleil quand il est visible,Rayos de sol que salen del sol cuando está a la vista,Raios de sol saindo do sol quando ele está à vista,Raggi che partono dal sole quando è inquadrato,"Promienie słońca bijące od słońca, gdy jest w kadrze","Солнечные лучи от солнца, когда оно в кадре",Güneş görünürken ondan yayılan güneş ışınları,太陽が見えるとき、太陽から差す光の筋,해가 보일 때 해에서 뻗는 햇살,太阳在画面中时从太阳射出的光芒,太陽在畫面中時從太陽射出的光芒
+Längd,Längd,Length,Länge,Longueur,Longitud,Comprimento,Lunghezza,Długość,Длина,Uzunluk,長さ,길이,长度,長度
+Hur långt strålarna når från solen,Hur långt strålarna når från solen,How far the rays reach from the sun,Wie weit die Strahlen von der Sonne reichen,Jusqu'où les rayons s'étendent depuis le soleil,Hasta dónde llegan los rayos desde el sol,Até onde os raios vão a partir do sol,Fin dove arrivano i raggi dal sole,Jak daleko sięgają promienie od słońca,Как далеко лучи тянутся от солнца,Huzmelerin güneşten ne kadar uzağa ulaştığı,光線が太陽から届く距離,빛줄기가 해에서 뻗는 거리,光束从太阳延伸多远,光束從太陽延伸多遠
+Volymljus,Volymljus,Volumetric light,Volumetrisches Licht,Lumière volumétrique,Luz volumétrica,Luz volumétrica,Luce volumetrica,Światło wolumetryczne,Объёмный свет,Hacimsel ışık,ボリュームライト,볼류메트릭 라이트,体积光,體積光
+"Ett dis i luften som solen lyser upp, så att ljuset faller i skaft mellan träd och murar","Ett dis i luften som solen lyser upp, så att ljuset faller i skaft mellan träd och murar","A haze in the air that the sun lights up, so light falls in shafts between trees and walls","Ein Dunst in der Luft, den die Sonne erhellt, sodass Licht in Bahnen zwischen Bäumen und Mauern fällt","Une brume dans l'air que le soleil éclaire, pour que la lumière tombe en faisceaux entre les arbres et les murs","Una bruma en el aire que el sol ilumina, para que la luz caiga en haces entre árboles y muros","Uma névoa no ar que o sol ilumina, para a luz cair em feixes entre árvores e muros","Una foschia nell'aria che il sole illumina, così la luce cade a fasci tra alberi e muri","Mgiełka w powietrzu, którą oświetla słońce, więc światło pada smugami między drzewami i murami","Дымка в воздухе, которую освещает солнце, так что свет падает столбами между деревьями и стенами","Güneşin aydınlattığı havada bir pus, böylece ışık ağaçlar ve duvarlar arasında demetler halinde düşer",太陽が照らす空気のもや。木や壁の間に光の筋が差します,해가 비추는 공기 중 아지랑이. 나무와 벽 사이로 빛줄기가 떨어집니다,被阳光照亮的空气薄雾，让光在树木和墙壁之间形成光柱,被陽光照亮的空氣薄霧，讓光在樹木和牆壁之間形成光柱
+Ljus i dis,Ljus i dis,Light in haze,Licht im Dunst,Lumière dans la brume,Luz en la bruma,Luz na névoa,Luce nella foschia,Światło w mgiełce,Свет в дымке,Pustaki ışık,もやの光,아지랑이 속 빛,薄雾中的光,薄霧中的光
+Hur starkt solen och månen lyser upp diset,Hur starkt solen och månen lyser upp diset,How brightly the sun and moon light the haze,Wie hell Sonne und Mond den Dunst erleuchten,À quel point le soleil et la lune éclairent la brume,Con qué intensidad el sol y la luna iluminan la bruma,Quão forte o sol e a lua iluminam a névoa,Quanto il sole e la luna illuminano la foschia,Jak jasno słońce i księżyc oświetlają mgiełkę,Насколько ярко солнце и луна освещают дымку,Güneşin ve ayın pusu ne kadar parlak aydınlattığı,太陽と月がもやを照らす明るさ,해와 달이 아지랑이를 밝히는 세기,太阳和月亮照亮薄雾的程度,太陽和月亮照亮薄霧的程度
+Kontrast,Kontrast,Contrast,Kontrast,Contraste,Contraste,Contraste,Contrasto,Kontrast,Контраст,Kontrast,コントラスト,대비,对比度,對比
+Ljushet,Ljushet,Brightness,Helligkeit,Luminosité,Brillo,Brilho,Luminosità,Jasność,Яркость,Parlaklık,明るさ,밝기,亮度,亮度
+Mättnad,Mättnad,Saturation,Sättigung,Saturation,Saturación,Saturação,Saturazione,Nasycenie,Насыщенность,Doygunluk,彩度,채도,饱和度,飽和度
+Mer eller mindre färg; dygnet ändrar den också,Mer eller mindre färg; dygnet ändrar den också,More or less colour; the time of day changes it too,Mehr oder weniger Farbe; die Tageszeit ändert sie auch,Plus ou moins de couleur ; l'heure du jour la change aussi,Más o menos color; la hora del día también lo cambia,Mais ou menos cor; a hora do dia também muda,Più o meno colore; anche l'ora del giorno lo cambia,Więcej lub mniej koloru; pora dnia też go zmienia,Больше или меньше цвета; время суток тоже меняет её,Daha çok ya da daha az renk; günün saati de değiştirir,色の濃さ。時刻によっても変わります,색의 많고 적음. 하루 중 시간도 바꿉니다,颜色多少；一天中的时间也会改变它,顏色多寡；一天中的時間也會改變它
+Temperatur,Temperatur,Temperature,Temperatur,Température,Temperatura,Temperatura,Temperatura,Temperatura,Температура,Sıcaklık,色温度,색온도,色温,色溫
+"Kallare åt vänster, varmare åt höger","Kallare åt vänster, varmare åt höger","Cooler to the left, warmer to the right","Kühler nach links, wärmer nach rechts","Plus froid à gauche, plus chaud à droite","Más frío a la izquierda, más cálido a la derecha","Mais frio à esquerda, mais quente à direita","Più freddo a sinistra, più caldo a destra","Chłodniej w lewo, cieplej w prawo","Холоднее влево, теплее вправо","Solda daha soğuk, sağda daha sıcak",左で寒色、右で暖色,"왼쪽은 차갑게, 오른쪽은 따뜻하게",向左更冷，向右更暖,向左較冷，向右較暖
+"Grönare åt vänster, mer magenta åt höger","Grönare åt vänster, mer magenta åt höger","Greener to the left, more magenta to the right","Grüner nach links, magentafarbener nach rechts","Plus vert à gauche, plus magenta à droite","Más verde a la izquierda, más magenta a la derecha","Mais verde à esquerda, mais magenta à direita","Più verde a sinistra, più magenta a destra","Bardziej zielono w lewo, bardziej magenta w prawo","Зеленее влево, пурпурнее вправо","Solda daha yeşil, sağda daha macenta",左で緑、右でマゼンタ,"왼쪽은 초록, 오른쪽은 마젠타",向左更绿，向右更品红,向左較綠，向右較洋紅
+Skuggor,Skuggor,Shadows,Schatten,Ombres,Sombras,Sombras,Ombre,Cienie,Тени,Gölgeler,シャドウ,그림자,阴影,陰影
+Högdagrar,Högdagrar,Highlights,Lichter,Hautes lumières,Luces,Realces,Luci,Światła,Светлые участки,Parlak alanlar,ハイライト,하이라이트,高光,亮部
+En färgton i ,En färgton i ,A tint in the ,Eine Tönung in den ,Une teinte dans les ,Un tinte en las ,Um matiz nas ,Una tinta nelle ,Odcień w ,Оттенок в ,Şunlarda bir ton: ,色味： ,색조: ,色调作用于： ,色調作用於： 
+; vit lämnar dem som de är,; vit lämnar dem som de är,; white leaves them as they are,"; Weiß lässt sie, wie sie sind",; le blanc les laisse telles quelles,; el blanco las deja tal cual,; branco as deixa como estão,; il bianco le lascia come sono,; biały zostawia je bez zmian,; белый оставляет их как есть,; beyaz onları olduğu gibi bırakır,。白ならそのまま,. 흰색이면 그대로,；白色保持不变,；白色保持不變
+Lins och film,Lins och film,Lens and film,Objektiv und Film,Objectif et pellicule,Lente y película,Lente e filme,Obiettivo e pellicola,Obiektyw i film,Объектив и плёнка,Objektif ve film,レンズとフィルム,렌즈와 필름,镜头与胶片,鏡頭與底片
+Vinjett,Vinjett,Vignette,Vignette,Vignettage,Viñeta,Vinheta,Vignettatura,Winieta,Виньетка,Vinyet,周辺減光,비네트,暗角,暗角
+Mörkare hörn,Mörkare hörn,Darker corners,Dunklere Ecken,Coins plus sombres,Esquinas más oscuras,Cantos mais escuros,Angoli più scuri,Ciemniejsze rogi,Тёмные углы,Daha koyu köşeler,四隅を暗く,어두운 모서리,更暗的角落,較暗的角落
+Filmkorn,Filmkorn,Film grain,Filmkorn,Grain de pellicule,Grano de película,Granulação,Grana della pellicola,Ziarno filmu,Зерно плёнки,Film greni,フィルムグレイン,필름 그레인,胶片颗粒,底片顆粒
+Korn som på film,Korn som på film,Grain as on film,Körnung wie auf Film,Du grain comme sur une pellicule,Grano como en una película,Grão como em filme,Grana come su pellicola,Ziarno jak na filmie,Зерно как на плёнке,Filmdeki gibi gren,フィルムのような粒子,필름 같은 입자,像胶片一样的颗粒,像底片一樣的顆粒
+Färgfransar,Färgfransar,Colour fringes,Farbsäume,Franges colorées,Franjas de color,Franjas de cor,Frange di colore,Kolorowe obwódki,Цветная кайма,Renk saçakları,色ずれ,색 번짐,色边,色邊
+"Färgerna glider isär ut mot hörnen, som i en enkel lins","Färgerna glider isär ut mot hörnen, som i en enkel lins","Colours drift apart toward the corners, as in a simple lens","Farben laufen zu den Ecken hin auseinander, wie bei einer einfachen Linse","Les couleurs se séparent vers les coins, comme avec une lentille simple","Los colores se separan hacia las esquinas, como en una lente sencilla","As cores se separam em direção aos cantos, como em uma lente simples","I colori si separano verso gli angoli, come in una lente semplice","Kolory rozjeżdżają się ku rogom, jak w prostym obiektywie","Цвета расходятся к углам, как в простой линзе",Basit bir mercekteki gibi renkler köşelere doğru ayrışır,簡単なレンズのように、四隅に向かって色がずれます,단순한 렌즈처럼 모서리 쪽으로 색이 갈라집니다,颜色朝角落分离，像简单的镜片,顏色朝角落分離，像簡單的鏡片
+Skärpa,Skärpa,Sharpness,Schärfe,Netteté,Nitidez,Nitidez,Nitidezza,Ostrość,Резкость,Keskinlik,シャープネス,선명도,锐度,銳利度
+Skärper kanterna,Skärper kanterna,Sharpens the edges,Schärft die Kanten,Accentue les contours,Enfoca los bordes,Realça as bordas,Rende più nitidi i contorni,Wyostrza krawędzie,Повышает резкость краёв,Kenarları keskinleştirir,輪郭をくっきりさせる,가장자리를 선명하게,锐化边缘,銳化邊緣
+Hörnskugga,Hörnskugga,Ambient occlusion,Umgebungsverdeckung,Occlusion ambiante,Oclusión ambiental,Oclusão de ambiente,Occlusione ambientale,Okluzja otoczenia,Фоновое затенение,Ortam kapatma,アンビエントオクルージョン,앰비언트 오클루전,环境光遮蔽,環境光遮蔽
+Skuggan i vrår och där saker möter marken,Skuggan i vrår och där saker möter marken,The shade in corners and where things meet the ground,"Der Schatten in Ecken und dort, wo Dinge den Boden berühren",L'ombre dans les coins et là où les choses touchent le sol,La sombra en las esquinas y donde las cosas tocan el suelo,A sombra nos cantos e onde as coisas encontram o chão,L'ombra negli angoli e dove le cose toccano il terreno,"Cień w rogach i tam, gdzie rzeczy stykają się z ziemią","Тень в углах и там, где вещи касаются земли",Köşelerdeki ve şeylerin zemine değdiği yerlerdeki gölge,すみや物が地面に接する所の陰,구석과 물건이 땅에 닿는 곳의 그늘,角落里和物体接触地面处的阴影,角落裡和物體接觸地面處的陰影
+Återställ effekterna,Återställ effekterna,Reset the effects,Effekte zurücksetzen,Réinitialiser les effets,Restablecer los efectos,Redefinir os efeitos,Reimposta gli effetti,Resetuj efekty,Сбросить эффекты,Efektleri sıfırla,効果をリセット,효과 초기화,重置效果,重設效果
+"Skalar hela rotsystemet: längd, bredd och tjocklek tillsammans, så formen blir densamma","Skalar hela rotsystemet: längd, bredd och tjocklek tillsammans, så formen blir densamma","Scales the whole root system: length, width and thickness together, so the shape stays the same","Skaliert das ganze Wurzelwerk: Länge, Breite und Dicke zusammen, sodass die Form gleich bleibt","Met à l'échelle tout le système racinaire : longueur, largeur et épaisseur ensemble, pour que la forme reste la même","Escala todo el sistema de raíces: longitud, anchura y grosor a la vez, para que la forma se mantenga","Escala todo o sistema de raízes: comprimento, largura e espessura juntos, para a forma continuar igual","Scala l'intero apparato radicale: lunghezza, larghezza e spessore insieme, così la forma resta uguale","Skaluje cały system korzeni: długość, szerokość i grubość razem, więc kształt zostaje ten sam","Масштабирует всю корневую систему: длину, ширину и толщину вместе, так что форма остаётся прежней","Tüm kök sistemini ölçekler: uzunluk, genişlik ve kalınlık birlikte, böylece şekil aynı kalır",根全体の大きさ：長さ、幅、太さをまとめて変えるので、形は同じままです,"뿌리 전체의 크기: 길이, 폭, 굵기를 함께 바꾸므로 모양은 그대로입니다",缩放整个根系：长度、宽度和粗细一起变化，所以形状保持不变,縮放整個根系：長度、寬度和粗細一起變化，所以形狀保持不變
+Hur långt rötterna når,Hur långt rötterna når,How far the roots reach,Wie weit die Wurzeln reichen,Jusqu'où vont les racines,Hasta dónde llegan las raíces,Até onde as raízes vão,Fin dove arrivano le radici,Jak daleko sięgają korzenie,Как далеко тянутся корни,Köklerin ne kadar uzağa uzandığı,根の届く距離,뿌리가 뻗는 거리,树根延伸多远,樹根延伸多遠
+Hur brett de breder ut sig,Hur brett de breder ut sig,How wide they spread,Wie breit sie sich ausbreiten,À quel point elles s'étalent,Lo ancho que se extienden,Quão largo se espalham,Quanto si allargano,Jak szeroko się rozchodzą,Как широко они расходятся,Ne kadar geniş yayıldıkları,根の広がる幅,뿌리가 퍼지는 폭,树根铺开多宽,樹根鋪開多寬
+Hur grova de är,Hur grova de är,How thick they are,Wie dick sie sind,Leur épaisseur,Lo gruesas que son,Quão grossas são,Quanto sono spesse,Jak grube są,Какой они толщины,Ne kadar kalın oldukları,根の太さ,뿌리의 굵기,树根有多粗,樹根有多粗
+"Hur tätt rötterna söker sig fram: glest ger få långa rötter, tätt ett fint nät","Hur tätt rötterna söker sig fram: glest ger få långa rötter, tätt ett fint nät","How densely the roots seek their way: sparse gives a few long roots, dense a fine net","Wie dicht die Wurzeln ihren Weg suchen: spärlich ergibt wenige lange Wurzeln, dicht ein feines Netz","À quel point les racines cherchent leur chemin densément : clairsemé donne quelques longues racines, dense un réseau fin","Con qué densidad buscan las raíces su camino: escaso da pocas raíces largas, denso una red fina","Com que densidade as raízes buscam caminho: esparso dá poucas raízes longas, denso uma rede fina","Quanto fitte le radici cercano la loro strada: rado dà poche radici lunghe, fitto una rete sottile","Jak gęsto korzenie szukają drogi: rzadko daje kilka długich korzeni, gęsto drobną sieć","Насколько густо корни ищут путь: редко — несколько длинных корней, густо — тонкая сеть","Köklerin yolunu ne kadar sık aradığı: seyrek birkaç uzun kök, sık ince bir ağ verir",根が道を探す密度：まばらだと長い根が少し、密だと細かい網になります,"뿌리가 길을 찾는 촘촘함: 성기면 긴 뿌리 몇 개, 촘촘하면 고운 그물",树根寻路的密度：稀疏得到几条长根，密集得到细网,樹根尋路的密度：稀疏得到幾條長根，密集得到細網
+Högst så många grenar ur varje klyka; 1 ger ogrenade rötter,Högst så många grenar ur varje klyka; 1 ger ogrenade rötter,At most this many branches from each fork; 1 gives unbranched roots,Höchstens so viele Äste an jeder Gabelung; 1 ergibt unverzweigte Wurzeln,Au plus autant de branches à chaque fourche ; 1 donne des racines non ramifiées,Como mucho tantas ramas en cada horquilla; 1 da raíces sin ramificar,No máximo tantos galhos em cada bifurcação; 1 dá raízes sem ramificação,Al massimo tanti rami a ogni biforcazione; 1 dà radici non ramificate,Najwyżej tyle gałęzi przy każdym rozwidleniu; 1 daje nierozgałęzione korzenie,Не больше стольких ветвей на каждой развилке; 1 даёт неветвящиеся корни,Her çatalda en fazla bu kadar dal; 1 dallanmamış kökler verir,分かれ目ごとの枝の最大数。1で枝分かれしない根になります,갈림마다 최대 가지 수. 1이면 갈라지지 않는 뿌리,每个分叉最多这么多枝；1 为不分叉的根,每個分岔最多這麼多枝；1 為不分岔的根
+Mellanrum,Mellanrum,Spacing,Abstand,Espacement,Separación,Espaçamento,Spaziatura,Odstęp,Интервал,Aralık,間隔,간격,间距,間距
+Minsta sträcka längs en rot mellan två klykor,Minsta sträcka längs en rot mellan två klykor,The least distance along a root between two forks,Der kleinste Abstand entlang einer Wurzel zwischen zwei Gabelungen,La plus petite distance le long d'une racine entre deux fourches,La menor distancia a lo largo de una raíz entre dos horquillas,A menor distância ao longo de uma raiz entre duas bifurcações,La distanza minima lungo una radice tra due biforcazioni,Najmniejsza odległość wzdłuż korzenia między dwoma rozwidleniami,Наименьшее расстояние вдоль корня между двумя развилками,Bir kök boyunca iki çatal arasındaki en kısa mesafe,根に沿った分かれ目どうしの最短距離,뿌리를 따라 두 갈림 사이의 최소 거리,沿着一条根两个分叉之间的最短距离,沿著一條根兩個分岔之間的最短距離
+Vinkeln som en ny gren lämnar sin rot i,Vinkeln som en ny gren lämnar sin rot i,The angle a new branch leaves its root at,"Der Winkel, in dem ein neuer Ast von seiner Wurzel abgeht",L'angle auquel une nouvelle branche quitte sa racine,El ángulo con el que una rama nueva sale de su raíz,O ângulo em que um novo galho sai da raiz,L'angolo con cui un nuovo ramo lascia la sua radice,"Kąt, pod jakim nowa gałąź odchodzi od korzenia","Угол, под которым новая ветвь отходит от корня",Yeni bir dalın kökünden ayrıldığı açı,新しい枝が根から分かれる角度,새 가지가 뿌리에서 갈라지는 각도,新枝离开其根的角度,新枝離開其根的角度
+Djup,Djup,Depth,Tiefe,Profondeur,Profundidad,Profundidade,Profondità,Głębokość,Глубина,Derinlik,深さ,깊이,深度,深度
+"Hur många gånger en rot får dela sig, led efter led","Hur många gånger en rot får dela sig, led efter led","How many times a root may divide, step after step","Wie oft sich eine Wurzel teilen darf, Schritt für Schritt","Combien de fois une racine peut se diviser, étape après étape","Cuántas veces puede dividirse una raíz, paso a paso","Quantas vezes uma raiz pode se dividir, passo a passo","Quante volte una radice può dividersi, passo dopo passo","Ile razy korzeń może się dzielić, krok po kroku","Сколько раз корень может делиться, шаг за шагом",Bir kökün adım adım kaç kez bölünebileceği,根が何段階まで分かれられるか,뿌리가 몇 단계까지 갈라질 수 있는지,一条根可以分叉多少次，一步接一步,一條根可以分岔多少次，一步接一步
+Slingring,Slingring,Winding,Windung,Sinuosité,Serpenteo,Sinuosidade,Sinuosità,Kręcenie,Извилистость,Kıvrım,うねり,구불거림,蜿蜒,蜿蜒
+"Raka, eller slingrande som ormar","Raka, eller slingrande som ormar","Straight, or winding like snakes","Gerade, oder gewunden wie Schlangen","Droites, ou sinueuses comme des serpents","Rectas, o serpenteantes como culebras","Retas, ou sinuosas como cobras","Dritte, o sinuose come serpenti","Proste, albo kręte jak węże","Прямые, или извилистые, как змеи","Düz, ya da yılan gibi kıvrımlı",まっすぐ、または蛇のようにうねる,"곧게, 또는 뱀처럼 구불구불하게",笔直，或像蛇一样蜿蜒,筆直，或像蛇一樣蜿蜒
+Klättra,Klättra,Climb,Klettern,Escalade,Trepar,Escalada,Arrampicata,Wspinanie,Лазание,Tırmanma,登り,타고 오르기,攀爬,攀爬
+"Hur gärna rötterna klättrar över murar, pelare och stenar i stället för att gå runt dem","Hur gärna rötterna klättrar över murar, pelare och stenar i stället för att gå runt dem","How readily the roots climb over walls, pillars and stones instead of going round them","Wie bereitwillig die Wurzeln über Mauern, Säulen und Steine klettern, statt um sie herumzugehen","Avec quelle facilité les racines grimpent sur les murs, piliers et pierres au lieu de les contourner","Con qué facilidad trepan las raíces por muros, pilares y piedras en vez de rodearlos","Com que facilidade as raízes sobem em muros, pilares e pedras em vez de contorná-los","Con quanta facilità le radici scavalcano muri, pilastri e pietre invece di aggirarli","Jak chętnie korzenie wspinają się po murach, filarach i kamieniach zamiast je omijać","Насколько охотно корни перелезают через стены, колонны и камни, а не обходят их","Köklerin duvar, sütun ve taşların çevresinden dolaşmak yerine ne kadar kolay tırmandığı",根が壁や柱や石を避けずに乗り越える度合い,"뿌리가 벽, 기둥, 돌을 돌아가지 않고 타고 넘는 정도",树根有多愿意爬过墙、柱子和石头，而不是绕开它们,樹根有多願意爬過牆、柱子和石頭，而不是繞開它們
+Tyngd,Tyngd,Weight,Gewicht,Poids,Peso,Peso,Peso,Ciężar,Вес,Ağırlık,重さ,무게,重量,重量
+"Hängande rötter: rakt ner, eller ut åt sidan. På marken: hur långt de faller över kanten","Hängande rötter: rakt ner, eller ut åt sidan. På marken: hur långt de faller över kanten","Hanging roots: straight down, or out to the side. On the ground: how far they fall over the edge","Hängende Wurzeln: gerade nach unten, oder zur Seite. Auf dem Boden: wie weit sie über den Rand fallen","Racines pendantes : droit vers le bas, ou sur le côté. Au sol : jusqu'où elles tombent par-dessus le bord","Raíces colgantes: rectas hacia abajo, o hacia un lado. En el suelo: cuánto caen por el borde","Raízes pendentes: retas para baixo, ou para o lado. No chão: quanto caem pela borda","Radici pendenti: dritte in giù, o di lato. Sul terreno: quanto cadono oltre il bordo","Zwisające korzenie: prosto w dół, albo w bok. Na ziemi: jak daleko opadają za krawędź",Свисающие корни: прямо вниз или в сторону. На земле: как далеко они свешиваются за край,"Sarkan kökler: dümdüz aşağı, ya da yana. Zeminde: kenardan ne kadar düştükleri",垂れる根：真下へ、または横へ。地面では縁からどれだけ垂れるか,"늘어진 뿌리: 곧장 아래로, 또는 옆으로. 땅에서는 가장자리 너머로 얼마나 떨어지는지",垂挂的根：笔直向下，或向侧面。在地面上：越过边缘垂下多远,垂掛的根：筆直向下，或向側面。在地面上：越過邊緣垂下多遠
+"Slät målad färg, eller full barktextur","Slät målad färg, eller full barktextur","Smooth painted colour, or full bark texture","Glatte gemalte Farbe, oder volle Rindentextur","Couleur peinte lisse, ou texture d'écorce complète","Color pintado liso, o textura de corteza completa","Cor pintada lisa, ou textura de casca completa","Colore dipinto liscio, o texture di corteccia completa","Gładki malowany kolor, albo pełna faktura kory",Гладкий окрашенный цвет или полная текстура коры,"Düz boyalı renk, ya da tam ağaç kabuğu dokusu",なめらかな塗り色、または樹皮の質感,"매끈한 칠 색, 또는 나무껍질 질감",平滑的涂色，或完整的树皮纹理,平滑的塗色，或完整的樹皮材質
+"Mossa ovanpå rötterna, samma som på stenarna","Mossa ovanpå rötterna, samma som på stenarna","Moss on top of the roots, as on the stones","Moos oben auf den Wurzeln, wie auf den Steinen","Mousse sur le dessus des racines, comme sur les pierres","Musgo sobre las raíces, como en las piedras","Musgo em cima das raízes, como nas pedras","Muschio sopra le radici, come sulle pietre","Mech na wierzchu korzeni, jak na kamieniach","Мох на верху корней, как на камнях",Taşlardaki gibi köklerin üstünde yosun,石と同じように、根の上に生える苔,돌처럼 뿌리 위에 낀 이끼,树根顶上的苔藓，和石头上一样,樹根頂上的苔蘚，和石頭上一樣
+Hur tydligt åsar och fåror syns,Hur tydligt åsar och fåror syns,How clearly ridges and furrows show,Wie deutlich Grate und Furchen zu sehen sind,La netteté des crêtes et des sillons,Lo claras que se ven las crestas y los surcos,Quão nítidas aparecem as cristas e os sulcos,Quanto si vedono creste e solchi,Jak wyraźnie widać grzbiety i bruzdy,Насколько чётко видны гребни и борозды,Sırtların ve oyukların ne kadar net göründüğü,すじと溝がどれだけはっきり見えるか,능선과 골이 얼마나 뚜렷한지,脊和沟有多清晰,脊和溝有多清楚
+Hur djupt fårorna syns i ljuset,Hur djupt fårorna syns i ljuset,How deep the furrows show in the light,Wie tief die Furchen im Licht wirken,La profondeur des sillons à la lumière,Lo profundos que se ven los surcos con la luz,Quão fundos os sulcos aparecem na luz,Quanto appaiono profondi i solchi alla luce,Jak głęboko widać bruzdy w świetle,Насколько глубокими кажутся борозды на свету,Oyukların ışıkta ne kadar derin göründüğü,光の中で溝がどれだけ深く見えるか,빛 속에서 골이 얼마나 깊어 보이는지,沟在光下显得多深,溝在光下顯得多深
+. Ändrar också de senast ritade rötterna,. Ändrar också de senast ritade rötterna,. Also changes the roots drawn last,. Ändert auch die zuletzt gezeichneten Wurzeln,. Change aussi les dernières racines dessinées,. También cambia las últimas raíces dibujadas,. Também muda as últimas raízes desenhadas,. Cambia anche le ultime radici disegnate,. Zmienia też ostatnio narysowane korzenie,". Также меняет корни, нарисованные последними",. Son çizilen kökleri de değiştirir,。最後に描いた根も変わります,. 마지막에 그린 뿌리도 바뀝니다,。也会改变最后绘制的树根,。也會改變最後繪製的樹根
+Rötternas färg,Rötternas färg,The roots' colour,Die Farbe der Wurzeln,La couleur des racines,El color de las raíces,A cor das raízes,Il colore delle radici,Kolor korzeni,Цвет корней,Köklerin rengi,根の色,뿌리 색,树根的颜色,樹根的顏色
+Stiliserat,Stiliserat,Stylised,Stilisiert,Stylisé,Estilizado,Estilizado,Stilizzato,Stylizowane,Стилизованный,Stilize,デフォルメ,양식화,风格化,風格化
+"Tillbaka till grundstilen: grova, mjuka och få grenar","Tillbaka till grundstilen: grova, mjuka och få grenar","Back to the default style: thick, smooth and few branches","Zurück zum Standardstil: dick, glatt und wenige Äste","Retour au style par défaut : épaisses, lisses et peu de branches","Volver al estilo por defecto: gruesas, lisas y pocas ramas","Voltar ao estilo padrão: grossas, lisas e poucos galhos","Torna allo stile predefinito: spesse, lisce e pochi rami","Wróć do stylu domyślnego: grube, gładkie i mało gałęzi","Вернуться к стилю по умолчанию: толстые, гладкие и мало ветвей","Varsayılan stile dön: kalın, düz ve az dallı",標準スタイルに戻す：太く、なめらかで、枝は少なめ,기본 스타일로: 굵고 매끈하고 가지가 적게,回到默认样式：粗、平滑、分枝少,回到預設樣式：粗、平滑、分枝少
+Upplösning och längd,Upplösning och längd,Size and length,Größe und Länge,Taille et longueur,Tamaño y longitud,Tamanho e comprimento,Dimensione e lunghezza,Rozmiar i długość,Размер и длина,Boyut ve uzunluk,大きさと長さ,크기와 길이,大小与长度,大小與長度
+Exportera,Exportera,Export,Export,Exporter,Exportar,Exportar,Esporta,Eksport,Экспорт,Dışa aktar,書き出し,내보내기,导出,匯出
+Spara en stillbild utan panelen,Spara en stillbild utan panelen,Save a still picture without the panel,Ein Standbild ohne die Leiste speichern,Enregistrer une image fixe sans le panneau,Guardar una imagen fija sin el panel,Salvar uma imagem parada sem o painel,Salva un'immagine fissa senza il pannello,Zapisz zdjęcie bez panelu,Сохранить снимок без панели,Paneli göstermeden bir fotoğraf kaydet,パネルなしで静止画を保存,패널 없이 정지 이미지 저장,保存一张不带面板的静态图片,儲存一張不帶面板的靜態圖片
+Bilden laddas ner: ,Bilden laddas ner: ,The picture downloads: ,Das Bild wird heruntergeladen: ,L'image est téléchargée : ,La imagen se descarga: ,A imagem é baixada: ,L'immagine viene scaricata: ,Obraz się pobiera: ,Изображение скачивается: ,Resim indiriliyor: ,画像をダウンロードします： ,이미지를 다운로드합니다: ,图片正在下载： ,圖片正在下載： 
+Bilden sparades: ,Bilden sparades: ,Picture saved: ,Bild gespeichert: ,Image enregistrée : ,Imagen guardada: ,Imagem salva: ,Immagine salvata: ,Obraz zapisany: ,Изображение сохранено: ,Resim kaydedildi: ,画像を保存しました： ,이미지 저장됨: ,图片已保存： ,圖片已儲存： 
+Film,Film,Film,Film,Film,Película,Filme,Filmato,Film,Фильм,Film,動画,영상,影片,影片
+"Spela in kamerans rotation och höjdvåg i ett eget fönster, så lång som Längd","Spela in kamerans rotation och höjdvåg i ett eget fönster, så lång som Längd","Record the camera's rotation and height wave in a window of its own, as long as Length","Die Drehung und Höhenwelle der Kamera in einem eigenen Fenster aufnehmen, so lang wie Länge","Enregistrer la rotation et l'onde de hauteur de la caméra dans sa propre fenêtre, aussi long que Longueur","Grabar la rotación y la onda de altura de la cámara en una ventana propia, tan larga como Longitud","Gravar a rotação e a onda de altura da câmera em uma janela própria, com a duração de Comprimento","Registra la rotazione e l'onda d'altezza della fotocamera in una finestra a parte, lunga quanto Lunghezza","Nagraj obrót kamery i falę wysokości w osobnym oknie, tak długo jak Długość","Записать вращение камеры и волну высоты в отдельном окне, длительностью как Длина","Kameranın dönüşünü ve yükseklik dalgasını ayrı bir pencerede, Uzunluk kadar kaydet",カメラの回転と高さの波を別ウィンドウで録画します。長さは「長さ」の値,카메라 회전과 높이 물결을 별도 창에서 녹화합니다. 길이는 길이 값만큼,在单独的窗口中录制镜头的旋转和高度波形，时长与“长度”相同,在獨立的視窗中錄製鏡頭的旋轉和高度波形，長度與「長度」相同
+Filmen spelas in i ett eget fönster: ,Filmen spelas in i ett eget fönster: ,The film records in a window of its own: ,Der Film wird in einem eigenen Fenster aufgenommen: ,Le film s'enregistre dans sa propre fenêtre : ,La película se graba en una ventana propia: ,O filme é gravado em uma janela própria: ,Il filmato si registra in una finestra a parte: ,Film nagrywa się w osobnym oknie: ,Фильм записывается в отдельном окне: ,Film ayrı bir pencerede kaydediliyor: ,動画は別ウィンドウで録画されます： ,영상은 별도 창에서 녹화됩니다: ,影片在单独的窗口中录制： ,影片在獨立的視窗中錄製： 
+Bakgrund,Bakgrund,Wallpaper,Hintergrundbild,Fond d'écran,Fondo de pantalla,Papel de parede,Sfondo,Tapeta,Обои,Duvar kâğıdı,壁紙,배경화면,壁纸,桌布
+"En sömlös loop: ett helt varv runt ön med hela vågor, eller en höjdvåg om kameran står still","En sömlös loop: ett helt varv runt ön med hela vågor, eller en höjdvåg om kameran står still","A seamless loop: one full turn round the island with whole waves, or a height wave if the camera stands still","Eine nahtlose Schleife: eine volle Runde um die Insel mit ganzen Wellen, oder eine Höhenwelle, wenn die Kamera still steht","Une boucle sans couture : un tour complet de l'île avec des ondes entières, ou une onde de hauteur si la caméra est immobile","Un bucle sin costuras: una vuelta completa a la isla con ondas enteras, o una onda de altura si la cámara está quieta","Um loop contínuo: uma volta completa na ilha com ondas inteiras, ou uma onda de altura se a câmera estiver parada","Un loop continuo: un giro completo attorno all'isola con onde intere, o un'onda d'altezza se la fotocamera è ferma","Płynna pętla: pełne okrążenie wyspy z całymi falami, albo fala wysokości, jeśli kamera stoi w miejscu","Бесшовная петля: полный оборот вокруг острова с целыми волнами, или волна высоты, если камера стоит","Kesintisiz bir döngü: tam dalgalarla adanın çevresinde tam bir tur, ya da kamera duruyorsa bir yükseklik dalgası",継ぎ目のないループ：波をそろえて島を1周、またはカメラが止まっていれば高さの波,"이음매 없는 반복: 물결을 맞춰 섬을 한 바퀴, 또는 카메라가 멈춰 있으면 높이 물결",无缝循环：以完整波形绕岛屿一整圈，或镜头静止时的高度波形,無縫循環：以完整波形繞島嶼一整圈，或鏡頭靜止時的高度波形
+Loopen spelas in: ,Loopen spelas in: ,The loop records: ,Die Schleife wird aufgenommen: ,La boucle s'enregistre : ,El bucle se graba: ,O loop é gravado: ,Il loop si registra: ,Pętla się nagrywa: ,Петля записывается: ,Döngü kaydediliyor: ,ループを録画します： ,반복 영상을 녹화합니다: ,循环正在录制： ,循環正在錄製： 
+. Lägg den i Lively Wallpaper som bakgrund.,. Lägg den i Lively Wallpaper som bakgrund.,. Use it as a background in Lively Wallpaper.,. Als Hintergrund in Lively Wallpaper verwenden.,. Utilise-la comme fond dans Lively Wallpaper.,. Úsalo como fondo en Lively Wallpaper.,. Use como fundo no Lively Wallpaper.,. Usalo come sfondo in Lively Wallpaper.,. Użyj jej jako tła w Lively Wallpaper.,. Используй её как фон в Lively Wallpaper.,. Lively Wallpaper'da arka plan olarak kullan.,。Lively Wallpaperの背景に使えます。,. Lively Wallpaper의 배경으로 쓰세요.,。可用作 Lively Wallpaper 的背景。,。可用作 Lively Wallpaper 的背景。
+"Filmer spelas in i ett eget fönster, ungefär fem gånger långsammare än filmen är lång. Bakgrunden blir en loop för Lively Wallpaper (gratis) eller Wallpaper Engine.","Filmer spelas in i ett eget fönster, ungefär fem gånger långsammare än filmen är lång. Bakgrunden blir en loop för Lively Wallpaper (gratis) eller Wallpaper Engine.","Films record in a window of their own, about five times slower than the film is long. The wallpaper is a loop for Lively Wallpaper (free) or Wallpaper Engine.","Filme werden in einem eigenen Fenster aufgenommen, etwa fünfmal langsamer, als der Film lang ist. Das Hintergrundbild ist eine Schleife für Lively Wallpaper (kostenlos) oder Wallpaper Engine.","Les films s'enregistrent dans leur propre fenêtre, environ cinq fois plus lentement que la durée du film. Le fond d'écran est une boucle pour Lively Wallpaper (gratuit) ou Wallpaper Engine.","Las películas se graban en una ventana propia, unas cinco veces más despacio de lo que dura la película. El fondo de pantalla es un bucle para Lively Wallpaper (gratis) o Wallpaper Engine.","Os filmes são gravados em uma janela própria, cerca de cinco vezes mais devagar do que a duração do filme. O papel de parede é um loop para Lively Wallpaper (grátis) ou Wallpaper Engine.","I filmati si registrano in una finestra a parte, circa cinque volte più lentamente della loro durata. Lo sfondo è un loop per Lively Wallpaper (gratuito) o Wallpaper Engine.","Filmy nagrywają się w osobnym oknie, około pięć razy wolniej, niż trwa film. Tapeta to pętla dla Lively Wallpaper (darmowy) lub Wallpaper Engine.","Фильмы записываются в отдельном окне, примерно в пять раз медленнее, чем длится фильм. Обои — это петля для Lively Wallpaper (бесплатно) или Wallpaper Engine.","Filmler ayrı bir pencerede, film süresinden yaklaşık beş kat daha yavaş kaydedilir. Duvar kâğıdı Lively Wallpaper (ücretsiz) veya Wallpaper Engine için bir döngüdür.",動画は別ウィンドウで、動画の長さの約5倍の時間をかけて録画されます。壁紙はLively Wallpaper（無料）またはWallpaper Engine用のループです。,"영상은 별도 창에서, 영상 길이의 약 다섯 배 시간에 걸쳐 녹화됩니다. 배경화면은 Lively Wallpaper(무료)나 Wallpaper Engine용 반복 영상입니다.",影片在单独的窗口中录制，所需时间约为影片长度的五倍。壁纸是用于 Lively Wallpaper（免费）或 Wallpaper Engine 的循环。,影片在獨立的視窗中錄製，所需時間約為影片長度的五倍。桌布是用於 Lively Wallpaper（免費）或 Wallpaper Engine 的循環。
+Bilden laddas ner av webbläsaren. Filmer och bakgrunder finns i versionerna för Windows och Linux.,Bilden laddas ner av webbläsaren. Filmer och bakgrunder finns i versionerna för Windows och Linux.,The browser downloads the picture. Films and wallpapers are in the Windows and Linux versions.,Der Browser lädt das Bild herunter. Filme und Hintergrundbilder gibt es in der Windows- und Linux-Version.,Le navigateur télécharge l'image. Les films et fonds d'écran sont dans les versions Windows et Linux.,El navegador descarga la imagen. Las películas y fondos de pantalla están en las versiones de Windows y Linux.,O navegador baixa a imagem. Filmes e papéis de parede estão nas versões para Windows e Linux.,Il browser scarica l'immagine. Filmati e sfondi sono nelle versioni per Windows e Linux.,Przeglądarka pobiera obraz. Filmy i tapety są w wersjach na Windows i Linux.,Браузер скачивает изображение. Фильмы и обои есть в версиях для Windows и Linux.,Tarayıcı resmi indirir. Filmler ve duvar kâğıtları Windows ve Linux sürümlerinde var.,ブラウザが画像をダウンロードします。動画と壁紙はWindows版とLinux版で使えます。,브라우저가 이미지를 다운로드합니다. 영상과 배경화면은 Windows와 Linux 버전에 있습니다.,浏览器会下载图片。影片和壁纸只在 Windows 和 Linux 版本中提供。,瀏覽器會下載圖片。影片和桌布只在 Windows 和 Linux 版本中提供。
+Sinus,Sinus,Sine,Sinus,Sinus,Seno,Seno,Seno,Sinus,Синус,Sinüs,サイン,사인,正弦,正弦
+Tillbaka till en ren sinusvåg,Tillbaka till en ren sinusvåg,Back to a plain sine wave,Zurück zu einer einfachen Sinuswelle,Retour à une simple onde sinusoïdale,Volver a una onda senoidal simple,Voltar a uma onda senoidal simples,Torna a una semplice onda sinusoidale,Wróć do prostej fali sinusoidalnej,Вернуться к простой синусоиде,Düz bir sinüs dalgasına dön,単純なサイン波に戻す,단순한 사인파로 돌아가기,回到简单的正弦波,回到簡單的正弦波
+%d bilder/s  ·  %.1f ms,%d bilder/s  ·  %.1f ms,%d fps  ·  %.1f ms,%d fps  ·  %.1f ms,%d fps  ·  %.1f ms,%d fps  ·  %.1f ms,%d fps  ·  %.1f ms,%d fps  ·  %.1f ms,%d fps  ·  %.1f ms,%d fps  ·  %.1f ms,%d fps  ·  %.1f ms,%d fps  ·  %.1f ms,%d fps  ·  %.1f ms,%d fps  ·  %.1f ms,%d fps  ·  %.1f ms
+Bygg,Bygg,Build,Bauen,Construire,Construir,Construir,Costruisci,Buduj,Строить,İnşa et,建てる,짓기,建造,建造
+Mur,Mur,Wall,Mauer,Mur,Muro,Muro,Muro,Mur,Стена,Duvar,壁,벽,墙,牆
+Dra en mur längs marken; börja eller sluta vid en annan bit så hänger de ihop,Dra en mur längs marken; börja eller sluta vid en annan bit så hänger de ihop,Draw a wall along the ground; start or end at another piece and they join,"Eine Mauer am Boden entlang zeichnen; beginne oder ende an einem anderen Teil, und sie verbinden sich",Dessiner un mur le long du sol ; commence ou finis sur une autre pièce et ils se rejoignent,Dibuja un muro a lo largo del suelo; empieza o termina en otra pieza y se unen,Desenhe um muro ao longo do chão; comece ou termine em outra peça e eles se unem,Disegna un muro lungo il terreno; inizia o finisci su un altro pezzo e si uniscono,"Narysuj mur wzdłuż ziemi; zacznij lub skończ na innym elemencie, a połączą się","Нарисуй стену вдоль земли; начни или закончи на другой части, и они соединятся","Zemin boyunca bir duvar çiz; başka bir parçada başla ya da bitir, birleşirler",地面に沿って壁を描きます。別のパーツから始めるか終えると、つながります,땅을 따라 벽을 그립니다. 다른 부분에서 시작하거나 끝내면 이어집니다,沿着地面画一道墙；在另一部件上开始或结束，它们就会相连,沿著地面畫一道牆；在另一部件上開始或結束，它們就會相連
+Pelare,Pelare,Pillar,Säule,Pilier,Pilar,Pilar,Pilastro,Filar,Колонна,Sütun,柱,기둥,柱子,柱子
+Klicka för en pelare,Klicka för en pelare,Click for a pillar,Klicke für eine Säule,Clique pour un pilier,Haz clic para un pilar,Clique para um pilar,Clicca per un pilastro,"Kliknij, by postawić filar","Нажми, чтобы поставить колонну",Sütun için tıkla,クリックで柱を立てる,클릭해서 기둥 세우기,点击放置柱子,點擊放置柱子
+Valv,Valv,Arch,Bogen,Arche,Arco,Arco,Arco,Łuk,Арка,Kemer,アーチ,아치,拱门,拱門
+Dra från den ena foten till den andra. Längs en mur blir valvet en öppning i muren,Dra från den ena foten till den andra. Längs en mur blir valvet en öppning i muren,Drag from one foot to the other. Along a wall the arch becomes an opening in it,Von einem Fuß zum anderen ziehen. Entlang einer Mauer wird der Bogen zu einer Öffnung darin,"Fais glisser d'un pied à l'autre. Le long d'un mur, l'arche devient une ouverture dedans",Arrastra de un pie al otro. A lo largo de un muro el arco se vuelve una abertura en él,Arraste de um pé ao outro. Ao longo de um muro o arco vira uma abertura nele,Trascina da un piede all'altro. Lungo un muro l'arco diventa un'apertura nel muro,Przeciągnij od jednej stopy do drugiej. Wzdłuż muru łuk staje się w nim otworem,Протяни от одной опоры к другой. Вдоль стены арка становится проёмом в ней,Bir ayaktan diğerine sürükle. Bir duvar boyunca kemer duvarda bir açıklık olur,片方の足元からもう片方へドラッグ。壁に沿うとアーチは壁の開口部になります,한쪽 발에서 다른 쪽 발로 끕니다. 벽을 따라가면 아치가 벽의 개구부가 됩니다,从一个底座拖到另一个。沿着墙时，拱门会变成墙上的开口,從一個底座拖到另一個。沿著牆時，拱門會變成牆上的開口
+Trappa,Trappa,Stairs,Treppe,Escalier,Escalera,Escada,Scala,Schody,Лестница,Merdiven,階段,계단,楼梯,樓梯
+Dra från nedersta steget uppåt,Dra från nedersta steget uppåt,Drag from the bottom step up,Von der untersten Stufe nach oben ziehen,Fais glisser depuis la marche du bas vers le haut,Arrastra desde el escalón de abajo hacia arriba,Arraste do degrau de baixo para cima,Trascina dal gradino più basso verso l'alto,Przeciągnij od najniższego stopnia w górę,Протяни от нижней ступени вверх,En alt basamaktan yukarı sürükle,いちばん下の段から上へドラッグ,맨 아래 계단에서 위로 끌기,从最下面的台阶向上拖,從最下面的台階向上拖
+Golv,Golv,Floor,Boden,Sol,Suelo,Piso,Pavimento,Podłoga,Пол,Döşeme,床,바닥,地板,地板
+"Måla stengolv på marken, eller mer av en våning du börjar på","Måla stengolv på marken, eller mer av en våning du börjar på","Paint stone floor on the ground, or more of a storey you start on","Steinboden auf den Grund malen, oder mehr von einem Stockwerk, auf dem du beginnst","Peindre un sol de pierre sur le terrain, ou agrandir un étage sur lequel tu commences","Pinta suelo de piedra sobre el terreno, o más de un piso en el que empiezas","Pinte piso de pedra no chão, ou mais de um andar em que você começa","Dipingi un pavimento di pietra sul terreno, o allarga un piano su cui inizi","Maluj kamienną podłogę na ziemi, albo powiększ piętro, na którym zaczynasz","Рисуй каменный пол на земле, или расширь этаж, на котором начинаешь","Zemine taş döşeme boya, ya da başladığın katı genişlet",地面に石の床を塗る、または始めた階を広げる,"땅에 돌바닥을 칠하거나, 시작한 층을 넓히기",在地面上绘制石地板，或扩展你开始所在的楼层,在地面上繪製石地板，或擴展你開始所在的樓層
+Övervåning,Övervåning,Upper storey,Obergeschoss,Étage,Piso superior,Andar superior,Piano superiore,Wyższe piętro,Верхний этаж,Üst kat,上の階,위층,上层,上層
+"Klicka på en trappa, pelare, mur eller ett golv och måla: en ny våning läggs på dess topp. På bar mark hamnar den en Höjd upp","Klicka på en trappa, pelare, mur eller ett golv och måla: en ny våning läggs på dess topp. På bar mark hamnar den en Höjd upp","Click on stairs, a pillar, a wall or a floor and paint: a new storey is laid on its top. On bare ground it goes one Height up","Auf Treppe, Säule, Mauer oder Boden klicken und malen: ein neues Stockwerk wird darauf gelegt. Auf freiem Grund geht es eine Höhe nach oben","Clique sur un escalier, un pilier, un mur ou un sol et peins : un nouvel étage est posé dessus. Sur le sol nu, il monte d'une Hauteur","Haz clic en una escalera, un pilar, un muro o un suelo y pinta: se pone un piso nuevo encima. En terreno libre sube una Altura","Clique em uma escada, pilar, muro ou piso e pinte: um novo andar é colocado em cima. Em chão livre ele sobe uma Altura","Clicca su una scala, un pilastro, un muro o un pavimento e dipingi: un nuovo piano viene posato sopra. Sul terreno libero sale di un'Altezza","Kliknij na schody, filar, mur lub podłogę i maluj: na wierzchu kładzie się nowe piętro. Na gołej ziemi idzie jedną Wysokość w górę","Нажми на лестницу, колонну, стену или пол и рисуй: сверху кладётся новый этаж. На пустой земле он поднимается на одну Высоту","Bir merdivene, sütuna, duvara ya da döşemeye tıkla ve boya: üstüne yeni bir kat konur. Çıplak zeminde bir Yükseklik yukarı çıkar",階段、柱、壁、床をクリックして塗ると、その上に新しい階が載ります。何もない地面では「高さ」1つ分上になります,"계단, 기둥, 벽, 바닥을 클릭하고 칠하면 그 위에 새 층이 놓입니다. 빈 땅에서는 높이 하나만큼 올라갑니다",点击楼梯、柱子、墙或地板并绘制：会在其顶上铺一层新楼层。在空地上会升高一个“高度”,點擊樓梯、柱子、牆或地板並繪製：會在其頂上鋪一層新樓層。在空地上會升高一個「高度」
+Öppningar,Öppningar,Openings,Öffnungen,Ouvertures,Aberturas,Aberturas,Aperture,Otwory,Проёмы,Açıklıklar,開口部,개구부,开口,開口
+Dörr,Dörr,Door,Tür,Porte,Puerta,Porta,Porta,Drzwi,Дверь,Kapı,戸口,문,门,門
+"Klicka på en mur för en dörröppning, dra längs muren för fler","Klicka på en mur för en dörröppning, dra längs muren för fler","Click on a wall for a doorway, drag along it for more","Auf eine Mauer klicken für einen Durchgang, entlang ziehen für mehr","Clique sur un mur pour une porte, fais glisser le long pour en avoir plus","Haz clic en un muro para una puerta, arrastra a lo largo para más","Clique em um muro para uma porta, arraste ao longo para mais","Clicca su un muro per una porta, trascina lungo per farne di più","Kliknij na mur, by zrobić przejście, przeciągnij wzdłuż, by zrobić więcej","Нажми на стену для дверного проёма, протяни вдоль для нескольких","Kapı için bir duvara tıkla, daha fazlası için boyunca sürükle",壁をクリックで戸口、沿ってドラッグで複数,"벽을 클릭하면 문간, 따라 끌면 여러 개",点击墙放置门洞，沿墙拖动放置更多,點擊牆放置門洞，沿牆拖曳放置更多
+Fönster,Fönster,Window,Fenster,Fenêtre,Ventana,Janela,Finestra,Okno,Окно,Pencere,窓,창문,窗户,窗戶
+"Klicka på en mur för ett fönster, dra längs muren för fler","Klicka på en mur för ett fönster, dra längs muren för fler","Click on a wall for a window, drag along it for more","Auf eine Mauer klicken für ein Fenster, entlang ziehen für mehr","Clique sur un mur pour une fenêtre, fais glisser le long pour en avoir plus","Haz clic en un muro para una ventana, arrastra a lo largo para más","Clique em um muro para uma janela, arraste ao longo para mais","Clicca su un muro per una finestra, trascina lungo per farne di più","Kliknij na mur, by zrobić okno, przeciągnij wzdłuż, by zrobić więcej","Нажми на стену для окна, протяни вдоль для нескольких","Pencere için bir duvara tıkla, daha fazlası için boyunca sürükle",壁をクリックで窓、沿ってドラッグで複数,"벽을 클릭하면 창문, 따라 끌면 여러 개",点击墙放置窗户，沿墙拖动放置更多,點擊牆放置窗戶，沿牆拖曳放置更多
+Riv,Riv,Demolish,Abreißen,Démolir,Demoler,Demolir,Demolisci,Burz,Снести,Yık,取り壊す,허물기,拆除,拆除
+Riv det som står under penseln; murar kapas bara där,Riv det som står under penseln; murar kapas bara där,Demolish what is under the brush; walls are cut only there,"Abreißen, was unter dem Pinsel ist; Mauern werden nur dort geschnitten",Démolir ce qui est sous le pinceau ; les murs ne sont coupés que là,Demoler lo que está bajo el pincel; los muros solo se cortan ahí,Demolir o que está sob o pincel; os muros só são cortados ali,Demolisci ciò che è sotto il pennello; i muri vengono tagliati solo lì,"Zburz to, co jest pod pędzlem; mury są cięte tylko tam","Снести то, что под кистью; стены режутся только там",Fırçanın altındakini yık; duvarlar sadece orada kesilir,ブラシの下を取り壊します。壁はその部分だけ切れます,브러시 아래를 허뭅니다. 벽은 그 부분만 잘립니다,拆除画笔下的东西；墙只在那里被切开,拆除筆刷下的東西；牆只在那裡被切開
+Ruin,Ruin,Ruin,Ruine,Ruine,Ruina,Ruína,Rovina,Ruina,Руина,Harabe,遺跡,폐허,废墟,廢墟
+Ålder,Ålder,Age,Alter,Âge,Edad,Idade,Età,Wiek,Возраст,Yaş,古さ,세월,年代,年代
+Fyrkantig pensel,Fyrkantig pensel,Square brush,Eckiger Pinsel,Pinceau carré,Pincel cuadrado,Pincel quadrado,Pennello quadrato,Kwadratowy pędzel,Квадратная кисть,Kare fırça,四角いブラシ,네모 브러시,方形画笔,方形筆刷
+"Golv och övervåningar målas med en fyrkantig pensel längs rutnätet, så de får raka sidor och långa väggar. Håll Shift för raka streck (även murar)","Golv och övervåningar målas med en fyrkantig pensel längs rutnätet, så de får raka sidor och långa väggar. Håll Shift för raka streck (även murar)","Floors and upper storeys are painted with a square brush along the grid, so they get straight sides and long walls. Hold Shift for straight lines (walls too)","Böden und Obergeschosse werden mit einem eckigen Pinsel am Raster entlang gemalt, sodass sie gerade Seiten und lange Mauern bekommen. Umschalt halten für gerade Linien (auch Mauern)","Les sols et les étages sont peints avec un pinceau carré le long de la grille, pour avoir des côtés droits et de longs murs. Maintiens Maj pour des lignes droites (murs aussi)","Los suelos y pisos superiores se pintan con un pincel cuadrado siguiendo la cuadrícula, para que tengan lados rectos y muros largos. Mantén Mayús para líneas rectas (también muros)","Pisos e andares superiores são pintados com um pincel quadrado ao longo da grade, para terem lados retos e muros longos. Segure Shift para linhas retas (muros também)","Pavimenti e piani superiori sono dipinti con un pennello quadrato lungo la griglia, così hanno lati dritti e muri lunghi. Tieni Maiusc per linee dritte (anche muri)","Podłogi i wyższe piętra maluje się kwadratowym pędzlem wzdłuż siatki, więc mają proste boki i długie mury. Przytrzymaj Shift dla prostych linii (także mury)","Полы и верхние этажи рисуются квадратной кистью по сетке, так что у них прямые стороны и длинные стены. Удерживай Shift для прямых линий (и для стен)","Döşemeler ve üst katlar ızgara boyunca kare fırçayla boyanır, böylece düz kenarları ve uzun duvarları olur. Düz çizgiler için Shift'i basılı tut (duvarlar da)",床と上の階は格子に沿った四角いブラシで塗るので、まっすぐな辺と長い壁になります。Shiftを押すと直線（壁も）,바닥과 위층은 격자를 따라 네모 브러시로 칠해서 곧은 변과 긴 벽이 됩니다. Shift를 누르면 직선 (벽도),地板和上层用方形画笔沿网格绘制，因此边缘笔直、墙面很长。按住 Shift 画直线（墙也一样）,地板和上層用方形筆刷沿網格繪製，因此邊緣筆直、牆面很長。按住 Shift 畫直線（牆也一樣）
+": klicka för en, håll och dra för fler (Shift: ta bort ",": klicka för en, håll och dra för fler (Shift: ta bort ",": click for one, hold and drag for more (Shift: remove ",": klicke für eins, halten und ziehen für mehr (Umschalt: entfernen ",": clique pour un, maintiens et fais glisser pour plus (Maj : retirer ",": haz clic para uno, mantén y arrastra para más (Mayús: quitar ",": clique para um, segure e arraste para mais (Shift: remover ",": clicca per uno, tieni premuto e trascina per altri (Maiusc: rimuovi ",": kliknij dla jednego, przytrzymaj i przeciągnij dla więcej (Shift: usuń ",": нажми для одного, удерживай и тяни для нескольких (Shift: убрать ",": bir tane için tıkla, daha fazlası için basılı tutup sürükle (Shift: kaldır ",：クリックで1つ、押したままドラッグで複数（Shift：取り除く ,": 클릭하면 하나, 누른 채 끌면 여러 개 (Shift: 없애기 ",：点击放置一个，按住拖动放置更多（Shift：移除 ,：點擊放置一個，按住拖曳放置更多（Shift：移除 
+Nymåne,Nymåne,New moon,Neumond,Nouvelle lune,Luna nueva,Lua nova,Luna nuova,Nów,Новолуние,Yeni ay,新月,삭,新月,新月
+Växande,Växande,Waxing,Zunehmend,Croissante,Creciente,Crescente,Crescente,Przybywa,Растущая,Büyüyen,満ちていく月,차오르는 달,盈月,盈月
+Halvmåne,Halvmåne,Half moon,Halbmond,Demi-lune,Media luna,Meia-lua,Mezza luna,Kwadra,Полумесяц,Yarım ay,半月,반달,半月,半月
+Fullmåne,Fullmåne,Full moon,Vollmond,Pleine lune,Luna llena,Lua cheia,Luna piena,Pełnia,Полнолуние,Dolunay,満月,보름달,满月,滿月
+Avtagande,Avtagande,Waning,Abnehmend,Décroissante,Menguante,Minguante,Calante,Ubywa,Убывающая,Küçülen,欠けていく月,기우는 달,亏月,虧月
+Snabbläge är på: grafiken är inbyggd i processorn. Du kan slå av det under Inställningar.,Snabbläge är på: grafiken är inbyggd i processorn. Du kan slå av det under Inställningar.,Fast mode is on: the graphics are built into the processor. You can turn it off under Settings.,Schnellmodus ist an: die Grafik ist im Prozessor eingebaut. Du kannst ihn unter Einstellungen ausschalten.,Le mode rapide est activé : la carte graphique est intégrée au processeur. Tu peux le désactiver dans Paramètres.,El modo rápido está activado: la gráfica está integrada en el procesador. Puedes desactivarlo en Ajustes.,O modo rápido está ligado: a placa de vídeo é integrada ao processador. Você pode desligá-lo em Configurações.,La modalità veloce è attiva: la grafica è integrata nel processore. Puoi disattivarla in Impostazioni.,Tryb szybki jest włączony: grafika jest wbudowana w procesor. Możesz go wyłączyć w Ustawieniach.,Быстрый режим включён: графика встроена в процессор. Его можно выключить в Настройках.,Hızlı mod açık: grafik işlemciye entegre. Ayarlar'dan kapatabilirsin.,高速モードがオン：グラフィックがプロセッサー内蔵です。設定でオフにできます。,빠른 모드가 켜짐: 그래픽이 프로세서에 내장되어 있습니다. 설정에서 끌 수 있습니다.,快速模式已开启：显卡集成在处理器中。你可以在设置中关闭它。,快速模式已開啟：顯示卡整合在處理器中。你可以在設定中關閉它。
+Snabbläge är på: datorn hann inte med bilden. Du kan slå av det under Inställningar.,Snabbläge är på: datorn hann inte med bilden. Du kan slå av det under Inställningar.,Fast mode is on: the computer could not keep up. You can turn it off under Settings.,Schnellmodus ist an: der Computer kam nicht mit. Du kannst ihn unter Einstellungen ausschalten.,Le mode rapide est activé : l'ordinateur ne suivait pas. Tu peux le désactiver dans Paramètres.,El modo rápido está activado: el ordenador no daba abasto. Puedes desactivarlo en Ajustes.,O modo rápido está ligado: o computador não acompanhou. Você pode desligá-lo em Configurações.,La modalità veloce è attiva: il computer non reggeva. Puoi disattivarla in Impostazioni.,Tryb szybki jest włączony: komputer nie nadążał. Możesz go wyłączyć w Ustawieniach.,Быстрый режим включён: компьютер не справлялся. Его можно выключить в Настройках.,Hızlı mod açık: bilgisayar yetişemedi. Ayarlar'dan kapatabilirsin.,高速モードがオン：パソコンが追いつきませんでした。設定でオフにできます。,빠른 모드가 켜짐: 컴퓨터가 따라가지 못했습니다. 설정에서 끌 수 있습니다.,快速模式已开启：电脑跟不上。你可以在设置中关闭它。,快速模式已開啟：電腦跟不上。你可以在設定中關閉它。
+Ön vaknar. Första gången på en ny dator tar det en stund.,Ön vaknar. Första gången på en ny dator tar det en stund.,The island is waking. The first time on a new computer takes a little while.,Die Insel erwacht. Beim ersten Mal auf einem neuen Computer dauert es ein Weilchen.,"L'île s'éveille. La première fois sur un nouvel ordinateur, cela prend un petit moment.",La isla está despertando. La primera vez en un ordenador nuevo tarda un poco.,A ilha está acordando. Na primeira vez em um computador novo leva um tempinho.,L'isola si sta svegliando. La prima volta su un nuovo computer ci vuole un po'.,Wyspa się budzi. Za pierwszym razem na nowym komputerze trwa to chwilę.,Остров просыпается. В первый раз на новом компьютере это занимает немного времени.,Ada uyanıyor. Yeni bir bilgisayarda ilk sefer biraz zaman alır.,島が目を覚ましています。新しいパソコンでは、初回は少し時間がかかります。,섬이 깨어나고 있습니다. 새 컴퓨터에서는 처음에 조금 걸립니다.,岛屿正在苏醒。在新电脑上第一次会花一点时间。,島嶼正在甦醒。在新電腦上第一次會花一點時間。
+Välj ett verktyg i panelen och dra med vänster musknapp över ön.,Välj ett verktyg i panelen och dra med vänster musknapp över ön.,Pick a tool in the panel and drag with the left mouse button over the island.,Wähle ein Werkzeug in der Leiste und ziehe mit der linken Maustaste über die Insel.,Choisis un outil dans le panneau et fais glisser avec le bouton gauche de la souris sur l'île.,Elige una herramienta en el panel y arrastra con el botón izquierdo del ratón sobre la isla.,Escolha uma ferramenta no painel e arraste com o botão esquerdo do mouse sobre a ilha.,Scegli uno strumento nel pannello e trascina con il tasto sinistro del mouse sull'isola.,Wybierz narzędzie w panelu i przeciągnij lewym przyciskiem myszy po wyspie.,Выбери инструмент на панели и веди левой кнопкой мыши по острову.,Panelden bir araç seç ve farenin sol tuşuyla adanın üzerinde sürükle.,パネルでツールを選び、マウスの左ボタンで島の上をドラッグします。,패널에서 도구를 고르고 마우스 왼쪽 버튼으로 섬 위를 끄세요.,在面板中选择一个工具，然后用鼠标左键在岛屿上拖动。,在面板中選擇一個工具，然後用滑鼠左鍵在島嶼上拖曳。
+Håll höger musknapp och dra för att vrida på ön. Hjulet zoomar.,Håll höger musknapp och dra för att vrida på ön. Hjulet zoomar.,Hold the right mouse button and drag to turn the island. The wheel zooms.,"Halte die rechte Maustaste und ziehe, um die Insel zu drehen. Das Rad zoomt.",Maintiens le bouton droit de la souris et fais glisser pour tourner l'île. La molette zoome.,Mantén el botón derecho del ratón y arrastra para girar la isla. La rueda hace zoom.,Segure o botão direito do mouse e arraste para girar a ilha. A roda dá zoom.,Tieni premuto il tasto destro del mouse e trascina per girare l'isola. La rotella fa lo zoom.,"Przytrzymaj prawy przycisk myszy i przeciągnij, by obrócić wyspę. Kółko przybliża.","Удерживай правую кнопку мыши и тяни, чтобы вращать остров. Колесо приближает.",Adayı döndürmek için farenin sağ tuşunu basılı tutup sürükle. Teker yakınlaştırır.,マウスの右ボタンを押したままドラッグすると島が回ります。ホイールでズーム。,마우스 오른쪽 버튼을 누른 채 끌면 섬이 돕니다. 휠로 확대합니다.,按住鼠标右键拖动来旋转岛屿。滚轮缩放。,按住滑鼠右鍵拖曳來旋轉島嶼。滾輪縮放。
+"Under Växter finns träd, buskar och blommor. Klicka på ön för att plantera.","Under Växter finns träd, buskar och blommor. Klicka på ön för att plantera.","Plants has trees, bushes and flowers. Click on the island to plant.","Pflanzen hat Bäume, Büsche und Blumen. Klicke auf die Insel, um zu pflanzen.","Plantes contient des arbres, des buissons et des fleurs. Clique sur l'île pour planter.","Plantas tiene árboles, arbustos y flores. Haz clic en la isla para plantar.","Plantas tem árvores, arbustos e flores. Clique na ilha para plantar.","Piante ha alberi, cespugli e fiori. Clicca sull'isola per piantare.","Rośliny mają drzewa, krzewy i kwiaty. Kliknij na wyspę, by sadzić.","В «Растениях» есть деревья, кусты и цветы. Нажми на остров, чтобы посадить.","Bitkiler'de ağaçlar, çalılar ve çiçekler var. Dikmek için adaya tıkla.",植物には木、低木、花があります。島をクリックして植えましょう。,"식물에는 나무, 덤불, 꽃이 있습니다. 섬을 클릭해 심으세요.",“植物”里有树木、灌木和花。点击岛屿来种植。,「植物」裡有樹木、灌木和花。點擊島嶼來種植。
+Väder och Ljus ändrar stämningen: prova en kväll med eldflugor.,Väder och Ljus ändrar stämningen: prova en kväll med eldflugor.,Weather and Light change the mood: try an evening with fireflies.,Wetter und Licht ändern die Stimmung: probier einen Abend mit Glühwürmchen.,Météo et Lumière changent l'ambiance : essaie une soirée avec des lucioles.,Clima y Luz cambian el ambiente: prueba un atardecer con luciérnagas.,Clima e Luz mudam o clima da cena: experimente uma noite com vaga-lumes.,Meteo e Luce cambiano l'atmosfera: prova una sera con le lucciole.,Pogoda i Światło zmieniają nastrój: spróbuj wieczoru ze świetlikami.,«Погода» и «Свет» меняют настроение: попробуй вечер со светлячками.,Hava ve Işık havayı değiştirir: ateşböcekleriyle bir akşam dene.,天気と光で雰囲気が変わります。ホタルの夕暮れを試してみて。,날씨와 빛으로 분위기가 바뀝니다. 반딧불이가 있는 저녁을 해 보세요.,“天气”和“光照”会改变氛围：试试有萤火虫的傍晚。,「天氣」和「光線」會改變氛圍：試試有螢火蟲的傍晚。
+"När du är nöjd sparar Export bilder, filmer och bakgrunder av ön.","När du är nöjd sparar Export bilder, filmer och bakgrunder av ön.","When you are happy, Export saves pictures, films and wallpapers of the island.","Wenn du zufrieden bist, speichert Export Bilder, Filme und Hintergrundbilder der Insel.","Quand tu es satisfait, Exporter enregistre des images, des films et des fonds d'écran de l'île.","Cuando estés contento, Exportar guarda imágenes, películas y fondos de pantalla de la isla.","Quando estiver satisfeito, Exportar salva imagens, filmes e papéis de parede da ilha.","Quando sei soddisfatto, Esporta salva immagini, filmati e sfondi dell'isola.","Gdy będziesz zadowolony, Eksport zapisuje obrazy, filmy i tapety wyspy.","Когда будешь доволен, «Экспорт» сохраняет изображения, фильмы и обои острова.","Memnun olduğunda Dışa aktar adanın resimlerini, filmlerini ve duvar kâğıtlarını kaydeder.",満足したら、書き出しで島の画像、動画、壁紙を保存できます。,"마음에 들면 내보내기로 섬의 이미지, 영상, 배경화면을 저장하세요.",满意时，“导出”可以保存岛屿的图片、影片和壁纸。,滿意時，「匯出」可以儲存島嶼的圖片、影片和桌布。
+Inga fler tips,Inga fler tips,No more tips,Keine Tipps mehr,Plus de conseils,No más consejos,Chega de dicas,Niente più consigli,Bez więcej porad,Больше без подсказок,Başka ipucu yok,ヒントを表示しない,팁 그만 보기,不再提示,不再提示
+Fyrkantigt hus,Fyrkantigt hus,Square house,Eckiges Haus,Maison carrée,Casa cuadrada,Casa quadrada,Casa quadrata,Kwadratowy dom,Квадратный дом,Kare ev,四角い家,네모난 집,方形房屋,方形房屋
+Runt hus,Runt hus,Round house,Rundes Haus,Maison ronde,Casa redonda,Casa redonda,Casa rotonda,Okrągły dom,Круглый дом,Yuvarlak ev,丸い家,둥근 집,圆形房屋,圓形房屋
+Hus,Hus,Houses,Häuser,Maisons,Casas,Casas,Case,Domy,Дома,Evler,家,집,房屋,房屋
+Tak,Tak,Roof,Dach,Toit,Tejado,Telhado,Tetto,Dach,Крыша,Çatı,屋根,지붕,屋顶,屋頂
+Tegeltak,Tegeltak,Tiles,Ziegel,Tuiles,Tejas,Telhas,Tegole,Dachówki,Черепица,Kiremit,瓦,기와,瓦片,瓦片
+Halmtak,Halmtak,Thatch,Stroh,Chaume,Paja,Palha,Paglia,Strzecha,Солома,Saman,わら,초가,茅草,茅草
+Tak av lerpannor,Tak av lerpannor,A roof of clay tiles,Ein Dach aus Tonziegeln,Un toit de tuiles en terre cuite,Un tejado de tejas de barro,Um telhado de telhas de barro,Un tetto di tegole in cotto,Dach z glinianych dachówek,Крыша из глиняной черепицы,Kil kiremitten bir çatı,粘土瓦の屋根,점토 기와지붕,陶瓦屋顶,陶瓦屋頂
+Tak av halm,Tak av halm,A roof of thatch,Ein Strohdach,Un toit de chaume,Un tejado de paja,Um telhado de palha,Un tetto di paglia,Dach kryty strzechą,Соломенная крыша,Saman bir çatı,わらぶき屋根,초가지붕,茅草屋顶,茅草屋頂
+. Gäller nya hus och det hus du har valt,. Gäller nya hus och det hus du har valt,. For new houses and the one picked,. Für neue Häuser und das gewählte,. Pour les nouvelles maisons et celle choisie,. Para casas nuevas y la elegida,. Para casas novas e a escolhida,. Per le nuove case e quella scelta,. Dla nowych domów i wybranego,. Для новых домов и выбранного,. Yeni evler ve seçilen için,。新しい家と選んだ家に,. 새 집과 고른 집에,。用于新房屋和选中的房屋,。用於新房屋和選中的房屋
+Tak av lerpannor. Gäller nya hus och det hus du har valt,Tak av lerpannor. Gäller nya hus och det hus du har valt,A roof of clay tiles. For new houses and the one picked,Ein Dach aus Tonziegeln. Für neue Häuser und das gewählte,Un toit de tuiles en terre cuite. Pour les nouvelles maisons et celle choisie,Un tejado de tejas de barro. Para casas nuevas y la elegida,Um telhado de telhas de barro. Para casas novas e a escolhida,Un tetto di tegole in cotto. Per le nuove case e quella scelta,Dach z glinianych dachówek. Dla nowych domów i wybranego,Крыша из глиняной черепицы. Для новых домов и выбранного,Kil kiremitten bir çatı. Yeni evler ve seçilen için,粘土瓦の屋根。新しい家と選んだ家に,점토 기와지붕. 새 집과 고른 집에,陶瓦屋顶。用于新房屋和选中的房屋,陶瓦屋頂。用於新房屋和選中的房屋
+Tak av halm. Gäller nya hus och det hus du har valt,Tak av halm. Gäller nya hus och det hus du har valt,A roof of thatch. For new houses and the one picked,Ein Strohdach. Für neue Häuser und das gewählte,Un toit de chaume. Pour les nouvelles maisons et celle choisie,Un tejado de paja. Para casas nuevas y la elegida,Um telhado de palha. Para casas novas e a escolhida,Un tetto di paglia. Per le nuove case e quella scelta,Dach kryty strzechą. Dla nowych domów i wybranego,Соломенная крыша. Для новых домов и выбранного,Saman bir çatı. Yeni evler ve seçilen için,わらぶき屋根。新しい家と選んだ家に,초가지붕. 새 집과 고른 집에,茅草屋顶。用于新房屋和选中的房屋,茅草屋頂。用於新房屋和選中的房屋
+"Klicka på marken för ett hus, klicka på ett hus för att välja det. Dra i handtagen: rött bredare, blått djupare, grönt högre (en våning per 2,4 m), vitt eller huset självt flyttar det. Q E vrider, Delete tar bort","Klicka på marken för ett hus, klicka på ett hus för att välja det. Dra i handtagen: rött bredare, blått djupare, grönt högre (en våning per 2,4 m), vitt eller huset självt flyttar det. Q E vrider, Delete tar bort","Click on the ground for a house, click on a house to pick it. Drag the handles: red wider, blue deeper, green taller (a storey per 2.4 m), white or the house itself moves it. Q E turn it, Delete removes it","Klicke auf den Boden für ein Haus, klicke auf ein Haus, um es zu wählen. Zieh die Griffe: rot breiter, blau tiefer, grün höher (ein Stockwerk pro 2,4 m), weiß oder das Haus selbst verschiebt es. Q E drehen es, Entf entfernt es","Clique sur le sol pour une maison, clique sur une maison pour la choisir. Fais glisser les poignées : rouge plus large, bleu plus profond, vert plus haut (un étage par 2,4 m), blanc ou la maison elle-même la déplace. Q E la tournent, Suppr la retire","Haz clic en el suelo para una casa, haz clic en una casa para elegirla. Arrastra las asas: rojo más ancha, azul más profunda, verde más alta (un piso por 2,4 m), blanco o la propia casa la mueve. Q E la giran, Supr la quita","Clique no chão para uma casa, clique em uma casa para escolhê-la. Arraste as alças: vermelho mais larga, azul mais funda, verde mais alta (um andar a cada 2,4 m), branco ou a própria casa a move. Q E a giram, Delete a remove","Clicca sul terreno per una casa, clicca su una casa per sceglierla. Trascina le maniglie: rosso più larga, blu più profonda, verde più alta (un piano ogni 2,4 m), bianco o la casa stessa la sposta. Q E la girano, Canc la rimuove","Kliknij na ziemię, by postawić dom, kliknij na dom, by go wybrać. Przeciągaj uchwyty: czerwony szerzej, niebieski głębiej, zielony wyżej (piętro na 2,4 m), biały albo sam dom go przesuwa. Q E go obracają, Delete go usuwa","Нажми на землю, чтобы поставить дом, нажми на дом, чтобы выбрать его. Тяни ручки: красная шире, синяя глубже, зелёная выше (этаж на 2,4 м), белая или сам дом двигает его. Q E поворачивают его, Delete удаляет","Ev için zemine tıkla, seçmek için bir eve tıkla. Tutamaçları sürükle: kırmızı daha geniş, mavi daha derin, yeşil daha yüksek (2,4 m'de bir kat), beyaz ya da evin kendisi onu taşır. Q E çevirir, Delete kaldırır",地面をクリックで家を建て、家をクリックで選択。ハンドルをドラッグ：赤で幅、青で奥行き、緑で高さ（2.4mで1階）、白か家そのもので移動。Q Eで回転、Deleteで削除,"땅을 클릭하면 집, 집을 클릭하면 선택. 손잡이를 끄세요: 빨강은 넓게, 파랑은 깊게, 초록은 높게 (2.4m마다 한 층), 흰색이나 집 자체는 이동. Q E로 돌리고 Delete로 삭제",点击地面放置房屋，点击房屋选中它。拖动手柄：红色加宽，蓝色加深，绿色加高（每 2.4 米一层），白色或房屋本身移动它。Q E 旋转，Delete 删除,點擊地面放置房屋，點擊房屋選中它。拖曳把手：紅色加寬，藍色加深，綠色加高（每 2.4 公尺一層），白色或房屋本身移動它。Q E 旋轉，Delete 刪除
+Språk,Språk,Language,Sprache,Langue,Idioma,Idioma,Lingua,Język,Язык,Dil,言語,언어,语言,語言
+Svenska,Svenska,Svenska,Svenska,Svenska,Svenska,Svenska,Svenska,Svenska,Svenska,Svenska,Svenska,Svenska,Svenska,Svenska
+English,English,English,English,English,English,English,English,English,English,English,English,English,English,English

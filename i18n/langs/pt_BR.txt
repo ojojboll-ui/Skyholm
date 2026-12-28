@@ -1,0 +1,479 @@
+Música
+Natureza
+Efeitos
+Salvo
+Não foi possível salvar (%s)
+Construa um pequeno mundo no céu
+Continuar
+Continue de onde parou
+Nova ilha
+Comece uma nova ilha. A que você tem fica em Minhas ilhas
+Minhas ilhas
+Todas as ilhas que você construiu
+Configurações
+Sair
+Começar a construir
+Pausado
+Voltar para a ilha
+Salvar uma cópia…
+Salvar a ilha como arquivo em outro lugar, por exemplo para enviar a alguém
+Abrir um arquivo…
+Abrir uma ilha de um arquivo
+Sobre Skyholm
+Quem fez o quê, e as licenças
+Para a tela de título
+A ilha se salva sozinha
+Som
+Imagem
+Tela cheia
+Preencher a tela inteira (F11)
+Modo rápido
+Suavização de bordas mais barata, sem luz refletida, sombras do sol menores e mais nítidas, névoa e profundidade de campo mais grosseiras: cerca de 3 ms mais rápido por quadro. Liga sozinho quando o computador não acompanha, até você escolher aqui
+Bordas de folha suaves
+Bordas de folha mais suaves. As copas ficam mais claras e planas por dentro, e um bosque custa cerca de 2 ms a mais por quadro. Não faz nada no modo rápido
+Mostrar taxa de quadros
+Quadros por segundo e milissegundos por quadro, no canto inferior direito
+As configurações ficam neste computador, não na ilha. Imagens e filmes exportados sempre têm qualidade máxima.
+Pronto
+Versão %s
+Tudo na ilha, a música e os sons são feitos pelo próprio programa.
+Fonte: IM FELL English de Igino Marini (iginomarini.com), SIL Open Font License 1.1.
+Texturas de casca: Quaternius (quaternius.com), CC0.
+Feito com Godot Engine (godotengine.org), licença MIT:
+Fechar
+As ilhas se salvam enquanto você constrói.
++\nNova ilha
+Abrir
+Renomear, copiar ou remover
+Renomear
+Fazer uma cópia
+Remover
+Como a ilha deve se chamar?
+%s cópia
+Remover %s? Vai para a lixeira.
+Não foi possível abrir (%s)
+Cancelar
+A ilha é baixada como %s
+Salvo: %s
+A ilha foi aberta
+%s aberto
+Ilha
+Padrão
+Miniatura
+De cima
+Ângulo baixo
+De baixo
+Close
+Grande angular
+Teleobjetiva
+Árvore frondosa
+Abeto
+Árvore de outono
+Árvore morta
+Árvore encantada
+Arbusto
+Arbusto florido
+Samambaia
+Capim alto
+Flores
+Trevo
+Cogumelo
+Pedregulho
+Seixos
+Pedras de passagem
+Rocha
+Tora
+Toco
+Fogueira
+Tocha
+Velas
+Lanterna
+Barraca
+Mochila
+Baú
+Panela
+Toalha de piquenique
+Pá
+Picareta
+Machado
+Cepo
+Garrafas
+Livros
+Cesto
+Barril
+Pilha de lenha
+Pilha de lenha redonda
+Placa
+Juncos
+Vitória-régia
+Tamanho
+O tamanho das pedras de largura
+Variação
+Quanto diferem em tamanho
+Angulosidade
+Gastas e redondas, ou talhadas com arestas vivas
+Achatamento
+Tão altas quanto largas, ou lajes planas
+Comprimento
+Redondas, ou duas vezes mais longas que largas
+Musgo
+Quanto musgo; mais perto da água e sob as árvores
+Textura
+Rachaduras, buracos e arestas na pedra
+Relevo
+Quão fundo rachaduras e buracos aparecem na luz
+Altura
+A altura da árvore
+Quanto as árvores diferem em altura
+Tronco
+A grossura do tronco na base
+Tortuosidade
+Troncos e galhos retos, ou torcidos e nodosos
+Galhos
+Quantos galhos principais saem do tronco
+Ramificação
+Quantas vezes os galhos se dividem
+Comprimento dos galhos
+O comprimento dos galhos
+Ângulo dos galhos
+O ângulo em que os galhos saem do tronco
+Forma da copa
+Pontuda como um abeto, redonda, ou larga como um guarda-chuva
+Tronco livre
+A que altura ficam os primeiros galhos
+Folhagem
+A densidade da copa; zero dá uma árvore nua
+Tamanho das folhas
+O tamanho dos cachos de folhas
+Frutos
+Maçãs, frutinhas ou flores na copa
+Tamanho dos frutos
+O tamanho dos frutos
+Musgo em cima dos galhos e ao redor do pé; muito musgo sobe em manchas pelo tronco até a primeira bifurcação
+Estrutura
+Quão nítidos aparecem o veio e os nós da casca
+Quão funda a casca aparece na luz
+A altura do abeto
+Quanto os abetos diferem em altura
+A grossura do tronco
+Andares
+Quantos andares de galhos o abeto tem
+Largura
+A largura dos andares
+Caimento
+Quanto os galhos pendem
+Um cone pontudo, ou um topo mais redondo
+A que altura ficam os galhos mais baixos
+Franja
+Bordas lisas, ou franjadas e espinhosas
+Um tronco reto ou levemente torto
+A altura do arbusto
+Quanto os arbustos diferem em altura
+Galhos retos ou nodosos
+Quantos galhos crescem da raiz
+Ereto ou espalhado
+A densidade do arbusto
+Flores/frutinhas
+Flores ou frutinhas no arbusto
+O tamanho das flores ou frutinhas
+A altura da samambaia
+Frondes
+Quantas frondes crescem do centro
+Curvatura
+Quanto as frondes se curvam para baixo
+A largura das frondes
+A altura das flores
+Quanto diferem em altura
+Hastes
+Quantas flores em cada tufo
+Pétalas
+Quantas pétalas cada flor tem
+Tamanho da flor
+O tamanho das flores
+Concavidade
+Plana como uma margarida, ou em taça como uma tulipa
+O tamanho de cada tufo de trevo
+Quanto os tufos diferem
+Densidade
+Quantas folhas em um tufo
+Quantas cabeças de flor
+A altura dos cogumelos
+Quantidade
+Quantos cogumelos em cada grupo
+Largura do chapéu
+A largura dos chapéus
+Forma do chapéu
+Um chapéu plano, abaulado ou em sino
+Pintas
+Pintas brancas no chapéu, como um agário-das-moscas
+A altura do capim
+Quanto os tufos diferem em altura
+Folhas
+Quantas folhas em cada tufo
+Folhas retas, ou dobradas como no vento
+A largura das folhas
+Espalhamento
+Um tufo apertado, ou espalhado
+Sementes
+Espigas de sementes acima das folhas
+Cor do capim
+Quanto se parece com o gramado; zero mantém a própria cor
+O tamanho da coisa
+Brilho
+Quão forte brilha
+O tamanho
+Espessura
+A espessura
+Quão musgoso está
+Fungos
+Orelhas-de-pau crescendo nele
+Luz e fogo
+Acampamento
+Madeira e ferramentas
+Coisas pequenas
+Cor
+Cor 2
+Madeira
+Folhas
+Agulhas
+Centro
+Flor
+Chapéu
+Haste
+Folha
+Espiga
+Árvores
+Arbustos
+Pedras
+Madeira morta
+Perto da água
+Grama
+Pintar grama
+Calçamento
+Pedras de calçamento assentadas
+Pedras soltas de todos os tamanhos
+Areia
+Pintar areia
+Pintar musgo
+Terra
+Pintar terra
+Menu
+Minhas ilhas, configurações e mais (Esc)
+Desfazer
+Refazer
+Esconder o painel (Tab)
+Terreno
+Plantas
+Ruínas
+Objetos
+Clima
+Luz
+Câmera
+Exportar
+Ferramentas  ›
+Mostrar o painel (Tab)
+Forma
+Elevar
+Elevar o terreno (Shift: baixar)
+Baixar
+Baixar o terreno (Shift: elevar)
+Suavizar
+Suavizar buracos e saliências
+Nivelar
+Nivelar na altura onde você começa
+Desenhar terra
+Desenhar a ilha para fora no ar (Shift: apagar)
+Apagar terra
+Remover terra (Shift: desenhar)
+Parte de baixo
+Escavar por baixo
+Escavar a parte de baixo da ilha, até a rocha clara sob a terra. Funciona melhor com a câmera sob a ilha (Shift: reconstruir)
+Raízes
+Desenhar raízes: no chão rastejam sobre grama, pedra e pisos e tombam pela borda; na parte de baixo e no penhasco ficam penduradas. Controles abaixo (Shift: apagar raízes)
+Apagar raízes
+Apaga as partes das raízes por onde o pincel passa; o que cresce dali em diante também some
+Água
+Cave um lago ou um riacho. A água que chega à borda vira cachoeira (Shift: secar)
+Secar
+Tirar a água e preencher o buraco (Shift: água)
+Pintar
+Pincel
+Força
+Quão próximo fica o que é pintado
+Grupos
+Espalhado por igual, ou reunido em grupos; os seixos se juntam ao redor dos pedregulhos
+Esq.: ferramenta   Shift: inverter   Dir.: orbitar   Meio: mover   Roda: zoom   [ ]: tamanho   Q E: girar   Tab: esconder painel
+Remover tudo sob o pincel
+Ferramentas
+Remover objetos
+. Também muda o que foi pintado por último
+Estilo padrão
+Céu
+Hora
+Lua
+Nuvens
+Névoa
+Chuva
+Neve
+Vida
+Vento
+Vaga-lumes
+Deixar o tempo passar
+Um dia dura quatro minutos, e a lua passa pelas fases em oito dias
+Matiz
+Horizonte
+Abaixo
+Sol
+Branco deixa a cor do dia como está
+Ambiente
+Exposição
+Redefinir a luz
+Lente
+Distância focal
+Foco
+Abertura
+Vistas de câmera prontas com ângulo, altura, zoom e lente. Padrão é a vista inicial
+Vista da câmera
+Zoom
+Ângulo
+Redefinir a câmera
+Voltar à vista de câmera escolhida, ou a Padrão se nenhuma foi escolhida. A rotação fica como está
+Rotação
+Velocidade
+Anti-horário
+Horário
+Em que sentido a câmera circula a ilha, vista de cima
+A onda da velocidade: arraste os pontos para moldá-la
+Onda de altura
+A onda da câmera para cima e para baixo: arraste os pontos para moldá-la
+Brilho
+Quanto as superfícies claras brilham
+Bloom
+Faz a imagem inteira irradiar um pouco de luz, não só o mais claro
+Limiar
+Quão claro algo precisa ser para brilhar
+Raios de luz
+Raios
+Raios de sol saindo do sol quando ele está à vista
+Até onde os raios vão a partir do sol
+Luz volumétrica
+Uma névoa no ar que o sol ilumina, para a luz cair em feixes entre árvores e muros
+Luz na névoa
+Quão forte o sol e a lua iluminam a névoa
+Contraste
+Saturação
+Mais ou menos cor; a hora do dia também muda
+Temperatura
+Mais frio à esquerda, mais quente à direita
+Mais verde à esquerda, mais magenta à direita
+Sombras
+Realces
+Um matiz nas
+; branco as deixa como estão
+Lente e filme
+Vinheta
+Cantos mais escuros
+Granulação
+Grão como em filme
+Franjas de cor
+As cores se separam em direção aos cantos, como em uma lente simples
+Nitidez
+Realça as bordas
+Oclusão de ambiente
+A sombra nos cantos e onde as coisas encontram o chão
+Redefinir os efeitos
+Escala todo o sistema de raízes: comprimento, largura e espessura juntos, para a forma continuar igual
+Até onde as raízes vão
+Quão largo se espalham
+Quão grossas são
+Com que densidade as raízes buscam caminho: esparso dá poucas raízes longas, denso uma rede fina
+No máximo tantos galhos em cada bifurcação; 1 dá raízes sem ramificação
+Espaçamento
+A menor distância ao longo de uma raiz entre duas bifurcações
+O ângulo em que um novo galho sai da raiz
+Profundidade
+Quantas vezes uma raiz pode se dividir, passo a passo
+Sinuosidade
+Retas, ou sinuosas como cobras
+Escalada
+Com que facilidade as raízes sobem em muros, pilares e pedras em vez de contorná-los
+Peso
+Raízes pendentes: retas para baixo, ou para o lado. No chão: quanto caem pela borda
+Cor pintada lisa, ou textura de casca completa
+Musgo em cima das raízes, como nas pedras
+Quão nítidas aparecem as cristas e os sulcos
+Quão fundos os sulcos aparecem na luz
+. Também muda as últimas raízes desenhadas
+A cor das raízes
+Estilizado
+Voltar ao estilo padrão: grossas, lisas e poucos galhos
+Tamanho e comprimento
+Salvar uma imagem parada sem o painel
+A imagem é baixada:
+Imagem salva:
+Filme
+Gravar a rotação e a onda de altura da câmera em uma janela própria, com a duração de Comprimento
+O filme é gravado em uma janela própria:
+Papel de parede
+Um loop contínuo: uma volta completa na ilha com ondas inteiras, ou uma onda de altura se a câmera estiver parada
+O loop é gravado:
+. Use como fundo no Lively Wallpaper.
+Os filmes são gravados em uma janela própria, cerca de cinco vezes mais devagar do que a duração do filme. O papel de parede é um loop para Lively Wallpaper (grátis) ou Wallpaper Engine.
+O navegador baixa a imagem. Filmes e papéis de parede estão nas versões para Windows e Linux.
+Seno
+Voltar a uma onda senoidal simples
+%d fps  ·  %.1f ms
+Construir
+Muro
+Desenhe um muro ao longo do chão; comece ou termine em outra peça e eles se unem
+Pilar
+Clique para um pilar
+Arco
+Arraste de um pé ao outro. Ao longo de um muro o arco vira uma abertura nele
+Escada
+Arraste do degrau de baixo para cima
+Piso
+Pinte piso de pedra no chão, ou mais de um andar em que você começa
+Andar superior
+Clique em uma escada, pilar, muro ou piso e pinte: um novo andar é colocado em cima. Em chão livre ele sobe uma Altura
+Aberturas
+Porta
+Clique em um muro para uma porta, arraste ao longo para mais
+Janela
+Clique em um muro para uma janela, arraste ao longo para mais
+Demolir
+Demolir o que está sob o pincel; os muros só são cortados ali
+Ruína
+Idade
+Pincel quadrado
+Pisos e andares superiores são pintados com um pincel quadrado ao longo da grade, para terem lados retos e muros longos. Segure Shift para linhas retas (muros também)
+: clique para um, segure e arraste para mais (Shift: remover
+Lua nova
+Crescente
+Meia-lua
+Lua cheia
+Minguante
+O modo rápido está ligado: a placa de vídeo é integrada ao processador. Você pode desligá-lo em Configurações.
+O modo rápido está ligado: o computador não acompanhou. Você pode desligá-lo em Configurações.
+A ilha está acordando. Na primeira vez em um computador novo leva um tempinho.
+Escolha uma ferramenta no painel e arraste com o botão esquerdo do mouse sobre a ilha.
+Segure o botão direito do mouse e arraste para girar a ilha. A roda dá zoom.
+Plantas tem árvores, arbustos e flores. Clique na ilha para plantar.
+Clima e Luz mudam o clima da cena: experimente uma noite com vaga-lumes.
+Quando estiver satisfeito, Exportar salva imagens, filmes e papéis de parede da ilha.
+Chega de dicas
+Casa quadrada
+Casa redonda
+Casas
+Telhado
+Telhas
+Palha
+Um telhado de telhas de barro
+Um telhado de palha
+. Para casas novas e a escolhida
+Um telhado de telhas de barro. Para casas novas e a escolhida
+Um telhado de palha. Para casas novas e a escolhida
+Clique no chão para uma casa, clique em uma casa para escolhê-la. Arraste as alças: vermelho mais larga, azul mais funda, verde mais alta (um andar a cada 2,4 m), branco ou a própria casa a move. Q E a giram, Delete a remove
+Idioma
+Svenska
+English

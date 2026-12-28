@@ -11,6 +11,7 @@ extends CanvasLayer
 const Brand := preload("res://scripts/brand.gd")
 const MeshUtil := preload("res://scripts/mesh_util.gd")
 const Settings := preload("res://scripts/settings.gd")
+const Lang := preload("res://scripts/lang.gd")
 const IslandFile := preload("res://scripts/island_file.gd")
 
 const INK := Color(0.27, 0.21, 0.16)
@@ -350,13 +351,13 @@ func _build_settings() -> Control:
 	box.add_child(_heading("Språk"))
 	var lang := OptionButton.new()
 	lang.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
-	lang.add_item("Svenska")
-	lang.add_item("English")
-	lang.select(0 if TranslationServer.get_locale().begins_with("sv") else 1)
+	for l in Lang.LANGS:
+		lang.add_item(l[1])
+	lang.select(Lang.index(TranslationServer.get_locale()))
 	lang.focus_mode = Control.FOCUS_NONE
 	lang.item_selected.connect(func(i: int) -> void:
-		var code := "sv" if i == 0 else "en"
-		TranslationServer.set_locale(code)
+		var code: String = Lang.LANGS[i][0]
+		Lang.use(code)
 		Settings.set_value("general", "language", code)
 		# the panel puts some of its words together, so it is built afresh
 		main.rebuild_ui())
@@ -463,7 +464,7 @@ func open_settings() -> void:
 func sync_graphics() -> void:
 	var p = main.post
 	if buttons.has("Språk"):
-		(buttons["Språk"] as OptionButton).select(0 if TranslationServer.get_locale().begins_with("sv") else 1)
+		(buttons["Språk"] as OptionButton).select(Lang.index(TranslationServer.get_locale()))
 	for pair in [["Snabbläge", p.fast], ["Mjuka bladkanter", p.soft_leaves], ["Visa bildfrekvens", p.show_fps], ["Helskärm", is_fullscreen()]]:
 		if buttons.has(pair[0]):
 			(buttons[pair[0]] as Button).set_pressed_no_signal(pair[1])

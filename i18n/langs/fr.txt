@@ -1,0 +1,479 @@
+Musique
+Nature
+Effets
+Enregistré
+Impossible d'enregistrer (%s)
+Construis un petit monde dans le ciel
+Continuer
+Reprends là où tu t'étais arrêté
+Nouvelle île
+Commencer une nouvelle île. Celle que tu as reste dans Mes îles
+Mes îles
+Toutes les îles que tu as construites
+Paramètres
+Quitter
+Commencer à construire
+Pause
+Retour à l'île
+Enregistrer une copie…
+Enregistrer l'île dans un fichier ailleurs, par exemple pour l'envoyer à quelqu'un
+Ouvrir un fichier…
+Ouvrir une île depuis un fichier
+À propos de Skyholm
+Qui a fait quoi, et les licences
+Vers l'écran titre
+L'île s'enregistre toute seule
+Son
+Image
+Plein écran
+Remplir tout l'écran (F11)
+Mode rapide
+Lissage des bords moins coûteux, pas de lumière réfléchie, ombres du soleil plus petites et plus nettes, brume et profondeur de champ plus grossières : environ 3 ms de moins par image. S'active tout seul quand l'ordinateur ne suit pas, jusqu'à ce que tu choisisses ici
+Bords de feuilles doux
+Bords de feuilles plus lisses. Les couronnes paraissent alors plus claires et plus plates à l'intérieur, et un bois coûte environ 2 ms de plus par image. Sans effet en mode rapide
+Afficher la fréquence d'images
+Images par seconde et millisecondes par image, en bas à droite
+Les paramètres sont gardés sur cet ordinateur, pas dans l'île. Les images et films exportés ont toujours la qualité maximale.
+Terminé
+Version %s
+Tout sur l'île, la musique et les sons sont créés par le programme lui-même.
+Police : IM FELL English par Igino Marini (iginomarini.com), SIL Open Font License 1.1.
+Textures d'écorce : Quaternius (quaternius.com), CC0.
+Fait avec Godot Engine (godotengine.org), licence MIT :
+Fermer
+Les îles s'enregistrent pendant que tu construis.
++\nNouvelle île
+Ouvrir
+Renommer, copier ou supprimer
+Renommer
+Faire une copie
+Supprimer
+Comment l'île doit-elle s'appeler ?
+%s copie
+Supprimer %s ? Elle va dans la corbeille.
+Impossible d'ouvrir (%s)
+Annuler
+L'île est téléchargée sous le nom %s
+Enregistré : %s
+L'île est ouverte
+%s ouvert
+Île
+Standard
+Miniature
+Vue du dessus
+Contre-plongée
+Vue du dessous
+Gros plan
+Grand angle
+Téléobjectif
+Feuillu
+Épicéa
+Arbre d'automne
+Arbre mort
+Arbre féerique
+Buisson
+Buisson en fleurs
+Fougère
+Herbes hautes
+Fleurs
+Trèfle
+Champignon
+Rocher
+Galets
+Pas japonais
+Roche
+Rondin
+Souche
+Foyer
+Torche
+Bougies
+Lanterne
+Tente
+Sac à dos
+Coffre
+Marmite
+Couverture de pique-nique
+Bêche
+Pioche
+Hache
+Billot
+Bouteilles
+Livres
+Panier
+Tonneau
+Tas de bois
+Tas de bois rond
+Panneau
+Roseaux
+Nénuphar
+Taille
+La largeur des pierres
+Variation
+À quel point leurs tailles diffèrent
+Angularité
+Usées et rondes, ou taillées aux arêtes vives
+Aplatissement
+Aussi hautes que larges, ou dalles plates
+Longueur
+Rondes, ou deux fois plus longues que larges
+Mousse
+Quantité de mousse ; plus près de l'eau et sous les arbres
+Texture
+Fissures, creux et arêtes dans la pierre
+Relief
+La profondeur des fissures et des creux à la lumière
+Hauteur
+La hauteur de l'arbre
+À quel point les arbres diffèrent en hauteur
+Tronc
+L'épaisseur du tronc à sa base
+Tortuosité
+Troncs et branches droits, ou tordus et noueux
+Branches
+Combien de branches maîtresses partent du tronc
+Ramification
+Combien de fois les branches se divisent
+Longueur des branches
+La longueur des branches
+Angle des branches
+L'angle auquel les branches sortent du tronc
+Forme de la couronne
+Pointue comme un épicéa, ronde, ou large comme un parasol
+Fût dégagé
+À quelle hauteur sont les premières branches
+Feuillage
+La densité de la couronne ; zéro donne un arbre nu
+Taille des feuilles
+La taille des touffes de feuilles
+Fruits
+Pommes, baies ou fleurs dans la couronne
+Taille des fruits
+La taille des fruits
+Mousse sur le dessus des branches et autour du pied ; beaucoup de mousse grimpe par plaques le long du tronc jusqu'à la première fourche
+Structure
+La netteté du grain et des nœuds de l'écorce
+La profondeur de l'écorce à la lumière
+La hauteur de l'épicéa
+À quel point les épicéas diffèrent en hauteur
+L'épaisseur du tronc
+Étages
+Combien d'étages de branches a l'épicéa
+Largeur
+La largeur des étages
+Retombée
+À quel point les branches retombent
+Un cône pointu, ou un sommet plus rond
+À quelle hauteur sont les branches les plus basses
+Frange
+Bords lisses, ou frangés et piquants
+Un tronc droit ou légèrement tordu
+La hauteur du buisson
+À quel point les buissons diffèrent en hauteur
+Branches droites ou noueuses
+Combien de branches poussent depuis la racine
+Dressé ou étalé
+La densité du buisson
+Fleurs/baies
+Des fleurs ou des baies sur le buisson
+La taille des fleurs ou des baies
+La hauteur de la fougère
+Frondes
+Combien de frondes poussent du centre
+Courbure
+À quel point les frondes se courbent vers le bas
+La largeur des frondes
+La hauteur des fleurs
+À quel point elles diffèrent en hauteur
+Tiges
+Combien de fleurs par touffe
+Pétales
+Combien de pétales a chaque fleur
+Taille des fleurs
+La taille des fleurs
+Creusement
+Plate comme une marguerite, ou creuse comme une tulipe
+La taille de chaque touffe de trèfle
+À quel point les touffes diffèrent
+Densité
+Combien de feuilles par touffe
+Combien de têtes de fleurs
+La hauteur des champignons
+Nombre
+Combien de champignons par groupe
+Largeur du chapeau
+La largeur des chapeaux
+Forme du chapeau
+Un chapeau plat, bombé ou en cloche
+Points
+Des points blancs sur le chapeau, comme une amanite tue-mouches
+La hauteur de l'herbe
+À quel point les touffes diffèrent en hauteur
+Brins
+Combien de brins par touffe
+Brins droits, ou courbés comme dans le vent
+La largeur des brins
+Étalement
+Une touffe serrée, ou étalée
+Épis
+Des épis au-dessus des brins
+Couleur de l'herbe
+À quel point elle ressemble à la pelouse ; zéro garde sa propre couleur
+La taille de l'objet
+Luminosité
+L'intensité de sa lueur
+Sa taille
+Épaisseur
+Son épaisseur
+À quel point il est moussu
+Champignons
+Des polypores qui y poussent
+Lumière et feu
+Camp
+Bois et outils
+Petites choses
+Couleur
+Couleur 2
+Bois
+Feuilles
+Aiguilles
+Cœur
+Fleur
+Chapeau
+Tige
+Brin
+Épi
+Arbres
+Buissons
+Pierres
+Bois mort
+Au bord de l'eau
+Herbe
+Peindre l'herbe
+Pavés
+Pavés posés
+Pierres en vrac de toutes tailles
+Sable
+Peindre le sable
+Peindre la mousse
+Terre
+Peindre la terre
+Menu
+Mes îles, paramètres et plus (Échap)
+Annuler
+Rétablir
+Masquer le panneau (Tab)
+Sol
+Plantes
+Ruines
+Objets
+Météo
+Lumière
+Caméra
+Exporter
+Outils  ›
+Afficher le panneau (Tab)
+Forme
+Élever
+Élever le sol (Maj : abaisser)
+Abaisser
+Abaisser le sol (Maj : élever)
+Lisser
+Lisser les creux et les bosses
+Aplanir
+Aplanir à la hauteur où tu commences
+Dessiner la terre
+Dessiner l'île dans les airs (Maj : effacer)
+Effacer la terre
+Retirer de la terre (Maj : dessiner)
+Dessous
+Creuser dessous
+Creuser le dessous de l'île par en bas, jusqu'à la roche claire sous la terre. Marche mieux avec la caméra sous l'île (Maj : reconstruire)
+Racines
+Dessiner des racines : au sol elles rampent sur l'herbe, la pierre et les sols et basculent par-dessus le bord ; sous l'île et sur la falaise elles pendent. Réglages en dessous (Maj : effacer les racines)
+Effacer les racines
+Effacer les parties de racines où passe le pinceau ; ce qui en repousse disparaît aussi
+Eau
+Creuser un étang ou un ruisseau. L'eau qui atteint le bord devient une cascade (Maj : assécher)
+Assécher
+Retirer l'eau et combler le creux (Maj : eau)
+Peindre
+Pinceau
+Force
+À quel point ce qui est peint est serré
+Groupes
+Réparti uniformément, ou rassemblé en groupes ; les galets se rassemblent autour des rochers
+Gauche : outil   Maj : inverser   Droite : tourner   Milieu : déplacer   Molette : zoom   [ ] : taille   Q E : pivoter   Tab : masquer le panneau
+Tout retirer sous le pinceau
+Outils
+Retirer des objets
+. Change aussi ce qui a été peint en dernier
+Style par défaut
+Ciel
+Heure
+Lune
+Nuages
+Brume
+Pluie
+Neige
+Vie
+Vent
+Lucioles
+Laisser passer le temps
+Un jour dure quatre minutes, et la lune passe par ses phases en huit jours
+Teinte
+Horizon
+Dessous
+Soleil
+Le blanc laisse la couleur du jour telle quelle
+Ambiance
+Exposition
+Réinitialiser la lumière
+Objectif
+Focale
+Mise au point
+Ouverture
+Vues de caméra prêtes avec angle, hauteur, zoom et objectif. Standard est la vue de départ
+Vue de caméra
+Zoom
+Angle
+Réinitialiser la caméra
+Revenir à la vue de caméra choisie, ou à Standard si aucune n'est choisie. La rotation reste telle quelle
+Rotation
+Vitesse
+Sens antihoraire
+Sens horaire
+Dans quel sens la caméra tourne autour de l'île, vu du dessus
+L'onde de la vitesse : déplace les points pour la façonner
+Onde de hauteur
+L'onde de la caméra vers le haut et le bas : déplace les points pour la façonner
+Lueur
+À quel point les surfaces claires brillent
+Halo
+Laisse toute l'image diffuser un peu de lumière, pas seulement le plus clair
+Seuil
+À quel point quelque chose doit être clair pour briller
+Rayons de lumière
+Rayons
+Des rayons qui jaillissent du soleil quand il est visible
+Jusqu'où les rayons s'étendent depuis le soleil
+Lumière volumétrique
+Une brume dans l'air que le soleil éclaire, pour que la lumière tombe en faisceaux entre les arbres et les murs
+Lumière dans la brume
+À quel point le soleil et la lune éclairent la brume
+Contraste
+Saturation
+Plus ou moins de couleur ; l'heure du jour la change aussi
+Température
+Plus froid à gauche, plus chaud à droite
+Plus vert à gauche, plus magenta à droite
+Ombres
+Hautes lumières
+Une teinte dans les
+ ; le blanc les laisse telles quelles
+Objectif et pellicule
+Vignettage
+Coins plus sombres
+Grain de pellicule
+Du grain comme sur une pellicule
+Franges colorées
+Les couleurs se séparent vers les coins, comme avec une lentille simple
+Netteté
+Accentue les contours
+Occlusion ambiante
+L'ombre dans les coins et là où les choses touchent le sol
+Réinitialiser les effets
+Met à l'échelle tout le système racinaire : longueur, largeur et épaisseur ensemble, pour que la forme reste la même
+Jusqu'où vont les racines
+À quel point elles s'étalent
+Leur épaisseur
+À quel point les racines cherchent leur chemin densément : clairsemé donne quelques longues racines, dense un réseau fin
+Au plus autant de branches à chaque fourche ; 1 donne des racines non ramifiées
+Espacement
+La plus petite distance le long d'une racine entre deux fourches
+L'angle auquel une nouvelle branche quitte sa racine
+Profondeur
+Combien de fois une racine peut se diviser, étape après étape
+Sinuosité
+Droites, ou sinueuses comme des serpents
+Escalade
+Avec quelle facilité les racines grimpent sur les murs, piliers et pierres au lieu de les contourner
+Poids
+Racines pendantes : droit vers le bas, ou sur le côté. Au sol : jusqu'où elles tombent par-dessus le bord
+Couleur peinte lisse, ou texture d'écorce complète
+Mousse sur le dessus des racines, comme sur les pierres
+La netteté des crêtes et des sillons
+La profondeur des sillons à la lumière
+. Change aussi les dernières racines dessinées
+La couleur des racines
+Stylisé
+Retour au style par défaut : épaisses, lisses et peu de branches
+Taille et longueur
+Enregistrer une image fixe sans le panneau
+L'image est téléchargée :
+Image enregistrée :
+Film
+Enregistrer la rotation et l'onde de hauteur de la caméra dans sa propre fenêtre, aussi long que Longueur
+Le film s'enregistre dans sa propre fenêtre :
+Fond d'écran
+Une boucle sans couture : un tour complet de l'île avec des ondes entières, ou une onde de hauteur si la caméra est immobile
+La boucle s'enregistre :
+. Utilise-la comme fond dans Lively Wallpaper.
+Les films s'enregistrent dans leur propre fenêtre, environ cinq fois plus lentement que la durée du film. Le fond d'écran est une boucle pour Lively Wallpaper (gratuit) ou Wallpaper Engine.
+Le navigateur télécharge l'image. Les films et fonds d'écran sont dans les versions Windows et Linux.
+Sinus
+Retour à une simple onde sinusoïdale
+%d fps  ·  %.1f ms
+Construire
+Mur
+Dessiner un mur le long du sol ; commence ou finis sur une autre pièce et ils se rejoignent
+Pilier
+Clique pour un pilier
+Arche
+Fais glisser d'un pied à l'autre. Le long d'un mur, l'arche devient une ouverture dedans
+Escalier
+Fais glisser depuis la marche du bas vers le haut
+Sol
+Peindre un sol de pierre sur le terrain, ou agrandir un étage sur lequel tu commences
+Étage
+Clique sur un escalier, un pilier, un mur ou un sol et peins : un nouvel étage est posé dessus. Sur le sol nu, il monte d'une Hauteur
+Ouvertures
+Porte
+Clique sur un mur pour une porte, fais glisser le long pour en avoir plus
+Fenêtre
+Clique sur un mur pour une fenêtre, fais glisser le long pour en avoir plus
+Démolir
+Démolir ce qui est sous le pinceau ; les murs ne sont coupés que là
+Ruine
+Âge
+Pinceau carré
+Les sols et les étages sont peints avec un pinceau carré le long de la grille, pour avoir des côtés droits et de longs murs. Maintiens Maj pour des lignes droites (murs aussi)
+ : clique pour un, maintiens et fais glisser pour plus (Maj : retirer
+Nouvelle lune
+Croissante
+Demi-lune
+Pleine lune
+Décroissante
+Le mode rapide est activé : la carte graphique est intégrée au processeur. Tu peux le désactiver dans Paramètres.
+Le mode rapide est activé : l'ordinateur ne suivait pas. Tu peux le désactiver dans Paramètres.
+L'île s'éveille. La première fois sur un nouvel ordinateur, cela prend un petit moment.
+Choisis un outil dans le panneau et fais glisser avec le bouton gauche de la souris sur l'île.
+Maintiens le bouton droit de la souris et fais glisser pour tourner l'île. La molette zoome.
+Plantes contient des arbres, des buissons et des fleurs. Clique sur l'île pour planter.
+Météo et Lumière changent l'ambiance : essaie une soirée avec des lucioles.
+Quand tu es satisfait, Exporter enregistre des images, des films et des fonds d'écran de l'île.
+Plus de conseils
+Maison carrée
+Maison ronde
+Maisons
+Toit
+Tuiles
+Chaume
+Un toit de tuiles en terre cuite
+Un toit de chaume
+. Pour les nouvelles maisons et celle choisie
+Un toit de tuiles en terre cuite. Pour les nouvelles maisons et celle choisie
+Un toit de chaume. Pour les nouvelles maisons et celle choisie
+Clique sur le sol pour une maison, clique sur une maison pour la choisir. Fais glisser les poignées : rouge plus large, bleu plus profond, vert plus haut (un étage par 2,4 m), blanc ou la maison elle-même la déplace. Q E la tournent, Suppr la retire
+Langue
+Svenska
+English

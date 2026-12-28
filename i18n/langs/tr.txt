@@ -1,0 +1,479 @@
+Müzik
+Doğa
+Efektler
+Kaydedildi
+Kaydedilemedi (%s)
+Gökyüzünde küçük bir dünya kur
+Devam et
+Kaldığın yerden devam et
+Yeni ada
+Yeni bir ada başlat. Şu anki ada Adalarım'da kalır
+Adalarım
+Kurduğun tüm adalar
+Ayarlar
+Çık
+Kurmaya başla
+Duraklatıldı
+Adaya dön
+Kopya kaydet…
+Adayı başka bir yere dosya olarak kaydet, örneğin birine göndermek için
+Dosya aç…
+Bir dosyadan ada aç
+Skyholm hakkında
+Kim ne yaptı, ve lisanslar
+Başlık ekranına
+Ada kendini kaydeder
+Ses
+Görüntü
+Tam ekran
+Tüm ekranı kapla (F11)
+Hızlı mod
+Daha ucuz kenar yumuşatma, yansıyan ışık yok, daha küçük ve keskin güneş gölgeleri, daha kaba sis ve alan derinliği: kare başına yaklaşık 3 ms daha hızlı. Bilgisayar yetişemediğinde kendiliğinden açılır, sen burada seçene kadar
+Yumuşak yaprak kenarları
+Daha düzgün yaprak kenarları. Taçlar içeride daha açık ve düz görünür, bir koru kare başına yaklaşık 2 ms daha pahalıya gelir. Hızlı modda etkisi yoktur
+Kare hızını göster
+Saniyedeki kare ve kare başına milisaniye, sağ altta
+Ayarlar adada değil, bu bilgisayarda saklanır. Dışa aktarılan resimler ve filmler her zaman tam kalitededir.
+Tamam
+Sürüm %s
+Adadaki her şeyi, müziği ve sesleri programın kendisi üretir.
+Yazı tipi: Igino Marini'den IM FELL English (iginomarini.com), SIL Open Font License 1.1.
+Ağaç kabuğu dokuları: Quaternius (quaternius.com), CC0.
+Godot Engine ile yapıldı (godotengine.org), MIT lisansı:
+Kapat
+Sen kurarken adalar kendini kaydeder.
++\nYeni ada
+Aç
+Yeniden adlandır, kopyala veya kaldır
+Yeniden adlandır
+Kopya oluştur
+Kaldır
+Adanın adı ne olsun?
+%s kopya
+%s kaldırılsın mı? Geri dönüşüm kutusuna gider.
+Açılamadı (%s)
+İptal
+Ada %s olarak indiriliyor
+Kaydedildi: %s
+Ada açıldı
+%s açıldı
+Ada
+Standart
+Minyatür
+Yukarıdan
+Alçak açı
+Aşağıdan
+Yakın çekim
+Geniş açı
+Telefoto
+Yapraklı ağaç
+Ladin
+Sonbahar ağacı
+Kuru ağaç
+Peri ağacı
+Çalı
+Çiçekli çalı
+Eğrelti otu
+Uzun çimen
+Çiçekler
+Yonca
+Mantar
+Kaya parçası
+Çakıllar
+Basamak taşları
+Kaya
+Kütük
+Kesik kütük
+Ateş çukuru
+Meşale
+Mumlar
+Fener
+Çadır
+Sırt çantası
+Sandık
+Kazan
+Piknik örtüsü
+Kürek
+Kazma
+Balta
+Odun kütüğü
+Şişeler
+Kitaplar
+Sepet
+Fıçı
+Odun yığını
+Yuvarlak odun yığını
+Yol tabelası
+Sazlar
+Nilüfer
+Boyut
+Taşların genişliği
+Çeşitlilik
+Boyutlarının ne kadar farklı olduğu
+Köşelilik
+Aşınmış ve yuvarlak, ya da keskin kenarlı yontulmuş
+Düzlük
+Genişliği kadar yüksek, ya da düz levhalar
+Uzunluk
+Yuvarlak, ya da genişliğinin iki katı uzun
+Yosun
+Ne kadar yosun; suya yakın ve ağaçların altında daha fazla
+Doku
+Taştaki çatlaklar, oyuklar ve kenar çizgileri
+Kabartma
+Çatlakların ve oyukların ışıkta ne kadar derin göründüğü
+Yükseklik
+Ağacın ne kadar uzun olduğu
+Ağaçların boyca ne kadar farklı olduğu
+Gövde
+Gövdenin dibinde ne kadar kalın olduğu
+Eğrilik
+Düz gövde ve dallar, ya da bükülmüş ve boğumlu
+Dallar
+Gövdeden kaç ana dal çıktığı
+Çatallanma
+Dalların kaç kez bölündüğü
+Dal uzunluğu
+Dalların ne kadar uzun olduğu
+Dal açısı
+Dalların gövdeden çıktığı açı
+Taç şekli
+Ladin gibi sivri, yuvarlak, ya da şemsiye gibi geniş
+Açık gövde
+İlk dalların ne kadar yukarıda olduğu
+Yapraklar
+Tacın ne kadar sık olduğu; sıfır çıplak bir ağaç verir
+Yaprak boyutu
+Yaprak kümelerinin ne kadar büyük olduğu
+Meyve
+Taçta elmalar, böğürtlenler veya çiçekler
+Meyve boyutu
+Meyvenin ne kadar büyük olduğu
+Dalların üstünde ve dibin çevresinde yosun; çok yosun gövdeden ilk çatala kadar yamalar halinde tırmanır
+Yapı
+Kabuğun damarlarının ve budaklarının ne kadar net göründüğü
+Kabuğun ışıkta ne kadar derin göründüğü
+Ladinin ne kadar uzun olduğu
+Ladinlerin boyca ne kadar farklı olduğu
+Gövdenin ne kadar kalın olduğu
+Katlar
+Ladinin kaç kat dalı olduğu
+Genişlik
+Katların ne kadar geniş olduğu
+Sarkma
+Dalların ne kadar sarktığı
+Sivri bir koni, ya da daha yuvarlak bir tepe
+En alt dalların ne kadar yukarıda olduğu
+Saçak
+Düz kenarlar, ya da saçaklı ve dikenli
+Düz ya da hafif eğri bir gövde
+Çalının ne kadar uzun olduğu
+Çalıların boyca ne kadar farklı olduğu
+Düz ya da boğumlu dallar
+Kökten kaç dal çıktığı
+Dik ya da yayvan
+Çalının ne kadar sık olduğu
+Çiçek/meyve
+Çalıda çiçekler veya meyveler
+Çiçeklerin veya meyvelerin ne kadar büyük olduğu
+Eğrelti otunun ne kadar uzun olduğu
+Yapraklar
+Ortadan kaç yaprak çıktığı
+Bükülme
+Yaprakların aşağı ne kadar büküldüğü
+Yaprakların ne kadar geniş olduğu
+Çiçeklerin ne kadar uzun olduğu
+Boyca ne kadar farklı oldukları
+Saplar
+Her öbekte kaç çiçek olduğu
+Taç yapraklar
+Her çiçeğin kaç taç yaprağı olduğu
+Çiçek boyutu
+Çiçeklerin ne kadar büyük olduğu
+Çanaklık
+Papatya gibi düz, ya da lale gibi çanak
+Her yonca öbeğinin ne kadar büyük olduğu
+Öbeklerin ne kadar farklı olduğu
+Yoğunluk
+Bir öbekte kaç yaprak olduğu
+Kaç çiçek başı olduğu
+Mantarların ne kadar uzun olduğu
+Sayı
+Her kümede kaç mantar olduğu
+Şapka genişliği
+Şapkaların ne kadar geniş olduğu
+Şapka şekli
+Düz, kubbeli ya da çan biçimli bir şapka
+Benekler
+Şapkada sinek mantarı gibi beyaz benekler
+Çimenin ne kadar uzun olduğu
+Öbeklerin boyca ne kadar farklı olduğu
+Çim yaprakları
+Her öbekte kaç çim yaprağı olduğu
+Düz yapraklar, ya da rüzgârdaki gibi eğik
+Çim yapraklarının ne kadar geniş olduğu
+Yayılma
+Sıkı bir öbek, ya da yayılmış
+Tohum başları
+Çim yapraklarının üstünde tohum başları
+Çim rengi
+Çimenliğe ne kadar benzediği; sıfır kendi rengini korur
+Şeyin ne kadar büyük olduğu
+Parlaklık
+Ne kadar parlak ışıldadığı
+Ne kadar büyük olduğu
+Kalınlık
+Ne kadar kalın olduğu
+Ne kadar yosunlu olduğu
+Mantarlar
+Üzerinde büyüyen raf mantarları
+Işık ve ateş
+Kamp
+Odun ve aletler
+Küçük şeyler
+Renk
+Renk 2
+Odun
+Yapraklar
+İğneler
+Orta
+Çiçek
+Şapka
+Sap
+Çim yaprağı
+Tohum başı
+Ağaçlar
+Çalılar
+Taşlar
+Kuru odun
+Su kenarında
+Çimen
+Çimen boya
+Kaldırım
+Döşenmiş kaldırım taşları
+Her boyda gevşek taşlar
+Kum
+Kum boya
+Yosun boya
+Toprak
+Toprak boya
+Menü
+Adalarım, ayarlar ve dahası (Esc)
+Geri al
+Yinele
+Paneli gizle (Tab)
+Zemin
+Bitkiler
+Harabeler
+Eşyalar
+Hava
+Işık
+Kamera
+Dışa aktar
+Araçlar  ›
+Paneli göster (Tab)
+Şekil
+Yükselt
+Zemini yükselt (Shift: alçalt)
+Alçalt
+Zemini alçalt (Shift: yükselt)
+Düzelt
+Çukurları ve tümsekleri düzelt
+Düzle
+Başladığın yükseklikte düzle
+Kara çiz
+Adayı havaya doğru çiz (Shift: sil)
+Kara sil
+Kara kaldır (Shift: çiz)
+Alt taraf
+Alttan oy
+Adanın alt tarafını aşağıdan, topraktaki açık renkli kayaya kadar oy. En iyi kamera adanın altındayken çalışır (Shift: geri yap)
+Kökler
+Kök çiz: zeminde çimen, taş ve zeminler üzerinde sürünür ve kenardan devrilirler; alt tarafta ve uçurumda aşağı sarkarlar. Ayarlar aşağıda (Shift: kök sil)
+Kök sil
+Fırçanın geçtiği kök kısımlarını sil; oradan sonra büyüyen her şey de gider
+Su
+Bir gölet ya da dere kaz. Kenara ulaşan su şelale olur (Shift: kurut)
+Kurut
+Suyu al ve çukuru doldur (Shift: su)
+Boya
+Fırça
+Güç
+Boyananın ne kadar sık durduğu
+Öbekler
+Eşit dağılmış, ya da gruplar halinde toplanmış; çakıllar kaya parçalarının çevresinde toplanır
+Sol: araç   Shift: tersine   Sağ: döndür   Orta: kaydır   Teker: yakınlaştır   [ ]: boyut   Q E: çevir   Tab: paneli gizle
+Fırçanın altındaki her şeyi kaldır
+Araçlar
+Eşyaları kaldır
+. Son boyananı da değiştirir
+Varsayılan stil
+Gökyüzü
+Zaman
+Ay
+Bulutlar
+Sis
+Yağmur
+Kar
+Yaşam
+Rüzgâr
+Ateşböcekleri
+Zaman aksın
+Bir gün dört dakika sürer, ay da evrelerini sekiz günde tamamlar
+Ton
+Ufuk
+Alt
+Güneş
+Beyaz, günün rengini olduğu gibi bırakır
+Ortam
+Pozlama
+Işığı sıfırla
+Objektif
+Odak uzaklığı
+Odak
+Diyafram
+Açı, yükseklik, yakınlaştırma ve objektifli hazır kamera görünümleri. Standart başlangıç görünümüdür
+Kamera görünümü
+Yakınlaştırma
+Açı
+Kamerayı sıfırla
+Seçilen kamera görünümüne, hiçbiri seçili değilse Standart'a dön. Dönüş olduğu gibi kalır
+Dönüş
+Hız
+Saat yönünün tersine
+Saat yönünde
+Yukarıdan bakınca kameranın adanın çevresinde hangi yöne döndüğü
+Hızın dalgası: şekillendirmek için noktaları sürükle
+Yükseklik dalgası
+Kameranın aşağı yukarı dalgası: şekillendirmek için noktaları sürükle
+Parıltı
+Parlak yüzeylerin ne kadar parladığı
+Bloom
+Sadece en parlakların değil, tüm resmin biraz ışık yaymasını sağlar
+Eşik
+Bir şeyin parlamak için ne kadar parlak olması gerektiği
+Işık huzmeleri
+Huzmeler
+Güneş görünürken ondan yayılan güneş ışınları
+Huzmelerin güneşten ne kadar uzağa ulaştığı
+Hacimsel ışık
+Güneşin aydınlattığı havada bir pus, böylece ışık ağaçlar ve duvarlar arasında demetler halinde düşer
+Pustaki ışık
+Güneşin ve ayın pusu ne kadar parlak aydınlattığı
+Kontrast
+Doygunluk
+Daha çok ya da daha az renk; günün saati de değiştirir
+Sıcaklık
+Solda daha soğuk, sağda daha sıcak
+Solda daha yeşil, sağda daha macenta
+Gölgeler
+Parlak alanlar
+Şunlarda bir ton:
+; beyaz onları olduğu gibi bırakır
+Objektif ve film
+Vinyet
+Daha koyu köşeler
+Film greni
+Filmdeki gibi gren
+Renk saçakları
+Basit bir mercekteki gibi renkler köşelere doğru ayrışır
+Keskinlik
+Kenarları keskinleştirir
+Ortam kapatma
+Köşelerdeki ve şeylerin zemine değdiği yerlerdeki gölge
+Efektleri sıfırla
+Tüm kök sistemini ölçekler: uzunluk, genişlik ve kalınlık birlikte, böylece şekil aynı kalır
+Köklerin ne kadar uzağa uzandığı
+Ne kadar geniş yayıldıkları
+Ne kadar kalın oldukları
+Köklerin yolunu ne kadar sık aradığı: seyrek birkaç uzun kök, sık ince bir ağ verir
+Her çatalda en fazla bu kadar dal; 1 dallanmamış kökler verir
+Aralık
+Bir kök boyunca iki çatal arasındaki en kısa mesafe
+Yeni bir dalın kökünden ayrıldığı açı
+Derinlik
+Bir kökün adım adım kaç kez bölünebileceği
+Kıvrım
+Düz, ya da yılan gibi kıvrımlı
+Tırmanma
+Köklerin duvar, sütun ve taşların çevresinden dolaşmak yerine ne kadar kolay tırmandığı
+Ağırlık
+Sarkan kökler: dümdüz aşağı, ya da yana. Zeminde: kenardan ne kadar düştükleri
+Düz boyalı renk, ya da tam ağaç kabuğu dokusu
+Taşlardaki gibi köklerin üstünde yosun
+Sırtların ve oyukların ne kadar net göründüğü
+Oyukların ışıkta ne kadar derin göründüğü
+. Son çizilen kökleri de değiştirir
+Köklerin rengi
+Stilize
+Varsayılan stile dön: kalın, düz ve az dallı
+Boyut ve uzunluk
+Paneli göstermeden bir fotoğraf kaydet
+Resim indiriliyor:
+Resim kaydedildi:
+Film
+Kameranın dönüşünü ve yükseklik dalgasını ayrı bir pencerede, Uzunluk kadar kaydet
+Film ayrı bir pencerede kaydediliyor:
+Duvar kâğıdı
+Kesintisiz bir döngü: tam dalgalarla adanın çevresinde tam bir tur, ya da kamera duruyorsa bir yükseklik dalgası
+Döngü kaydediliyor:
+. Lively Wallpaper'da arka plan olarak kullan.
+Filmler ayrı bir pencerede, film süresinden yaklaşık beş kat daha yavaş kaydedilir. Duvar kâğıdı Lively Wallpaper (ücretsiz) veya Wallpaper Engine için bir döngüdür.
+Tarayıcı resmi indirir. Filmler ve duvar kâğıtları Windows ve Linux sürümlerinde var.
+Sinüs
+Düz bir sinüs dalgasına dön
+%d fps  ·  %.1f ms
+İnşa et
+Duvar
+Zemin boyunca bir duvar çiz; başka bir parçada başla ya da bitir, birleşirler
+Sütun
+Sütun için tıkla
+Kemer
+Bir ayaktan diğerine sürükle. Bir duvar boyunca kemer duvarda bir açıklık olur
+Merdiven
+En alt basamaktan yukarı sürükle
+Döşeme
+Zemine taş döşeme boya, ya da başladığın katı genişlet
+Üst kat
+Bir merdivene, sütuna, duvara ya da döşemeye tıkla ve boya: üstüne yeni bir kat konur. Çıplak zeminde bir Yükseklik yukarı çıkar
+Açıklıklar
+Kapı
+Kapı için bir duvara tıkla, daha fazlası için boyunca sürükle
+Pencere
+Pencere için bir duvara tıkla, daha fazlası için boyunca sürükle
+Yık
+Fırçanın altındakini yık; duvarlar sadece orada kesilir
+Harabe
+Yaş
+Kare fırça
+Döşemeler ve üst katlar ızgara boyunca kare fırçayla boyanır, böylece düz kenarları ve uzun duvarları olur. Düz çizgiler için Shift'i basılı tut (duvarlar da)
+: bir tane için tıkla, daha fazlası için basılı tutup sürükle (Shift: kaldır
+Yeni ay
+Büyüyen
+Yarım ay
+Dolunay
+Küçülen
+Hızlı mod açık: grafik işlemciye entegre. Ayarlar'dan kapatabilirsin.
+Hızlı mod açık: bilgisayar yetişemedi. Ayarlar'dan kapatabilirsin.
+Ada uyanıyor. Yeni bir bilgisayarda ilk sefer biraz zaman alır.
+Panelden bir araç seç ve farenin sol tuşuyla adanın üzerinde sürükle.
+Adayı döndürmek için farenin sağ tuşunu basılı tutup sürükle. Teker yakınlaştırır.
+Bitkiler'de ağaçlar, çalılar ve çiçekler var. Dikmek için adaya tıkla.
+Hava ve Işık havayı değiştirir: ateşböcekleriyle bir akşam dene.
+Memnun olduğunda Dışa aktar adanın resimlerini, filmlerini ve duvar kâğıtlarını kaydeder.
+Başka ipucu yok
+Kare ev
+Yuvarlak ev
+Evler
+Çatı
+Kiremit
+Saman
+Kil kiremitten bir çatı
+Saman bir çatı
+. Yeni evler ve seçilen için
+Kil kiremitten bir çatı. Yeni evler ve seçilen için
+Saman bir çatı. Yeni evler ve seçilen için
+Ev için zemine tıkla, seçmek için bir eve tıkla. Tutamaçları sürükle: kırmızı daha geniş, mavi daha derin, yeşil daha yüksek (2,4 m'de bir kat), beyaz ya da evin kendisi onu taşır. Q E çevirir, Delete kaldırır
+Dil
+Svenska
+English

@@ -87,3 +87,6 @@ if __name__ == "__main__":
     print("%d lines in the table; %d in the code look Swedish and have no English:" % (len(rows), len(missing)))
     for s in missing:
         print("  %r  %s" % (s, found[s]))
+    # and the other languages (i18n/langs) back into the table
+    import runpy
+    runpy.run_path(os.path.join(HERE, "i18n_langs.py"), run_name="__main__")

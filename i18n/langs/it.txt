@@ -1,0 +1,479 @@
+Musica
+Natura
+Effetti
+Salvato
+Impossibile salvare (%s)
+Costruisci un piccolo mondo nel cielo
+Continua
+Riprendi da dove avevi lasciato
+Nuova isola
+Inizia una nuova isola. Quella che hai resta in Le mie isole
+Le mie isole
+Tutte le isole che hai costruito
+Impostazioni
+Esci
+Inizia a costruire
+In pausa
+Torna all'isola
+Salva una copia…
+Salva l'isola come file altrove, per esempio per inviarla a qualcuno
+Apri un file…
+Apri un'isola da un file
+Informazioni su Skyholm
+Chi ha fatto cosa, e le licenze
+Alla schermata del titolo
+L'isola si salva da sola
+Suono
+Immagine
+Schermo intero
+Riempi tutto lo schermo (F11)
+Modalità veloce
+Antialiasing più economico, niente luce riflessa, ombre del sole più piccole e nitide, nebbia e profondità di campo più grossolane: circa 3 ms più veloce per fotogramma. Si attiva da sola quando il computer non regge, finché non scegli qui
+Bordi delle foglie morbidi
+Bordi delle foglie più lisci. Le chiome sembrano allora più chiare e piatte all'interno, e un bosco costa circa 2 ms in più per fotogramma. Non fa nulla in modalità veloce
+Mostra frequenza fotogrammi
+Fotogrammi al secondo e millisecondi per fotogramma, in basso a destra
+Le impostazioni restano su questo computer, non nell'isola. Immagini e filmati esportati hanno sempre la qualità massima.
+Fatto
+Versione %s
+Tutto sull'isola, la musica e i suoni li crea il programma stesso.
+Carattere: IM FELL English di Igino Marini (iginomarini.com), SIL Open Font License 1.1.
+Texture della corteccia: Quaternius (quaternius.com), CC0.
+Realizzato con Godot Engine (godotengine.org), licenza MIT:
+Chiudi
+Le isole si salvano da sole mentre costruisci.
++\nNuova isola
+Apri
+Rinomina, copia o rimuovi
+Rinomina
+Fai una copia
+Rimuovi
+Come si deve chiamare l'isola?
+%s copia
+Rimuovere %s? Finisce nel cestino.
+Impossibile aprire (%s)
+Annulla
+L'isola viene scaricata come %s
+Salvato: %s
+L'isola è stata aperta
+Aperto %s
+Isola
+Standard
+Miniatura
+Dall'alto
+Angolo basso
+Dal basso
+Primo piano
+Grandangolo
+Teleobiettivo
+Latifoglia
+Abete
+Albero autunnale
+Albero morto
+Albero fatato
+Cespuglio
+Cespuglio fiorito
+Felce
+Erba alta
+Fiori
+Trifoglio
+Fungo
+Masso
+Ciottoli
+Pietre di passaggio
+Roccia
+Tronco
+Ceppo
+Focolare
+Torcia
+Candele
+Lanterna
+Tenda
+Zaino
+Baule
+Pentola
+Coperta da picnic
+Vanga
+Piccone
+Ascia
+Ceppo da taglio
+Bottiglie
+Libri
+Cesto
+Barile
+Catasta di legna
+Catasta rotonda
+Cartello
+Canne
+Ninfea
+Dimensione
+Quanto sono larghe le pietre
+Variazione
+Quanto differiscono di dimensione
+Spigolosità
+Consumate e rotonde, o squadrate con spigoli vivi
+Piattezza
+Alte quanto larghe, o lastre piatte
+Lunghezza
+Rotonde, o lunghe il doppio della larghezza
+Muschio
+Quanto muschio; di più vicino all'acqua e sotto gli alberi
+Texture
+Crepe, buchi e linee di spigolo nella pietra
+Rilievo
+Quanto appaiono profonde crepe e buchi alla luce
+Altezza
+Quanto è alto l'albero
+Quanto differiscono gli alberi in altezza
+Tronco
+Quanto è spesso il tronco alla base
+Tortuosità
+Tronchi e rami dritti, o contorti e nodosi
+Rami
+Quanti rami principali partono dal tronco
+Ramificazione
+Quante volte i rami si dividono
+Lunghezza dei rami
+Quanto sono lunghi i rami
+Angolo dei rami
+L'angolo con cui i rami escono dal tronco
+Forma della chioma
+Appuntita come un abete, rotonda, o larga come un ombrello
+Fusto libero
+A che altezza sono i primi rami
+Fogliame
+Quanto è fitta la chioma; zero dà un albero spoglio
+Dimensione delle foglie
+Quanto sono grandi i ciuffi di foglie
+Frutti
+Mele, bacche o fiori nella chioma
+Dimensione dei frutti
+Quanto sono grandi i frutti
+Muschio sopra i rami e attorno al piede; molto muschio sale a chiazze lungo il tronco fino alla prima biforcazione
+Struttura
+Quanto si vedono la venatura e i nodi della corteccia
+Quanto appare profonda la corteccia alla luce
+Quanto è alto l'abete
+Quanto differiscono gli abeti in altezza
+Quanto è spesso il tronco
+Palchi
+Quanti palchi di rami ha l'abete
+Larghezza
+Quanto sono larghi i palchi
+Pendenza
+Quanto pendono i rami
+Un cono appuntito, o una cima più rotonda
+A che altezza sono i rami più bassi
+Frangia
+Bordi lisci, o sfrangiati e pungenti
+Un tronco dritto o un po' storto
+Quanto è alto il cespuglio
+Quanto differiscono i cespugli in altezza
+Rami dritti o nodosi
+Quanti rami crescono dalla radice
+Eretto o allargato
+Quanto è fitto il cespuglio
+Fiori/bacche
+Fiori o bacche sul cespuglio
+Quanto sono grandi fiori o bacche
+Quanto è alta la felce
+Fronde
+Quante fronde crescono dal centro
+Curvatura
+Quanto si piegano in giù le fronde
+Quanto sono larghe le fronde
+Quanto sono alti i fiori
+Quanto differiscono in altezza
+Steli
+Quanti fiori in ogni ciuffo
+Petali
+Quanti petali ha ogni fiore
+Dimensione del fiore
+Quanto sono grandi i fiori
+Coppa
+Piatto come una margherita, o a coppa come un tulipano
+Quanto è grande ogni ciuffo di trifoglio
+Quanto differiscono i ciuffi
+Densità
+Quante foglie in un ciuffo
+Quante teste di fiore
+Quanto sono alti i funghi
+Numero
+Quanti funghi in ogni gruppo
+Larghezza del cappello
+Quanto sono larghi i cappelli
+Forma del cappello
+Un cappello piatto, a cupola o a campana
+Puntini
+Puntini bianchi sul cappello, come un'amanita muscaria
+Quanto è alta l'erba
+Quanto differiscono i ciuffi in altezza
+Fili
+Quanti fili in ogni ciuffo
+Fili dritti, o piegati come dal vento
+Quanto sono larghi i fili
+Dispersione
+Un ciuffo stretto, o sparso
+Spighe
+Spighe sopra i fili
+Colore dell'erba
+Quanto somiglia al prato; zero mantiene il suo colore
+Quanto è grande la cosa
+Luminosità
+Quanto brilla
+Quanto è grande
+Spessore
+Quanto è spesso
+Quanto è muschioso
+Funghi
+Funghi a mensola che ci crescono sopra
+Luce e fuoco
+Accampamento
+Legno e attrezzi
+Piccole cose
+Colore
+Colore 2
+Legno
+Foglie
+Aghi
+Centro
+Fiore
+Cappello
+Gambo
+Filo
+Spiga
+Alberi
+Cespugli
+Pietre
+Legno morto
+Vicino all'acqua
+Erba
+Dipingi erba
+Lastricato
+Lastre posate
+Pietre sciolte di ogni misura
+Sabbia
+Dipingi sabbia
+Dipingi muschio
+Terra
+Dipingi terra
+Menu
+Le mie isole, impostazioni e altro (Esc)
+Annulla
+Ripeti
+Nascondi il pannello (Tab)
+Terreno
+Piante
+Rovine
+Oggetti
+Meteo
+Luce
+Fotocamera
+Esporta
+Strumenti  ›
+Mostra il pannello (Tab)
+Forma
+Alza
+Alza il terreno (Maiusc: abbassa)
+Abbassa
+Abbassa il terreno (Maiusc: alza)
+Leviga
+Leviga buche e gobbe
+Spiana
+Spiana all'altezza da cui parti
+Disegna terra
+Disegna l'isola verso l'aria (Maiusc: cancella)
+Cancella terra
+Rimuovi terra (Maiusc: disegna)
+Lato inferiore
+Scava sotto
+Scava il lato inferiore dell'isola da sotto, fino alla roccia chiara sotto la terra. Funziona meglio con la fotocamera sotto l'isola (Maiusc: ricostruisci)
+Radici
+Disegna radici: sul terreno strisciano su erba, pietra e pavimenti e scavalcano il bordo; sotto l'isola e sulla scogliera pendono. Controlli sotto (Maiusc: cancella radici)
+Cancella radici
+Cancella le parti di radici su cui passa il pennello; anche ciò che cresce da lì sparisce
+Acqua
+Scava uno stagno o un ruscello. L'acqua che raggiunge il bordo diventa una cascata (Maiusc: prosciuga)
+Prosciuga
+Togli l'acqua e riempi la buca (Maiusc: acqua)
+Dipingi
+Pennello
+Forza
+Quanto è fitto ciò che viene dipinto
+Gruppi
+Distribuito in modo uniforme, o raccolto in gruppi; i ciottoli si raccolgono attorno ai massi
+Sinistro: strumento   Maiusc: inverti   Destro: ruota   Centrale: sposta   Rotella: zoom   [ ]: dimensione   Q E: gira   Tab: nascondi pannello
+Rimuovi tutto sotto il pennello
+Strumenti
+Rimuovi oggetti
+. Cambia anche ciò che è stato dipinto per ultimo
+Stile predefinito
+Cielo
+Ora
+Luna
+Nuvole
+Nebbia
+Pioggia
+Neve
+Vita
+Vento
+Lucciole
+Lascia scorrere il tempo
+Un giorno dura quattro minuti, e la luna passa le sue fasi in otto giorni
+Tinta
+Orizzonte
+Sotto
+Sole
+Il bianco lascia il colore del giorno com'è
+Ambiente
+Esposizione
+Reimposta la luce
+Obiettivo
+Lunghezza focale
+Messa a fuoco
+Apertura
+Viste pronte con angolo, altezza, zoom e obiettivo. Standard è la vista iniziale
+Vista
+Zoom
+Angolo
+Reimposta la fotocamera
+Torna alla vista scelta, o a Standard se non ne è scelta nessuna. La rotazione resta com'è
+Rotazione
+Velocità
+Antiorario
+Orario
+In che verso la fotocamera gira attorno all'isola, vista dall'alto
+L'onda della velocità: trascina i punti per modellarla
+Onda d'altezza
+L'onda della fotocamera su e giù: trascina i punti per modellarla
+Bagliore
+Quanto brillano le superfici chiare
+Bloom
+Fa irradiare un po' di luce a tutta l'immagine, non solo alle parti più chiare
+Soglia
+Quanto deve essere chiaro qualcosa per brillare
+Raggi di luce
+Raggi
+Raggi che partono dal sole quando è inquadrato
+Fin dove arrivano i raggi dal sole
+Luce volumetrica
+Una foschia nell'aria che il sole illumina, così la luce cade a fasci tra alberi e muri
+Luce nella foschia
+Quanto il sole e la luna illuminano la foschia
+Contrasto
+Saturazione
+Più o meno colore; anche l'ora del giorno lo cambia
+Temperatura
+Più freddo a sinistra, più caldo a destra
+Più verde a sinistra, più magenta a destra
+Ombre
+Luci
+Una tinta nelle
+; il bianco le lascia come sono
+Obiettivo e pellicola
+Vignettatura
+Angoli più scuri
+Grana della pellicola
+Grana come su pellicola
+Frange di colore
+I colori si separano verso gli angoli, come in una lente semplice
+Nitidezza
+Rende più nitidi i contorni
+Occlusione ambientale
+L'ombra negli angoli e dove le cose toccano il terreno
+Reimposta gli effetti
+Scala l'intero apparato radicale: lunghezza, larghezza e spessore insieme, così la forma resta uguale
+Fin dove arrivano le radici
+Quanto si allargano
+Quanto sono spesse
+Quanto fitte le radici cercano la loro strada: rado dà poche radici lunghe, fitto una rete sottile
+Al massimo tanti rami a ogni biforcazione; 1 dà radici non ramificate
+Spaziatura
+La distanza minima lungo una radice tra due biforcazioni
+L'angolo con cui un nuovo ramo lascia la sua radice
+Profondità
+Quante volte una radice può dividersi, passo dopo passo
+Sinuosità
+Dritte, o sinuose come serpenti
+Arrampicata
+Con quanta facilità le radici scavalcano muri, pilastri e pietre invece di aggirarli
+Peso
+Radici pendenti: dritte in giù, o di lato. Sul terreno: quanto cadono oltre il bordo
+Colore dipinto liscio, o texture di corteccia completa
+Muschio sopra le radici, come sulle pietre
+Quanto si vedono creste e solchi
+Quanto appaiono profondi i solchi alla luce
+. Cambia anche le ultime radici disegnate
+Il colore delle radici
+Stilizzato
+Torna allo stile predefinito: spesse, lisce e pochi rami
+Dimensione e lunghezza
+Salva un'immagine fissa senza il pannello
+L'immagine viene scaricata:
+Immagine salvata:
+Filmato
+Registra la rotazione e l'onda d'altezza della fotocamera in una finestra a parte, lunga quanto Lunghezza
+Il filmato si registra in una finestra a parte:
+Sfondo
+Un loop continuo: un giro completo attorno all'isola con onde intere, o un'onda d'altezza se la fotocamera è ferma
+Il loop si registra:
+. Usalo come sfondo in Lively Wallpaper.
+I filmati si registrano in una finestra a parte, circa cinque volte più lentamente della loro durata. Lo sfondo è un loop per Lively Wallpaper (gratuito) o Wallpaper Engine.
+Il browser scarica l'immagine. Filmati e sfondi sono nelle versioni per Windows e Linux.
+Seno
+Torna a una semplice onda sinusoidale
+%d fps  ·  %.1f ms
+Costruisci
+Muro
+Disegna un muro lungo il terreno; inizia o finisci su un altro pezzo e si uniscono
+Pilastro
+Clicca per un pilastro
+Arco
+Trascina da un piede all'altro. Lungo un muro l'arco diventa un'apertura nel muro
+Scala
+Trascina dal gradino più basso verso l'alto
+Pavimento
+Dipingi un pavimento di pietra sul terreno, o allarga un piano su cui inizi
+Piano superiore
+Clicca su una scala, un pilastro, un muro o un pavimento e dipingi: un nuovo piano viene posato sopra. Sul terreno libero sale di un'Altezza
+Aperture
+Porta
+Clicca su un muro per una porta, trascina lungo per farne di più
+Finestra
+Clicca su un muro per una finestra, trascina lungo per farne di più
+Demolisci
+Demolisci ciò che è sotto il pennello; i muri vengono tagliati solo lì
+Rovina
+Età
+Pennello quadrato
+Pavimenti e piani superiori sono dipinti con un pennello quadrato lungo la griglia, così hanno lati dritti e muri lunghi. Tieni Maiusc per linee dritte (anche muri)
+: clicca per uno, tieni premuto e trascina per altri (Maiusc: rimuovi
+Luna nuova
+Crescente
+Mezza luna
+Luna piena
+Calante
+La modalità veloce è attiva: la grafica è integrata nel processore. Puoi disattivarla in Impostazioni.
+La modalità veloce è attiva: il computer non reggeva. Puoi disattivarla in Impostazioni.
+L'isola si sta svegliando. La prima volta su un nuovo computer ci vuole un po'.
+Scegli uno strumento nel pannello e trascina con il tasto sinistro del mouse sull'isola.
+Tieni premuto il tasto destro del mouse e trascina per girare l'isola. La rotella fa lo zoom.
+Piante ha alberi, cespugli e fiori. Clicca sull'isola per piantare.
+Meteo e Luce cambiano l'atmosfera: prova una sera con le lucciole.
+Quando sei soddisfatto, Esporta salva immagini, filmati e sfondi dell'isola.
+Niente più consigli
+Casa quadrata
+Casa rotonda
+Case
+Tetto
+Tegole
+Paglia
+Un tetto di tegole in cotto
+Un tetto di paglia
+. Per le nuove case e quella scelta
+Un tetto di tegole in cotto. Per le nuove case e quella scelta
+Un tetto di paglia. Per le nuove case e quella scelta
+Clicca sul terreno per una casa, clicca su una casa per sceglierla. Trascina le maniglie: rosso più larga, blu più profonda, verde più alta (un piano ogni 2,4 m), bianco o la casa stessa la sposta. Q E la girano, Canc la rimuove
+Lingua
+Svenska
+English

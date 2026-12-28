@@ -26,6 +26,7 @@ const Warmup := preload("res://scripts/warmup.gd")
 const MeshUtil := preload("res://scripts/mesh_util.gd")
 const Menus := preload("res://scripts/menus.gd")
 const Settings := preload("res://scripts/settings.gd")
+const Lang := preload("res://scripts/lang.gd")
 const Brand := preload("res://scripts/brand.gd")
 const Audio := preload("res://scripts/audio.gd")
 const Tips := preload("res://scripts/tips.gd")
@@ -70,8 +71,8 @@ func _ready() -> void:
 	testing = args.has("snapshot") or args.has("record")
 	Settings.remember = not testing
 	Settings.adopt_old()
-	# Swedish on a Swedish computer, English elsewhere, until chosen in the settings
-	TranslationServer.set_locale(String(Settings.get_value("general", "language", "sv" if OS.get_locale_language() == "sv" else "en")))
+	# English until another language is chosen in the settings
+	Lang.use(Lang.saved())
 	get_window().title = Brand.NAME
 	DisplayServer.set_icon((load("res://icon.png") as Texture2D).get_image())
 	# a film export leaves this behind for its own window size; it must not
@@ -204,6 +205,7 @@ func _ready() -> void:
 	if args.has("open"):
 		IslandFile.open(self, args["open"])
 	elif not testing:
+		IslandFile.folder()  # takes over a folder from an older name first
 		var last := String(Settings.get_value("general", "last_island", ""))
 		if last != "" and FileAccess.file_exists(last) and IslandFile.open(self, last) == OK:
 			island_path = last

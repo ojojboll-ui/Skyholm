@@ -1,0 +1,479 @@
+Music
+Nature
+Effects
+Saved
+Could not save (%s)
+Build a little world in the sky
+Continue
+Carry on where you left off
+New island
+Start a new island. The one you have stays under My islands
+My islands
+Every island you have built
+Settings
+Quit
+Start building
+Paused
+Back to the island
+Save a copy…
+Save the island as a file somewhere else, for instance to send it to someone
+Open a file…
+Open an island from a file
+About Skyholm
+Who made what, and the licences
+To the title screen
+The island saves itself
+Sound
+Picture
+Full screen
+Fill the whole screen (F11)
+Fast mode
+Cheaper edge smoothing, no bounced light, smaller and sharper sun shadows, coarser mist and depth of field: about 3 ms faster a frame. Turns itself on when the computer cannot keep up, until you choose here
+Soft leaf edges
+Smoother leaf edges. Crowns then look lighter and flatter inside, and a wood costs about 2 ms more a frame. Does nothing in Fast mode
+Show frame rate
+Frames a second and milliseconds a frame, bottom right
+Settings are kept on this computer, not in the island. Exported pictures and films always get full quality.
+Done
+Version %s
+Everything on the island, the music and the sounds are made by the program itself.
+Typeface: IM FELL English by Igino Marini (iginomarini.com), SIL Open Font License 1.1.
+Bark textures: Quaternius (quaternius.com), CC0.
+Made with Godot Engine (godotengine.org), MIT licence:
+Close
+Islands save themselves while you build.
++\nNew island
+Open
+Rename, copy or remove
+Rename
+Make a copy
+Remove
+What should the island be called?
+%s copy
+Remove %s? It goes to the recycle bin.
+Could not open (%s)
+Cancel
+The island downloads as %s
+Saved: %s
+The island opened
+Opened %s
+Island
+Standard
+Miniature
+From above
+Low angle
+From below
+Close-up
+Wide angle
+Telephoto
+Leafy tree
+Spruce
+Autumn tree
+Dead tree
+Fairy tree
+Bush
+Flowering bush
+Fern
+Tall grass
+Flowers
+Clover
+Mushroom
+Boulder
+Pebbles
+Stepping stones
+Rock
+Log
+Stump
+Fire pit
+Torch
+Candles
+Lantern
+Tent
+Backpack
+Chest
+Pot
+Picnic blanket
+Spade
+Pickaxe
+Axe
+Chopping block
+Bottles
+Books
+Basket
+Barrel
+Woodpile
+Round woodpile
+Signpost
+Reeds
+Water lily
+Size
+How big the stones are, across
+Variation
+How much they differ in size
+Angularity
+Worn and round, or hewn with sharp edges
+Flatness
+As tall as they are wide, or flat slabs
+Length
+Round, or twice as long as wide
+Moss
+How much moss; more near water and under trees
+Texture
+Cracks, pits and edge lines in the stone
+Relief
+How deep cracks and pits show in the light
+Height
+How tall the tree is
+How much the trees differ in height
+Trunk
+How thick the trunk is at its foot
+Crookedness
+Straight trunks and branches, or twisted and gnarled
+Branches
+How many main branches leave the trunk
+Forking
+How many times the branches divide
+Branch length
+How long the branches are
+Branch angle
+The angle branches grow out from the trunk at
+Crown shape
+Pointed like a spruce, round, or wide like an umbrella
+Clear trunk
+How high up the first branches are
+Foliage
+How dense the crown is; zero gives a bare tree
+Leaf size
+How big the leaf clusters are
+Fruit
+Apples, berries or blossom in the crown
+Fruit size
+How big the fruit is
+Moss on top of the branches and round the foot; a lot of moss creeps in patches up the trunk to the first fork
+Structure
+How clearly the bark's grain and knots show
+How deep the bark shows in the light
+How tall the spruce is
+How much the spruces differ in height
+How thick the trunk is
+Tiers
+How many tiers of branches the spruce has
+Width
+How wide the tiers are
+Droop
+How much the branches droop
+A pointed cone, or a rounder top
+How high up the lowest branches are
+Fringe
+Smooth edges, or fringed and spiky
+A straight or slightly crooked trunk
+How tall the bush is
+How much the bushes differ in height
+Straight or gnarled branches
+How many branches grow up from the root
+Upright or spreading
+How dense the bush is
+Blossom/berries
+Flowers or berries on the bush
+How big the flowers or berries are
+How tall the fern is
+Fronds
+How many fronds grow from the middle
+Bend
+How much the fronds bend down
+How wide the fronds are
+How tall the flowers are
+How much they differ in height
+Stems
+How many flowers in each tuft
+Petals
+How many petals each flower has
+Flower size
+How big the flowers are
+Cupping
+Flat like a daisy, or cupped like a tulip
+How big each clover tuft is
+How much the tufts differ
+Density
+How many leaves in a tuft
+How many flower heads
+How tall the mushrooms are
+Count
+How many mushrooms in each cluster
+Cap width
+How wide the caps are
+Cap shape
+A flat, domed or bell-shaped cap
+Spots
+White spots on the cap, like a fly agaric
+How tall the grass is
+How much the tufts differ in height
+Blades
+How many blades in each tuft
+Straight blades, or bent as in wind
+How wide the blades are
+Spread
+A tight tuft, or spread out
+Seed heads
+Seed heads above the blades
+Grass colour
+How much it takes after the lawn; zero keeps its own colour
+How big the thing is
+Brightness
+How brightly it shines
+How big it is
+Thickness
+How thick it is
+How mossy it is
+Fungi
+Bracket fungi growing on it
+Light and fire
+Camp
+Wood and tools
+Small things
+Colour
+Colour 2
+Wood
+Leaves
+Needles
+Centre
+Flower
+Cap
+Stem
+Blade
+Seed head
+Trees
+Bushes
+Stones
+Dead wood
+By the water
+Grass
+Paint grass
+Paving
+Laid paving stones
+Loose stones of all sizes
+Sand
+Paint sand
+Paint moss
+Soil
+Paint soil
+Menu
+My islands, settings and more (Esc)
+Undo
+Redo
+Hide the panel (Tab)
+Ground
+Plants
+Ruins
+Things
+Weather
+Light
+Camera
+Export
+Tools  ›
+Show the panel (Tab)
+Shape
+Raise
+Raise the ground (Shift: lower)
+Lower
+Lower the ground (Shift: raise)
+Smooth
+Smooth out hollows and bumps
+Flatten
+Flatten to the height where you start
+Draw land
+Draw the island out into the air (Shift: erase)
+Erase land
+Remove land (Shift: draw)
+Underside
+Carve under
+Carve away the island's underside from below, up to the pale rock under the soil. Works best with the camera under the island (Shift: build it back)
+Roots
+Draw roots: on the ground they crawl over grass, stone and floors and tip over the edge; on the underside and the cliff they hang down. Dials below (Shift: erase roots)
+Erase roots
+Erase the parts of roots the brush passes over; whatever grows on from there goes too
+Water
+Dig a pond or a stream. Water that reaches the edge becomes a waterfall (Shift: dry)
+Dry
+Take the water away and fill the hollow (Shift: water)
+Paint
+Brush
+Strength
+How close together what is painted stands
+Clumps
+Evenly spread, or gathered in groups; pebbles gather round the boulders
+Left: tool   Shift: reverse   Right: orbit   Middle: pan   Wheel: zoom   [ ]: size   Q E: turn   Tab: hide panel
+Remove everything under the brush
+Tools
+Remove things
+. Also changes what was painted last
+Default style
+Sky
+Time
+Moon
+Clouds
+Mist
+Rain
+Snow
+Life
+Wind
+Fireflies
+Let time pass
+A day takes four minutes, and the moon goes through its phases in eight days
+Tint
+Horizon
+Below
+Sun
+White leaves the day's colour as it is
+Ambient
+Exposure
+Reset the light
+Lens
+Focal length
+Focus
+Aperture
+Ready camera views with angle, height, zoom and lens. Standard is the starting view
+Camera view
+Zoom
+Angle
+Reset the camera
+Back to the chosen camera view, or to Standard if none is chosen. The rotation is left as it is
+Rotation
+Speed
+Anticlockwise
+Clockwise
+Which way the camera circles the island, seen from above
+The speed's wave: drag the points to shape it
+Height wave
+The camera's wave up and down: drag the points to shape it
+Glow
+How much bright surfaces glow
+Bloom
+Lets the whole picture bleed a little light, not just the brightest
+Threshold
+How bright something must be to glow
+Light rays
+Rays
+Sunbeams streaming from the sun when it is in view
+How far the rays reach from the sun
+Volumetric light
+A haze in the air that the sun lights up, so light falls in shafts between trees and walls
+Light in haze
+How brightly the sun and moon light the haze
+Contrast
+Saturation
+More or less colour; the time of day changes it too
+Temperature
+Cooler to the left, warmer to the right
+Greener to the left, more magenta to the right
+Shadows
+Highlights
+A tint in the 
+; white leaves them as they are
+Lens and film
+Vignette
+Darker corners
+Film grain
+Grain as on film
+Colour fringes
+Colours drift apart toward the corners, as in a simple lens
+Sharpness
+Sharpens the edges
+Ambient occlusion
+The shade in corners and where things meet the ground
+Reset the effects
+Scales the whole root system: length, width and thickness together, so the shape stays the same
+How far the roots reach
+How wide they spread
+How thick they are
+How densely the roots seek their way: sparse gives a few long roots, dense a fine net
+At most this many branches from each fork; 1 gives unbranched roots
+Spacing
+The least distance along a root between two forks
+The angle a new branch leaves its root at
+Depth
+How many times a root may divide, step after step
+Winding
+Straight, or winding like snakes
+Climb
+How readily the roots climb over walls, pillars and stones instead of going round them
+Weight
+Hanging roots: straight down, or out to the side. On the ground: how far they fall over the edge
+Smooth painted colour, or full bark texture
+Moss on top of the roots, as on the stones
+How clearly ridges and furrows show
+How deep the furrows show in the light
+. Also changes the roots drawn last
+The roots' colour
+Stylised
+Back to the default style: thick, smooth and few branches
+Size and length
+Save a still picture without the panel
+The picture downloads: 
+Picture saved: 
+Film
+Record the camera's rotation and height wave in a window of its own, as long as Length
+The film records in a window of its own: 
+Wallpaper
+A seamless loop: one full turn round the island with whole waves, or a height wave if the camera stands still
+The loop records: 
+. Use it as a background in Lively Wallpaper.
+Films record in a window of their own, about five times slower than the film is long. The wallpaper is a loop for Lively Wallpaper (free) or Wallpaper Engine.
+The browser downloads the picture. Films and wallpapers are in the Windows and Linux versions.
+Sine
+Back to a plain sine wave
+%d fps  ·  %.1f ms
+Build
+Wall
+Draw a wall along the ground; start or end at another piece and they join
+Pillar
+Click for a pillar
+Arch
+Drag from one foot to the other. Along a wall the arch becomes an opening in it
+Stairs
+Drag from the bottom step up
+Floor
+Paint stone floor on the ground, or more of a storey you start on
+Upper storey
+Click on stairs, a pillar, a wall or a floor and paint: a new storey is laid on its top. On bare ground it goes one Height up
+Openings
+Door
+Click on a wall for a doorway, drag along it for more
+Window
+Click on a wall for a window, drag along it for more
+Demolish
+Demolish what is under the brush; walls are cut only there
+Ruin
+Age
+Square brush
+Floors and upper storeys are painted with a square brush along the grid, so they get straight sides and long walls. Hold Shift for straight lines (walls too)
+: click for one, hold and drag for more (Shift: remove 
+New moon
+Waxing
+Half moon
+Full moon
+Waning
+Fast mode is on: the graphics are built into the processor. You can turn it off under Settings.
+Fast mode is on: the computer could not keep up. You can turn it off under Settings.
+The island is waking. The first time on a new computer takes a little while.
+Pick a tool in the panel and drag with the left mouse button over the island.
+Hold the right mouse button and drag to turn the island. The wheel zooms.
+Plants has trees, bushes and flowers. Click on the island to plant.
+Weather and Light change the mood: try an evening with fireflies.
+When you are happy, Export saves pictures, films and wallpapers of the island.
+No more tips
+Square house
+Round house
+Houses
+Roof
+Tiles
+Thatch
+A roof of clay tiles
+A roof of thatch
+. For new houses and the one picked
+A roof of clay tiles. For new houses and the one picked
+A roof of thatch. For new houses and the one picked
+Click on the ground for a house, click on a house to pick it. Drag the handles: red wider, blue deeper, green taller (a storey per 2.4 m), white or the house itself moves it. Q E turn it, Delete removes it
+Language
+Svenska
+English

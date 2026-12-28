@@ -5,6 +5,7 @@ extends RefCounted
 
 const Brush := preload("res://scripts/brush.gd")
 const Catalog := preload("res://scripts/prop_catalog.gd")
+const Lang := preload("res://scripts/lang.gd")
 
 
 static func run(main: Node, name: String) -> void:
@@ -127,8 +128,13 @@ static func run(main: Node, name: String) -> void:
 			main.tips.begin()
 			await _frames(main, 50)
 		"english":
-			# the program in English: the settings sheet over the Plants page
-			TranslationServer.set_locale("en")
+			# the program in a language (--lang, English by default): the
+			# settings sheet over the Plants page
+			var code := "en"
+			for a in OS.get_cmdline_user_args():
+				if a.begins_with("--lang="):
+					code = a.substr(7)
+			Lang.use(code)
 			main.rebuild_ui()
 			await _frames(main, 3)
 			main.ui.tabs.current_tab = 1

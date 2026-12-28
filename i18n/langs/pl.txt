@@ -1,0 +1,479 @@
+Muzyka
+Natura
+Efekty
+Zapisano
+Nie udało się zapisać (%s)
+Zbuduj mały świat na niebie
+Kontynuuj
+Wróć tam, gdzie skończyłeś
+Nowa wyspa
+Zacznij nową wyspę. Obecna zostaje w Moich wyspach
+Moje wyspy
+Wszystkie wyspy, które zbudowałeś
+Ustawienia
+Wyjdź
+Zacznij budować
+Pauza
+Wróć na wyspę
+Zapisz kopię…
+Zapisz wyspę jako plik w innym miejscu, na przykład żeby komuś ją wysłać
+Otwórz plik…
+Otwórz wyspę z pliku
+O Skyholm
+Kto co zrobił, i licencje
+Do ekranu tytułowego
+Wyspa zapisuje się sama
+Dźwięk
+Obraz
+Pełny ekran
+Wypełnij cały ekran (F11)
+Tryb szybki
+Tańsze wygładzanie krawędzi, bez odbitego światła, mniejsze i ostrzejsze cienie słońca, grubsza mgła i głębia ostrości: około 3 ms szybciej na klatkę. Włącza się sam, gdy komputer nie nadąża, dopóki nie wybierzesz tutaj
+Miękkie krawędzie liści
+Gładsze krawędzie liści. Korony wyglądają wtedy jaśniej i płasko w środku, a las kosztuje około 2 ms więcej na klatkę. Nie działa w trybie szybkim
+Pokaż liczbę klatek
+Klatki na sekundę i milisekundy na klatkę, w prawym dolnym rogu
+Ustawienia są zapisane na tym komputerze, nie w wyspie. Eksportowane obrazy i filmy zawsze mają pełną jakość.
+Gotowe
+Wersja %s
+Wszystko na wyspie, muzykę i dźwięki tworzy sam program.
+Krój pisma: IM FELL English autorstwa Igino Mariniego (iginomarini.com), SIL Open Font License 1.1.
+Tekstury kory: Quaternius (quaternius.com), CC0.
+Stworzone w Godot Engine (godotengine.org), licencja MIT:
+Zamknij
+Wyspy zapisują się same, gdy budujesz.
++\nNowa wyspa
+Otwórz
+Zmień nazwę, kopiuj lub usuń
+Zmień nazwę
+Zrób kopię
+Usuń
+Jak ma się nazywać wyspa?
+%s kopia
+Usunąć %s? Trafi do kosza.
+Nie udało się otworzyć (%s)
+Anuluj
+Wyspa pobiera się jako %s
+Zapisano: %s
+Wyspa została otwarta
+Otwarto %s
+Wyspa
+Standardowy
+Miniatura
+Z góry
+Niski kąt
+Z dołu
+Zbliżenie
+Szeroki kąt
+Teleobiektyw
+Drzewo liściaste
+Świerk
+Jesienne drzewo
+Martwe drzewo
+Baśniowe drzewo
+Krzew
+Kwitnący krzew
+Paproć
+Wysoka trawa
+Kwiaty
+Koniczyna
+Grzyb
+Głaz
+Kamyki
+Kamienie przejściowe
+Skała
+Kłoda
+Pień
+Palenisko
+Pochodnia
+Świece
+Latarnia
+Namiot
+Plecak
+Skrzynia
+Garnek
+Koc piknikowy
+Szpadel
+Kilof
+Siekiera
+Pieniek do rąbania
+Butelki
+Książki
+Kosz
+Beczka
+Stos drewna
+Okrągły stos drewna
+Drogowskaz
+Trzcina
+Lilia wodna
+Rozmiar
+Jak szerokie są kamienie
+Zróżnicowanie
+Jak bardzo różnią się wielkością
+Kanciastość
+Obtoczone i okrągłe, albo ciosane z ostrymi krawędziami
+Płaskość
+Tak wysokie jak szerokie, albo płaskie płyty
+Długość
+Okrągłe, albo dwa razy dłuższe niż szerokie
+Mech
+Ile mchu; więcej przy wodzie i pod drzewami
+Faktura
+Pęknięcia, dziury i linie krawędzi w kamieniu
+Relief
+Jak głęboko widać pęknięcia i dziury w świetle
+Wysokość
+Jak wysokie jest drzewo
+Jak bardzo drzewa różnią się wysokością
+Pień
+Jak gruby jest pień u podstawy
+Krzywizna
+Proste pnie i gałęzie, albo skręcone i sękate
+Gałęzie
+Ile głównych gałęzi wychodzi z pnia
+Rozgałęzienie
+Ile razy gałęzie się dzielą
+Długość gałęzi
+Jak długie są gałęzie
+Kąt gałęzi
+Kąt, pod jakim gałęzie wyrastają z pnia
+Kształt korony
+Szpiczasta jak świerk, okrągła, albo szeroka jak parasol
+Wolny pień
+Jak wysoko są pierwsze gałęzie
+Listowie
+Jak gęsta jest korona; zero daje nagie drzewo
+Wielkość liści
+Jak duże są kępki liści
+Owoce
+Jabłka, jagody lub kwiaty w koronie
+Wielkość owoców
+Jak duże są owoce
+Mech na wierzchu gałęzi i wokół podstawy; dużo mchu wspina się płatami po pniu aż do pierwszego rozwidlenia
+Struktura
+Jak wyraźnie widać słoje i sęki kory
+Jak głęboko widać korę w świetle
+Jak wysoki jest świerk
+Jak bardzo świerki różnią się wysokością
+Jak gruby jest pień
+Piętra
+Ile pięter gałęzi ma świerk
+Szerokość
+Jak szerokie są piętra
+Zwis
+Jak bardzo gałęzie zwisają
+Szpiczasty stożek, albo bardziej okrągły wierzchołek
+Jak wysoko są najniższe gałęzie
+Frędzle
+Gładkie brzegi, albo postrzępione i kolczaste
+Prosty albo lekko krzywy pień
+Jak wysoki jest krzew
+Jak bardzo krzewy różnią się wysokością
+Proste albo sękate gałęzie
+Ile gałęzi wyrasta z korzenia
+Wzniesiony albo rozłożysty
+Jak gęsty jest krzew
+Kwiaty/jagody
+Kwiaty lub jagody na krzewie
+Jak duże są kwiaty lub jagody
+Jak wysoka jest paproć
+Liście
+Ile liści wyrasta ze środka
+Wygięcie
+Jak bardzo liście wyginają się w dół
+Jak szerokie są liście
+Jak wysokie są kwiaty
+Jak bardzo różnią się wysokością
+Łodygi
+Ile kwiatów w każdej kępce
+Płatki
+Ile płatków ma każdy kwiat
+Wielkość kwiatów
+Jak duże są kwiaty
+Wklęsłość
+Płaski jak stokrotka, albo w kształcie kielicha jak tulipan
+Jak duża jest każda kępka koniczyny
+Jak bardzo kępki się różnią
+Gęstość
+Ile liści w kępce
+Ile główek kwiatów
+Jak wysokie są grzyby
+Liczba
+Ile grzybów w każdej grupie
+Szerokość kapelusza
+Jak szerokie są kapelusze
+Kształt kapelusza
+Płaski, wypukły albo dzwonkowaty kapelusz
+Kropki
+Białe kropki na kapeluszu, jak u muchomora
+Jak wysoka jest trawa
+Jak bardzo kępki różnią się wysokością
+Źdźbła
+Ile źdźbeł w każdej kępce
+Proste źdźbła, albo wygięte jak na wietrze
+Jak szerokie są źdźbła
+Rozłożenie
+Zwarta kępka, albo rozłożona
+Kłosy
+Kłosy nad źdźbłami
+Kolor trawy
+Jak bardzo przypomina trawnik; zero zachowuje własny kolor
+Jak duża jest rzecz
+Jasność
+Jak jasno świeci
+Jak duże to jest
+Grubość
+Jak grube to jest
+Jak bardzo jest omszałe
+Huby
+Huby rosnące na nim
+Światło i ogień
+Obóz
+Drewno i narzędzia
+Drobiazgi
+Kolor
+Kolor 2
+Drewno
+Liście
+Igły
+Środek
+Kwiat
+Kapelusz
+Trzon
+Źdźbło
+Kłos
+Drzewa
+Krzewy
+Kamienie
+Martwe drewno
+Nad wodą
+Trawa
+Maluj trawę
+Bruk
+Ułożone kamienie brukowe
+Luźne kamienie wszelkich rozmiarów
+Piasek
+Maluj piasek
+Maluj mech
+Ziemia
+Maluj ziemię
+Menu
+Moje wyspy, ustawienia i więcej (Esc)
+Cofnij
+Ponów
+Ukryj panel (Tab)
+Teren
+Rośliny
+Ruiny
+Rzeczy
+Pogoda
+Światło
+Kamera
+Eksport
+Narzędzia  ›
+Pokaż panel (Tab)
+Kształt
+Podnieś
+Podnieś teren (Shift: obniż)
+Obniż
+Obniż teren (Shift: podnieś)
+Wygładź
+Wygładź dołki i garby
+Spłaszcz
+Spłaszcz do wysokości, od której zaczynasz
+Rysuj ląd
+Rysuj wyspę w powietrze (Shift: wymaż)
+Wymaż ląd
+Usuń ląd (Shift: rysuj)
+Spód
+Rzeźb od spodu
+Wyrzeźb spód wyspy od dołu, aż do jasnej skały pod ziemią. Najlepiej z kamerą pod wyspą (Shift: odbuduj)
+Korzenie
+Rysuj korzenie: na ziemi pełzną po trawie, kamieniu i podłogach i przewieszają się przez krawędź; na spodzie i klifie zwisają. Suwaki poniżej (Shift: wymaż korzenie)
+Wymaż korzenie
+Wymaż części korzeni, nad którymi przejdzie pędzel; to, co z nich dalej rośnie, też znika
+Woda
+Wykop staw albo strumień. Woda, która dotrze do krawędzi, staje się wodospadem (Shift: osusz)
+Osusz
+Zabierz wodę i zasyp zagłębienie (Shift: woda)
+Maluj
+Pędzel
+Siła
+Jak gęsto stoi to, co namalowane
+Kępy
+Równomiernie rozłożone, albo zebrane w grupy; kamyki gromadzą się wokół głazów
+Lewy: narzędzie   Shift: odwróć   Prawy: obrót   Środkowy: przesuń   Kółko: zoom   [ ]: rozmiar   Q E: obróć   Tab: ukryj panel
+Usuń wszystko pod pędzlem
+Narzędzia
+Usuń rzeczy
+. Zmienia też to, co namalowano ostatnio
+Styl domyślny
+Niebo
+Czas
+Księżyc
+Chmury
+Mgła
+Deszcz
+Śnieg
+Życie
+Wiatr
+Świetliki
+Niech czas płynie
+Dzień trwa cztery minuty, a księżyc przechodzi swoje fazy w osiem dni
+Odcień
+Horyzont
+Dół
+Słońce
+Biały zostawia kolor dnia bez zmian
+Otoczenie
+Ekspozycja
+Resetuj światło
+Obiektyw
+Ogniskowa
+Ostrość
+Przysłona
+Gotowe widoki kamery z kątem, wysokością, zoomem i obiektywem. Standardowy to widok startowy
+Widok kamery
+Zoom
+Kąt
+Resetuj kamerę
+Wróć do wybranego widoku kamery, albo do Standardowego, jeśli żaden nie jest wybrany. Obrót zostaje bez zmian
+Obrót
+Prędkość
+Przeciwnie do wskazówek zegara
+Zgodnie ze wskazówkami zegara
+W którą stronę kamera okrąża wyspę, patrząc z góry
+Fala prędkości: przeciągnij punkty, żeby ją ukształtować
+Fala wysokości
+Fala kamery w górę i w dół: przeciągnij punkty, żeby ją ukształtować
+Poświata
+Jak bardzo jasne powierzchnie świecą
+Bloom
+Sprawia, że cały obraz lekko promieniuje światłem, nie tylko najjaśniejsze miejsca
+Próg
+Jak jasne musi być coś, żeby świecić
+Promienie światła
+Promienie
+Promienie słońca bijące od słońca, gdy jest w kadrze
+Jak daleko sięgają promienie od słońca
+Światło wolumetryczne
+Mgiełka w powietrzu, którą oświetla słońce, więc światło pada smugami między drzewami i murami
+Światło w mgiełce
+Jak jasno słońce i księżyc oświetlają mgiełkę
+Kontrast
+Nasycenie
+Więcej lub mniej koloru; pora dnia też go zmienia
+Temperatura
+Chłodniej w lewo, cieplej w prawo
+Bardziej zielono w lewo, bardziej magenta w prawo
+Cienie
+Światła
+Odcień w
+; biały zostawia je bez zmian
+Obiektyw i film
+Winieta
+Ciemniejsze rogi
+Ziarno filmu
+Ziarno jak na filmie
+Kolorowe obwódki
+Kolory rozjeżdżają się ku rogom, jak w prostym obiektywie
+Ostrość
+Wyostrza krawędzie
+Okluzja otoczenia
+Cień w rogach i tam, gdzie rzeczy stykają się z ziemią
+Resetuj efekty
+Skaluje cały system korzeni: długość, szerokość i grubość razem, więc kształt zostaje ten sam
+Jak daleko sięgają korzenie
+Jak szeroko się rozchodzą
+Jak grube są
+Jak gęsto korzenie szukają drogi: rzadko daje kilka długich korzeni, gęsto drobną sieć
+Najwyżej tyle gałęzi przy każdym rozwidleniu; 1 daje nierozgałęzione korzenie
+Odstęp
+Najmniejsza odległość wzdłuż korzenia między dwoma rozwidleniami
+Kąt, pod jakim nowa gałąź odchodzi od korzenia
+Głębokość
+Ile razy korzeń może się dzielić, krok po kroku
+Kręcenie
+Proste, albo kręte jak węże
+Wspinanie
+Jak chętnie korzenie wspinają się po murach, filarach i kamieniach zamiast je omijać
+Ciężar
+Zwisające korzenie: prosto w dół, albo w bok. Na ziemi: jak daleko opadają za krawędź
+Gładki malowany kolor, albo pełna faktura kory
+Mech na wierzchu korzeni, jak na kamieniach
+Jak wyraźnie widać grzbiety i bruzdy
+Jak głęboko widać bruzdy w świetle
+. Zmienia też ostatnio narysowane korzenie
+Kolor korzeni
+Stylizowane
+Wróć do stylu domyślnego: grube, gładkie i mało gałęzi
+Rozmiar i długość
+Zapisz zdjęcie bez panelu
+Obraz się pobiera:
+Obraz zapisany:
+Film
+Nagraj obrót kamery i falę wysokości w osobnym oknie, tak długo jak Długość
+Film nagrywa się w osobnym oknie:
+Tapeta
+Płynna pętla: pełne okrążenie wyspy z całymi falami, albo fala wysokości, jeśli kamera stoi w miejscu
+Pętla się nagrywa:
+. Użyj jej jako tła w Lively Wallpaper.
+Filmy nagrywają się w osobnym oknie, około pięć razy wolniej, niż trwa film. Tapeta to pętla dla Lively Wallpaper (darmowy) lub Wallpaper Engine.
+Przeglądarka pobiera obraz. Filmy i tapety są w wersjach na Windows i Linux.
+Sinus
+Wróć do prostej fali sinusoidalnej
+%d fps  ·  %.1f ms
+Buduj
+Mur
+Narysuj mur wzdłuż ziemi; zacznij lub skończ na innym elemencie, a połączą się
+Filar
+Kliknij, by postawić filar
+Łuk
+Przeciągnij od jednej stopy do drugiej. Wzdłuż muru łuk staje się w nim otworem
+Schody
+Przeciągnij od najniższego stopnia w górę
+Podłoga
+Maluj kamienną podłogę na ziemi, albo powiększ piętro, na którym zaczynasz
+Wyższe piętro
+Kliknij na schody, filar, mur lub podłogę i maluj: na wierzchu kładzie się nowe piętro. Na gołej ziemi idzie jedną Wysokość w górę
+Otwory
+Drzwi
+Kliknij na mur, by zrobić przejście, przeciągnij wzdłuż, by zrobić więcej
+Okno
+Kliknij na mur, by zrobić okno, przeciągnij wzdłuż, by zrobić więcej
+Burz
+Zburz to, co jest pod pędzlem; mury są cięte tylko tam
+Ruina
+Wiek
+Kwadratowy pędzel
+Podłogi i wyższe piętra maluje się kwadratowym pędzlem wzdłuż siatki, więc mają proste boki i długie mury. Przytrzymaj Shift dla prostych linii (także mury)
+: kliknij dla jednego, przytrzymaj i przeciągnij dla więcej (Shift: usuń
+Nów
+Przybywa
+Kwadra
+Pełnia
+Ubywa
+Tryb szybki jest włączony: grafika jest wbudowana w procesor. Możesz go wyłączyć w Ustawieniach.
+Tryb szybki jest włączony: komputer nie nadążał. Możesz go wyłączyć w Ustawieniach.
+Wyspa się budzi. Za pierwszym razem na nowym komputerze trwa to chwilę.
+Wybierz narzędzie w panelu i przeciągnij lewym przyciskiem myszy po wyspie.
+Przytrzymaj prawy przycisk myszy i przeciągnij, by obrócić wyspę. Kółko przybliża.
+Rośliny mają drzewa, krzewy i kwiaty. Kliknij na wyspę, by sadzić.
+Pogoda i Światło zmieniają nastrój: spróbuj wieczoru ze świetlikami.
+Gdy będziesz zadowolony, Eksport zapisuje obrazy, filmy i tapety wyspy.
+Bez więcej porad
+Kwadratowy dom
+Okrągły dom
+Domy
+Dach
+Dachówki
+Strzecha
+Dach z glinianych dachówek
+Dach kryty strzechą
+. Dla nowych domów i wybranego
+Dach z glinianych dachówek. Dla nowych domów i wybranego
+Dach kryty strzechą. Dla nowych domów i wybranego
+Kliknij na ziemię, by postawić dom, kliknij na dom, by go wybrać. Przeciągaj uchwyty: czerwony szerzej, niebieski głębiej, zielony wyżej (piętro na 2,4 m), biały albo sam dom go przesuwa. Q E go obracają, Delete go usuwa
+Język
+Svenska
+English

@@ -1,0 +1,479 @@
+Música
+Naturaleza
+Efectos
+Guardado
+No se pudo guardar (%s)
+Construye un pequeño mundo en el cielo
+Continuar
+Sigue donde lo dejaste
+Isla nueva
+Empieza una isla nueva. La que tienes queda en Mis islas
+Mis islas
+Todas las islas que has construido
+Ajustes
+Salir
+Empezar a construir
+Pausa
+Volver a la isla
+Guardar una copia…
+Guardar la isla como archivo en otro sitio, por ejemplo para enviársela a alguien
+Abrir un archivo…
+Abrir una isla desde un archivo
+Acerca de Skyholm
+Quién hizo qué, y las licencias
+A la pantalla de título
+La isla se guarda sola
+Sonido
+Imagen
+Pantalla completa
+Llenar toda la pantalla (F11)
+Modo rápido
+Suavizado de bordes más barato, sin luz rebotada, sombras del sol más pequeñas y nítidas, niebla y profundidad de campo más toscas: unos 3 ms más rápido por fotograma. Se activa solo cuando el ordenador no da abasto, hasta que elijas aquí
+Bordes de hoja suaves
+Bordes de hoja más suaves. Las copas se ven entonces más claras y planas por dentro, y un bosque cuesta unos 2 ms más por fotograma. No hace nada en modo rápido
+Mostrar fotogramas por segundo
+Fotogramas por segundo y milisegundos por fotograma, abajo a la derecha
+Los ajustes se guardan en este ordenador, no en la isla. Las imágenes y películas exportadas siempre tienen calidad completa.
+Hecho
+Versión %s
+Todo en la isla, la música y los sonidos los crea el propio programa.
+Tipografía: IM FELL English de Igino Marini (iginomarini.com), SIL Open Font License 1.1.
+Texturas de corteza: Quaternius (quaternius.com), CC0.
+Hecho con Godot Engine (godotengine.org), licencia MIT:
+Cerrar
+Las islas se guardan solas mientras construyes.
++\nIsla nueva
+Abrir
+Renombrar, copiar o eliminar
+Renombrar
+Hacer una copia
+Eliminar
+¿Cómo debe llamarse la isla?
+%s copia
+¿Eliminar %s? Va a la papelera de reciclaje.
+No se pudo abrir (%s)
+Cancelar
+La isla se descarga como %s
+Guardado: %s
+La isla se abrió
+Abierto %s
+Isla
+Estándar
+Miniatura
+Desde arriba
+Ángulo bajo
+Desde abajo
+Primer plano
+Gran angular
+Teleobjetivo
+Árbol frondoso
+Abeto
+Árbol otoñal
+Árbol muerto
+Árbol de hadas
+Arbusto
+Arbusto en flor
+Helecho
+Hierba alta
+Flores
+Trébol
+Seta
+Peñasco
+Guijarros
+Pasaderas
+Roca
+Tronco
+Tocón
+Hoguera
+Antorcha
+Velas
+Farol
+Tienda
+Mochila
+Cofre
+Olla
+Manta de pícnic
+Pala
+Pico
+Hacha
+Tajo
+Botellas
+Libros
+Cesta
+Barril
+Pila de leña
+Pila de leña redonda
+Poste indicador
+Juncos
+Nenúfar
+Tamaño
+Lo grandes que son las piedras de ancho
+Variación
+Cuánto difieren en tamaño
+Angulosidad
+Gastadas y redondas, o talladas con aristas vivas
+Planitud
+Tan altas como anchas, o losas planas
+Longitud
+Redondas, o el doble de largas que de anchas
+Musgo
+Cuánto musgo; más cerca del agua y bajo los árboles
+Textura
+Grietas, hoyos y aristas en la piedra
+Relieve
+Lo profundas que se ven las grietas y los hoyos con la luz
+Altura
+Lo alto que es el árbol
+Cuánto difieren los árboles en altura
+Tronco
+Lo grueso que es el tronco en la base
+Torcedura
+Troncos y ramas rectos, o retorcidos y nudosos
+Ramas
+Cuántas ramas principales salen del tronco
+Ramificación
+Cuántas veces se dividen las ramas
+Largo de rama
+Lo largas que son las ramas
+Ángulo de rama
+El ángulo con el que las ramas salen del tronco
+Forma de copa
+Puntiaguda como un abeto, redonda, o ancha como un paraguas
+Fuste libre
+A qué altura están las primeras ramas
+Follaje
+Lo densa que es la copa; cero da un árbol desnudo
+Tamaño de hoja
+Lo grandes que son los racimos de hojas
+Fruta
+Manzanas, bayas o flores en la copa
+Tamaño de fruta
+Lo grande que es la fruta
+Musgo sobre las ramas y alrededor del pie; mucho musgo trepa a manchas por el tronco hasta la primera horquilla
+Estructura
+Lo claras que se ven la veta y los nudos de la corteza
+Lo profunda que se ve la corteza con la luz
+Lo alto que es el abeto
+Cuánto difieren los abetos en altura
+Lo grueso que es el tronco
+Pisos
+Cuántos pisos de ramas tiene el abeto
+Anchura
+Lo anchos que son los pisos
+Caída
+Cuánto cuelgan las ramas
+Un cono puntiagudo, o una copa más redonda
+A qué altura están las ramas más bajas
+Fleco
+Bordes lisos, o deshilachados y puntiagudos
+Un tronco recto o algo torcido
+Lo alto que es el arbusto
+Cuánto difieren los arbustos en altura
+Ramas rectas o nudosas
+Cuántas ramas crecen desde la raíz
+Erguido o extendido
+Lo denso que es el arbusto
+Flores/bayas
+Flores o bayas en el arbusto
+Lo grandes que son las flores o bayas
+Lo alto que es el helecho
+Frondas
+Cuántas frondas crecen del centro
+Curvatura
+Cuánto se doblan las frondas hacia abajo
+Lo anchas que son las frondas
+Lo altas que son las flores
+Cuánto difieren en altura
+Tallos
+Cuántas flores en cada mata
+Pétalos
+Cuántos pétalos tiene cada flor
+Tamaño de flor
+Lo grandes que son las flores
+Copa
+Plana como una margarita, o en copa como un tulipán
+Lo grande que es cada mata de trébol
+Cuánto difieren las matas
+Densidad
+Cuántas hojas en una mata
+Cuántas cabezuelas
+Lo altas que son las setas
+Cantidad
+Cuántas setas en cada grupo
+Ancho del sombrero
+Lo anchos que son los sombreros
+Forma del sombrero
+Un sombrero plano, abombado o acampanado
+Motas
+Motas blancas en el sombrero, como una amanita
+Lo alta que es la hierba
+Cuánto difieren las matas en altura
+Briznas
+Cuántas briznas en cada mata
+Briznas rectas, o dobladas como por el viento
+Lo anchas que son las briznas
+Dispersión
+Una mata apretada, o extendida
+Espigas
+Espigas sobre las briznas
+Color de la hierba
+Cuánto se parece al césped; cero conserva su propio color
+Lo grande que es la cosa
+Brillo
+Con qué intensidad brilla
+Lo grande que es
+Grosor
+Lo grueso que es
+Lo musgoso que está
+Hongos
+Hongos de repisa que crecen en él
+Luz y fuego
+Campamento
+Madera y herramientas
+Cosas pequeñas
+Color
+Color 2
+Madera
+Hojas
+Agujas
+Centro
+Flor
+Sombrero
+Tallo
+Brizna
+Espiga
+Árboles
+Arbustos
+Piedras
+Madera muerta
+Junto al agua
+Hierba
+Pintar hierba
+Empedrado
+Adoquines colocados
+Piedras sueltas de todos los tamaños
+Arena
+Pintar arena
+Pintar musgo
+Tierra
+Pintar tierra
+Menú
+Mis islas, ajustes y más (Esc)
+Deshacer
+Rehacer
+Ocultar el panel (Tab)
+Terreno
+Plantas
+Ruinas
+Objetos
+Clima
+Luz
+Cámara
+Exportar
+Herramientas  ›
+Mostrar el panel (Tab)
+Forma
+Elevar
+Elevar el terreno (Mayús: bajar)
+Bajar
+Bajar el terreno (Mayús: elevar)
+Suavizar
+Suavizar hoyos y bultos
+Aplanar
+Aplanar a la altura donde empiezas
+Dibujar tierra
+Dibujar la isla hacia el aire (Mayús: borrar)
+Borrar tierra
+Quitar tierra (Mayús: dibujar)
+Parte inferior
+Tallar por debajo
+Tallar la parte inferior de la isla desde abajo, hasta la roca clara bajo la tierra. Funciona mejor con la cámara bajo la isla (Mayús: reconstruir)
+Raíces
+Dibujar raíces: en el suelo reptan sobre hierba, piedra y suelos y caen por el borde; en la parte inferior y el acantilado cuelgan. Controles abajo (Mayús: borrar raíces)
+Borrar raíces
+Borra las partes de raíces por las que pasa el pincel; lo que crece desde ahí también desaparece
+Agua
+Cava un estanque o un arroyo. El agua que llega al borde se vuelve cascada (Mayús: secar)
+Secar
+Quitar el agua y rellenar el hueco (Mayús: agua)
+Pintar
+Pincel
+Fuerza
+Lo juntas que quedan las cosas pintadas
+Grupos
+Repartido por igual, o reunido en grupos; los guijarros se reúnen alrededor de los peñascos
+Izq.: herramienta   Mayús: invertir   Der.: girar   Medio: desplazar   Rueda: zoom   [ ]: tamaño   Q E: rotar   Tab: ocultar panel
+Quitar todo bajo el pincel
+Herramientas
+Quitar objetos
+. También cambia lo último que se pintó
+Estilo por defecto
+Cielo
+Hora
+Luna
+Nubes
+Niebla
+Lluvia
+Nieve
+Vida
+Viento
+Luciérnagas
+Dejar pasar el tiempo
+Un día dura cuatro minutos, y la luna pasa por sus fases en ocho días
+Tinte
+Horizonte
+Abajo
+Sol
+El blanco deja el color del día tal cual
+Ambiente
+Exposición
+Restablecer la luz
+Lente
+Distancia focal
+Enfoque
+Apertura
+Vistas de cámara listas con ángulo, altura, zoom y lente. Estándar es la vista inicial
+Vista de cámara
+Zoom
+Ángulo
+Restablecer la cámara
+Volver a la vista de cámara elegida, o a Estándar si no hay ninguna. La rotación queda como está
+Rotación
+Velocidad
+Antihorario
+Horario
+En qué sentido rodea la cámara la isla, visto desde arriba
+La onda de la velocidad: arrastra los puntos para darle forma
+Onda de altura
+La onda de la cámara arriba y abajo: arrastra los puntos para darle forma
+Resplandor
+Cuánto brillan las superficies claras
+Bloom
+Hace que toda la imagen desprenda un poco de luz, no solo lo más claro
+Umbral
+Lo claro que debe ser algo para brillar
+Rayos de luz
+Rayos
+Rayos de sol que salen del sol cuando está a la vista
+Hasta dónde llegan los rayos desde el sol
+Luz volumétrica
+Una bruma en el aire que el sol ilumina, para que la luz caiga en haces entre árboles y muros
+Luz en la bruma
+Con qué intensidad el sol y la luna iluminan la bruma
+Contraste
+Saturación
+Más o menos color; la hora del día también lo cambia
+Temperatura
+Más frío a la izquierda, más cálido a la derecha
+Más verde a la izquierda, más magenta a la derecha
+Sombras
+Luces
+Un tinte en las
+; el blanco las deja tal cual
+Lente y película
+Viñeta
+Esquinas más oscuras
+Grano de película
+Grano como en una película
+Franjas de color
+Los colores se separan hacia las esquinas, como en una lente sencilla
+Nitidez
+Enfoca los bordes
+Oclusión ambiental
+La sombra en las esquinas y donde las cosas tocan el suelo
+Restablecer los efectos
+Escala todo el sistema de raíces: longitud, anchura y grosor a la vez, para que la forma se mantenga
+Hasta dónde llegan las raíces
+Lo ancho que se extienden
+Lo gruesas que son
+Con qué densidad buscan las raíces su camino: escaso da pocas raíces largas, denso una red fina
+Como mucho tantas ramas en cada horquilla; 1 da raíces sin ramificar
+Separación
+La menor distancia a lo largo de una raíz entre dos horquillas
+El ángulo con el que una rama nueva sale de su raíz
+Profundidad
+Cuántas veces puede dividirse una raíz, paso a paso
+Serpenteo
+Rectas, o serpenteantes como culebras
+Trepar
+Con qué facilidad trepan las raíces por muros, pilares y piedras en vez de rodearlos
+Peso
+Raíces colgantes: rectas hacia abajo, o hacia un lado. En el suelo: cuánto caen por el borde
+Color pintado liso, o textura de corteza completa
+Musgo sobre las raíces, como en las piedras
+Lo claras que se ven las crestas y los surcos
+Lo profundos que se ven los surcos con la luz
+. También cambia las últimas raíces dibujadas
+El color de las raíces
+Estilizado
+Volver al estilo por defecto: gruesas, lisas y pocas ramas
+Tamaño y longitud
+Guardar una imagen fija sin el panel
+La imagen se descarga:
+Imagen guardada:
+Película
+Grabar la rotación y la onda de altura de la cámara en una ventana propia, tan larga como Longitud
+La película se graba en una ventana propia:
+Fondo de pantalla
+Un bucle sin costuras: una vuelta completa a la isla con ondas enteras, o una onda de altura si la cámara está quieta
+El bucle se graba:
+. Úsalo como fondo en Lively Wallpaper.
+Las películas se graban en una ventana propia, unas cinco veces más despacio de lo que dura la película. El fondo de pantalla es un bucle para Lively Wallpaper (gratis) o Wallpaper Engine.
+El navegador descarga la imagen. Las películas y fondos de pantalla están en las versiones de Windows y Linux.
+Seno
+Volver a una onda senoidal simple
+%d fps  ·  %.1f ms
+Construir
+Muro
+Dibuja un muro a lo largo del suelo; empieza o termina en otra pieza y se unen
+Pilar
+Haz clic para un pilar
+Arco
+Arrastra de un pie al otro. A lo largo de un muro el arco se vuelve una abertura en él
+Escalera
+Arrastra desde el escalón de abajo hacia arriba
+Suelo
+Pinta suelo de piedra sobre el terreno, o más de un piso en el que empiezas
+Piso superior
+Haz clic en una escalera, un pilar, un muro o un suelo y pinta: se pone un piso nuevo encima. En terreno libre sube una Altura
+Aberturas
+Puerta
+Haz clic en un muro para una puerta, arrastra a lo largo para más
+Ventana
+Haz clic en un muro para una ventana, arrastra a lo largo para más
+Demoler
+Demoler lo que está bajo el pincel; los muros solo se cortan ahí
+Ruina
+Edad
+Pincel cuadrado
+Los suelos y pisos superiores se pintan con un pincel cuadrado siguiendo la cuadrícula, para que tengan lados rectos y muros largos. Mantén Mayús para líneas rectas (también muros)
+: haz clic para uno, mantén y arrastra para más (Mayús: quitar
+Luna nueva
+Creciente
+Media luna
+Luna llena
+Menguante
+El modo rápido está activado: la gráfica está integrada en el procesador. Puedes desactivarlo en Ajustes.
+El modo rápido está activado: el ordenador no daba abasto. Puedes desactivarlo en Ajustes.
+La isla está despertando. La primera vez en un ordenador nuevo tarda un poco.
+Elige una herramienta en el panel y arrastra con el botón izquierdo del ratón sobre la isla.
+Mantén el botón derecho del ratón y arrastra para girar la isla. La rueda hace zoom.
+Plantas tiene árboles, arbustos y flores. Haz clic en la isla para plantar.
+Clima y Luz cambian el ambiente: prueba un atardecer con luciérnagas.
+Cuando estés contento, Exportar guarda imágenes, películas y fondos de pantalla de la isla.
+No más consejos
+Casa cuadrada
+Casa redonda
+Casas
+Tejado
+Tejas
+Paja
+Un tejado de tejas de barro
+Un tejado de paja
+. Para casas nuevas y la elegida
+Un tejado de tejas de barro. Para casas nuevas y la elegida
+Un tejado de paja. Para casas nuevas y la elegida
+Haz clic en el suelo para una casa, haz clic en una casa para elegirla. Arrastra las asas: rojo más ancha, azul más profunda, verde más alta (un piso por 2,4 m), blanco o la propia casa la mueve. Q E la giran, Supr la quita
+Idioma
+Svenska
+English

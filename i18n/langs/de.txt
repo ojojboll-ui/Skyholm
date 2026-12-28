@@ -1,0 +1,479 @@
+Musik
+Natur
+Effekte
+Gespeichert
+Konnte nicht speichern (%s)
+Bau eine kleine Welt im Himmel
+Weiter
+Mach dort weiter, wo du aufgehört hast
+Neue Insel
+Beginne eine neue Insel. Die jetzige bleibt unter Meine Inseln
+Meine Inseln
+Alle Inseln, die du gebaut hast
+Einstellungen
+Beenden
+Losbauen
+Pause
+Zurück zur Insel
+Kopie speichern…
+Die Insel als Datei woanders speichern, etwa um sie jemandem zu schicken
+Datei öffnen…
+Eine Insel aus einer Datei öffnen
+Über Skyholm
+Wer was gemacht hat, und die Lizenzen
+Zum Titelbildschirm
+Die Insel speichert sich selbst
+Ton
+Bild
+Vollbild
+Den ganzen Bildschirm füllen (F11)
+Schnellmodus
+Billigere Kantenglättung, kein indirektes Licht, kleinere und schärfere Sonnenschatten, gröberer Nebel und Tiefenschärfe: etwa 3 ms schneller pro Bild. Schaltet sich selbst ein, wenn der Computer nicht mitkommt, bis du hier wählst
+Weiche Blattkanten
+Glattere Blattkanten. Kronen wirken dann innen heller und flacher, und ein Wald kostet etwa 2 ms mehr pro Bild. Wirkungslos im Schnellmodus
+Bildrate anzeigen
+Bilder pro Sekunde und Millisekunden pro Bild, unten rechts
+Einstellungen werden auf diesem Computer gespeichert, nicht in der Insel. Exportierte Bilder und Filme bekommen immer volle Qualität.
+Fertig
+Version %s
+Alles auf der Insel, die Musik und die Klänge erzeugt das Programm selbst.
+Schrift: IM FELL English von Igino Marini (iginomarini.com), SIL Open Font License 1.1.
+Rindentexturen: Quaternius (quaternius.com), CC0.
+Erstellt mit Godot Engine (godotengine.org), MIT-Lizenz:
+Schließen
+Inseln speichern sich selbst, während du baust.
++\nNeue Insel
+Öffnen
+Umbenennen, kopieren oder entfernen
+Umbenennen
+Kopie anlegen
+Entfernen
+Wie soll die Insel heißen?
+%s Kopie
+%s entfernen? Sie kommt in den Papierkorb.
+Konnte nicht öffnen (%s)
+Abbrechen
+Die Insel wird als %s heruntergeladen
+Gespeichert: %s
+Die Insel wurde geöffnet
+%s geöffnet
+Insel
+Standard
+Miniatur
+Von oben
+Flacher Winkel
+Von unten
+Nahaufnahme
+Weitwinkel
+Tele
+Laubbaum
+Fichte
+Herbstbaum
+Toter Baum
+Feenbaum
+Busch
+Blühender Busch
+Farn
+Hohes Gras
+Blumen
+Klee
+Pilz
+Findling
+Kiesel
+Trittsteine
+Fels
+Baumstamm
+Stumpf
+Feuerstelle
+Fackel
+Kerzen
+Laterne
+Zelt
+Rucksack
+Truhe
+Topf
+Picknickdecke
+Spaten
+Spitzhacke
+Axt
+Hackklotz
+Flaschen
+Bücher
+Korb
+Fass
+Holzstapel
+Runder Holzstapel
+Wegweiser
+Schilf
+Seerose
+Größe
+Wie groß die Steine im Durchmesser sind
+Variation
+Wie sehr sie sich in der Größe unterscheiden
+Kantigkeit
+Abgeschliffen und rund, oder behauen mit scharfen Kanten
+Flachheit
+So hoch wie breit, oder flache Platten
+Länge
+Rund, oder doppelt so lang wie breit
+Moos
+Wie viel Moos; mehr am Wasser und unter Bäumen
+Textur
+Risse, Löcher und Kantenlinien im Stein
+Relief
+Wie tief Risse und Löcher im Licht wirken
+Höhe
+Wie hoch der Baum ist
+Wie sehr sich die Bäume in der Höhe unterscheiden
+Stamm
+Wie dick der Stamm am Fuß ist
+Krummheit
+Gerade Stämme und Äste, oder verdreht und knorrig
+Äste
+Wie viele Hauptäste vom Stamm abgehen
+Verzweigung
+Wie oft sich die Äste teilen
+Astlänge
+Wie lang die Äste sind
+Astwinkel
+Der Winkel, in dem die Äste aus dem Stamm wachsen
+Kronenform
+Spitz wie eine Fichte, rund, oder breit wie ein Schirm
+Freier Stamm
+Wie hoch die ersten Äste sitzen
+Laub
+Wie dicht die Krone ist; null ergibt einen kahlen Baum
+Blattgröße
+Wie groß die Blattbüschel sind
+Früchte
+Äpfel, Beeren oder Blüten in der Krone
+Fruchtgröße
+Wie groß die Früchte sind
+Moos oben auf den Ästen und um den Fuß; viel Moos kriecht in Flecken den Stamm hinauf bis zur ersten Gabelung
+Struktur
+Wie deutlich Maserung und Astlöcher der Rinde zu sehen sind
+Wie tief die Rinde im Licht wirkt
+Wie hoch die Fichte ist
+Wie sehr sich die Fichten in der Höhe unterscheiden
+Wie dick der Stamm ist
+Etagen
+Wie viele Astetagen die Fichte hat
+Breite
+Wie breit die Etagen sind
+Hängen
+Wie stark die Äste hängen
+Ein spitzer Kegel, oder eine rundere Spitze
+Wie hoch die untersten Äste sitzen
+Fransen
+Glatte Ränder, oder fransig und stachelig
+Ein gerader oder leicht krummer Stamm
+Wie hoch der Busch ist
+Wie sehr sich die Büsche in der Höhe unterscheiden
+Gerade oder knorrige Äste
+Wie viele Äste aus der Wurzel wachsen
+Aufrecht oder ausladend
+Wie dicht der Busch ist
+Blüten/Beeren
+Blüten oder Beeren am Busch
+Wie groß die Blüten oder Beeren sind
+Wie hoch der Farn ist
+Wedel
+Wie viele Wedel aus der Mitte wachsen
+Biegung
+Wie stark sich die Wedel nach unten biegen
+Wie breit die Wedel sind
+Wie hoch die Blumen sind
+Wie sehr sie sich in der Höhe unterscheiden
+Stiele
+Wie viele Blumen in jedem Büschel
+Blütenblätter
+Wie viele Blütenblätter jede Blume hat
+Blütengröße
+Wie groß die Blüten sind
+Wölbung
+Flach wie ein Gänseblümchen, oder gewölbt wie eine Tulpe
+Wie groß jedes Kleebüschel ist
+Wie sehr sich die Büschel unterscheiden
+Dichte
+Wie viele Blätter in einem Büschel
+Wie viele Blütenköpfe
+Wie hoch die Pilze sind
+Anzahl
+Wie viele Pilze in jeder Gruppe
+Hutbreite
+Wie breit die Hüte sind
+Hutform
+Ein flacher, gewölbter oder glockenförmiger Hut
+Punkte
+Weiße Punkte auf dem Hut, wie beim Fliegenpilz
+Wie hoch das Gras ist
+Wie sehr sich die Büschel in der Höhe unterscheiden
+Halme
+Wie viele Halme in jedem Büschel
+Gerade Halme, oder gebogen wie im Wind
+Wie breit die Halme sind
+Streuung
+Ein dichtes Büschel, oder ausgebreitet
+Samenstände
+Samenstände über den Halmen
+Grasfarbe
+Wie sehr es dem Rasen ähnelt; null behält die eigene Farbe
+Wie groß das Ding ist
+Helligkeit
+Wie hell es leuchtet
+Wie groß es ist
+Dicke
+Wie dick es ist
+Wie moosig es ist
+Pilze
+Baumpilze, die darauf wachsen
+Licht und Feuer
+Lager
+Holz und Werkzeug
+Kleinkram
+Farbe
+Farbe 2
+Holz
+Blätter
+Nadeln
+Mitte
+Blüte
+Hut
+Stiel
+Halm
+Samenstand
+Bäume
+Büsche
+Steine
+Totholz
+Am Wasser
+Gras
+Gras malen
+Pflaster
+Verlegte Pflastersteine
+Lose Steine in allen Größen
+Sand
+Sand malen
+Moos malen
+Erde
+Erde malen
+Menü
+Meine Inseln, Einstellungen und mehr (Esc)
+Rückgängig
+Wiederholen
+Leiste ausblenden (Tab)
+Boden
+Pflanzen
+Ruinen
+Dinge
+Wetter
+Licht
+Kamera
+Export
+Werkzeuge  ›
+Leiste einblenden (Tab)
+Form
+Anheben
+Den Boden anheben (Umschalt: absenken)
+Absenken
+Den Boden absenken (Umschalt: anheben)
+Glätten
+Mulden und Buckel glätten
+Ebnen
+Auf die Höhe ebnen, wo du anfängst
+Land zeichnen
+Die Insel in die Luft hinaus zeichnen (Umschalt: radieren)
+Land radieren
+Land entfernen (Umschalt: zeichnen)
+Unterseite
+Unterhöhlen
+Die Unterseite der Insel von unten wegschnitzen, bis zum hellen Fels unter der Erde. Am besten mit der Kamera unter der Insel (Umschalt: wieder aufbauen)
+Wurzeln
+Wurzeln zeichnen: auf dem Boden kriechen sie über Gras, Stein und Böden und kippen über den Rand; an der Unterseite und der Klippe hängen sie herab. Regler unten (Umschalt: Wurzeln radieren)
+Wurzeln radieren
+Die Teile der Wurzeln radieren, über die der Pinsel fährt; was von dort weiterwächst, verschwindet auch
+Wasser
+Einen Teich oder Bach graben. Wasser, das den Rand erreicht, wird zum Wasserfall (Umschalt: trocknen)
+Trocknen
+Das Wasser wegnehmen und die Mulde füllen (Umschalt: Wasser)
+Malen
+Pinsel
+Stärke
+Wie dicht das Gemalte steht
+Gruppen
+Gleichmäßig verteilt, oder in Gruppen gesammelt; Kiesel sammeln sich um die Findlinge
+Links: Werkzeug   Umschalt: umkehren   Rechts: drehen   Mitte: verschieben   Rad: zoomen   [ ]: Größe   Q E: drehen   Tab: Leiste ausblenden
+Alles unter dem Pinsel entfernen
+Werkzeuge
+Dinge entfernen
+. Ändert auch das zuletzt Gemalte
+Standardstil
+Himmel
+Zeit
+Mond
+Wolken
+Nebel
+Regen
+Schnee
+Leben
+Wind
+Glühwürmchen
+Zeit vergehen lassen
+Ein Tag dauert vier Minuten, und der Mond durchläuft seine Phasen in acht Tagen
+Tönung
+Horizont
+Unten
+Sonne
+Weiß lässt die Farbe des Tages, wie sie ist
+Umgebung
+Belichtung
+Licht zurücksetzen
+Objektiv
+Brennweite
+Fokus
+Blende
+Fertige Kameraansichten mit Winkel, Höhe, Zoom und Objektiv. Standard ist die Startansicht
+Kameraansicht
+Zoom
+Winkel
+Kamera zurücksetzen
+Zurück zur gewählten Kameraansicht, oder zu Standard, wenn keine gewählt ist. Die Drehung bleibt, wie sie ist
+Drehung
+Tempo
+Gegen den Uhrzeigersinn
+Im Uhrzeigersinn
+In welche Richtung die Kamera die Insel umkreist, von oben gesehen
+Die Welle des Tempos: zieh die Punkte, um sie zu formen
+Höhenwelle
+Die Welle der Kamera auf und ab: zieh die Punkte, um sie zu formen
+Leuchten
+Wie stark helle Flächen leuchten
+Bloom
+Lässt das ganze Bild ein wenig Licht ausstrahlen, nicht nur das Hellste
+Schwelle
+Wie hell etwas sein muss, um zu leuchten
+Lichtstrahlen
+Strahlen
+Sonnenstrahlen, die von der Sonne ausgehen, wenn sie im Bild ist
+Wie weit die Strahlen von der Sonne reichen
+Volumetrisches Licht
+Ein Dunst in der Luft, den die Sonne erhellt, sodass Licht in Bahnen zwischen Bäumen und Mauern fällt
+Licht im Dunst
+Wie hell Sonne und Mond den Dunst erleuchten
+Kontrast
+Sättigung
+Mehr oder weniger Farbe; die Tageszeit ändert sie auch
+Temperatur
+Kühler nach links, wärmer nach rechts
+Grüner nach links, magentafarbener nach rechts
+Schatten
+Lichter
+Eine Tönung in den
+; Weiß lässt sie, wie sie sind
+Objektiv und Film
+Vignette
+Dunklere Ecken
+Filmkorn
+Körnung wie auf Film
+Farbsäume
+Farben laufen zu den Ecken hin auseinander, wie bei einer einfachen Linse
+Schärfe
+Schärft die Kanten
+Umgebungsverdeckung
+Der Schatten in Ecken und dort, wo Dinge den Boden berühren
+Effekte zurücksetzen
+Skaliert das ganze Wurzelwerk: Länge, Breite und Dicke zusammen, sodass die Form gleich bleibt
+Wie weit die Wurzeln reichen
+Wie breit sie sich ausbreiten
+Wie dick sie sind
+Wie dicht die Wurzeln ihren Weg suchen: spärlich ergibt wenige lange Wurzeln, dicht ein feines Netz
+Höchstens so viele Äste an jeder Gabelung; 1 ergibt unverzweigte Wurzeln
+Abstand
+Der kleinste Abstand entlang einer Wurzel zwischen zwei Gabelungen
+Der Winkel, in dem ein neuer Ast von seiner Wurzel abgeht
+Tiefe
+Wie oft sich eine Wurzel teilen darf, Schritt für Schritt
+Windung
+Gerade, oder gewunden wie Schlangen
+Klettern
+Wie bereitwillig die Wurzeln über Mauern, Säulen und Steine klettern, statt um sie herumzugehen
+Gewicht
+Hängende Wurzeln: gerade nach unten, oder zur Seite. Auf dem Boden: wie weit sie über den Rand fallen
+Glatte gemalte Farbe, oder volle Rindentextur
+Moos oben auf den Wurzeln, wie auf den Steinen
+Wie deutlich Grate und Furchen zu sehen sind
+Wie tief die Furchen im Licht wirken
+. Ändert auch die zuletzt gezeichneten Wurzeln
+Die Farbe der Wurzeln
+Stilisiert
+Zurück zum Standardstil: dick, glatt und wenige Äste
+Größe und Länge
+Ein Standbild ohne die Leiste speichern
+Das Bild wird heruntergeladen:
+Bild gespeichert:
+Film
+Die Drehung und Höhenwelle der Kamera in einem eigenen Fenster aufnehmen, so lang wie Länge
+Der Film wird in einem eigenen Fenster aufgenommen:
+Hintergrundbild
+Eine nahtlose Schleife: eine volle Runde um die Insel mit ganzen Wellen, oder eine Höhenwelle, wenn die Kamera still steht
+Die Schleife wird aufgenommen:
+. Als Hintergrund in Lively Wallpaper verwenden.
+Filme werden in einem eigenen Fenster aufgenommen, etwa fünfmal langsamer, als der Film lang ist. Das Hintergrundbild ist eine Schleife für Lively Wallpaper (kostenlos) oder Wallpaper Engine.
+Der Browser lädt das Bild herunter. Filme und Hintergrundbilder gibt es in der Windows- und Linux-Version.
+Sinus
+Zurück zu einer einfachen Sinuswelle
+%d fps  ·  %.1f ms
+Bauen
+Mauer
+Eine Mauer am Boden entlang zeichnen; beginne oder ende an einem anderen Teil, und sie verbinden sich
+Säule
+Klicke für eine Säule
+Bogen
+Von einem Fuß zum anderen ziehen. Entlang einer Mauer wird der Bogen zu einer Öffnung darin
+Treppe
+Von der untersten Stufe nach oben ziehen
+Boden
+Steinboden auf den Grund malen, oder mehr von einem Stockwerk, auf dem du beginnst
+Obergeschoss
+Auf Treppe, Säule, Mauer oder Boden klicken und malen: ein neues Stockwerk wird darauf gelegt. Auf freiem Grund geht es eine Höhe nach oben
+Öffnungen
+Tür
+Auf eine Mauer klicken für einen Durchgang, entlang ziehen für mehr
+Fenster
+Auf eine Mauer klicken für ein Fenster, entlang ziehen für mehr
+Abreißen
+Abreißen, was unter dem Pinsel ist; Mauern werden nur dort geschnitten
+Ruine
+Alter
+Eckiger Pinsel
+Böden und Obergeschosse werden mit einem eckigen Pinsel am Raster entlang gemalt, sodass sie gerade Seiten und lange Mauern bekommen. Umschalt halten für gerade Linien (auch Mauern)
+: klicke für eins, halten und ziehen für mehr (Umschalt: entfernen
+Neumond
+Zunehmend
+Halbmond
+Vollmond
+Abnehmend
+Schnellmodus ist an: die Grafik ist im Prozessor eingebaut. Du kannst ihn unter Einstellungen ausschalten.
+Schnellmodus ist an: der Computer kam nicht mit. Du kannst ihn unter Einstellungen ausschalten.
+Die Insel erwacht. Beim ersten Mal auf einem neuen Computer dauert es ein Weilchen.
+Wähle ein Werkzeug in der Leiste und ziehe mit der linken Maustaste über die Insel.
+Halte die rechte Maustaste und ziehe, um die Insel zu drehen. Das Rad zoomt.
+Pflanzen hat Bäume, Büsche und Blumen. Klicke auf die Insel, um zu pflanzen.
+Wetter und Licht ändern die Stimmung: probier einen Abend mit Glühwürmchen.
+Wenn du zufrieden bist, speichert Export Bilder, Filme und Hintergrundbilder der Insel.
+Keine Tipps mehr
+Eckiges Haus
+Rundes Haus
+Häuser
+Dach
+Ziegel
+Stroh
+Ein Dach aus Tonziegeln
+Ein Strohdach
+. Für neue Häuser und das gewählte
+Ein Dach aus Tonziegeln. Für neue Häuser und das gewählte
+Ein Strohdach. Für neue Häuser und das gewählte
+Klicke auf den Boden für ein Haus, klicke auf ein Haus, um es zu wählen. Zieh die Griffe: rot breiter, blau tiefer, grün höher (ein Stockwerk pro 2,4 m), weiß oder das Haus selbst verschiebt es. Q E drehen es, Entf entfernt es
+Sprache
+Svenska
+English

@@ -28,8 +28,8 @@ window/size/viewport_height=900
 
 [internationalization]
 
-locale/translations=PackedStringArray("res://i18n/strings.sv.translation", "res://i18n/strings.en.translation")
-locale/fallback="sv"
+locale/translations=PackedStringArray("res://i18n/strings.sv.translation", "res://i18n/strings.en.translation", "res://i18n/strings.de.translation", "res://i18n/strings.fr.translation", "res://i18n/strings.es.translation", "res://i18n/strings.pt_BR.translation", "res://i18n/strings.it.translation", "res://i18n/strings.pl.translation", "res://i18n/strings.ru.translation", "res://i18n/strings.tr.translation", "res://i18n/strings.ja.translation", "res://i18n/strings.ko.translation", "res://i18n/strings.zh_CN.translation", "res://i18n/strings.zh_TW.translation")
+locale/fallback="en"
 
 [rendering]
 
