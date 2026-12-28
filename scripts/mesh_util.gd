@@ -12,6 +12,8 @@ static func lite() -> bool:
 
 ## The papercraft look (the `paper` shader global in project.godot): things
 ## are built with few, flat faces.
+## how lit the lamps are (weather.gd sets it each frame), for lights that follow it
+static var lamps := 0.0
 static var _paper := -1
 
 static func paper() -> bool:

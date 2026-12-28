@@ -11,7 +11,7 @@ extends Node
 ## It runs after the weather each frame, because the weather sets the fog
 ## and the glow it builds on.
 
-var glow := 0.4
+var glow := 0.6
 var glow_bloom := 0.05
 var glow_threshold := 1.0
 var rays := 0.0

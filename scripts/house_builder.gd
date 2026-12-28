@@ -61,6 +61,10 @@ static func build(data, r: Dictionary, age: float) -> Array:
 	var top := ground_min - 0.12 + float(r.height)
 	var n := storeys(float(r.height))
 	var sh := float(r.height) / n
+	var glow := SurfaceTool.new()
+	glow.begin(Mesh.PRIMITIVE_TRIANGLES)
+	var lamp := Vector3.INF
+	var centre := Vector2(r.at[0], r.at[1])
 	for k in paths.size():
 		var path: PackedVector2Array = paths[k]
 		var side_min := INF
@@ -68,6 +72,13 @@ static func build(data, r: Dictionary, age: float) -> Array:
 			side_min = minf(side_min, data.sample_height(p.x, p.y))
 		var height := top - (side_min - 0.12)
 		var holes := _holes(path, k, r.shape == "round", n, sh, height)
+		var base := side_min - 0.12
+		for h: Dictionary in holes:
+			var f := _frame_at(path, float(h.s), centre)
+			if h.sill:
+				_pane(glow, f, base, h, rng.randf())
+			elif lamp == Vector3.INF:
+				lamp = _door_lamp(st, glow, f, base)
 		# no stone above the eaves, where the roof starts
 		RuinBuilder.wall(data, path, int(r.seed) + 31 * (k + 1), height, w.z, [], w.z <= 0.0, holes, top - 0.02, st)
 		_bands(st, rng, path, r.shape == "round", ground_min - 0.12, n, sh, w.z)
@@ -75,7 +86,7 @@ static func build(data, r: Dictionary, age: float) -> Array:
 		_cone(st, roof, rng, r, top, w)
 	else:
 		_gable_roof(st, roof, rng, r, top, w)
-	return [RuinBuilder.finish(st), RuinBuilder.finish(roof)]
+	return [RuinBuilder.finish(st), RuinBuilder.finish(roof), glow.commit(), lamp]
 
 
 ## The wall lines: four sides, or a ring (closed, the first point again at
@@ -574,3 +585,88 @@ static func ridge_height(data, r: Dictionary) -> float:
 		return top + rad * tan(deg_to_rad(52.0 if thatch else 44.0))
 	var across := minf(float(r.size[0]), float(r.size[1]))
 	return top + across * 0.5 * tan(deg_to_rad(48.0 if thatch else 38.0))
+
+
+# --- light in the windows ------------------------------------------------------
+
+## Where `s` metres along a wall line lies: [point, along, out], `out` pointing
+## away from the house's middle.
+static func _frame_at(path: PackedVector2Array, s: float, centre: Vector2) -> Array:
+	var left := s
+	for k in path.size() - 1:
+		var a := path[k]
+		var b := path[k + 1]
+		var l := a.distance_to(b)
+		if left <= l or k == path.size() - 2:
+			var dir := (b - a) / maxf(l, 1e-4)
+			var p := a + dir * clampf(left, 0.0, l)
+			var out := Vector2(-dir.y, dir.x)
+			if out.dot(p - centre) < 0.0:
+				out = -out
+			return [p, dir, out]
+		left -= l
+	return [path[0], Vector2.RIGHT, Vector2.UP]
+
+
+## A pane of light in a window hole: square up to the spring, a round head
+## above, set in the middle of the wall so it shows from both sides.
+## uv: across 0..1, up 0..1; colour.r a random per window (some burn
+## brighter, some flicker), colour.g 0 for a window.
+static func _pane(glow: SurfaceTool, f: Array, base: float, h: Dictionary, rnd: float) -> void:
+	var p: Vector2 = f[0]
+	var along: Vector2 = f[1]
+	var hw := float(h.hw) * 0.98
+	var y0 := base + float(h.bottom)
+	var y1 := base + float(h.spring)
+	var top := y1 + hw
+	var at := func(x: float, y: float) -> Vector3:
+		var q := p + along * x
+		return Vector3(q.x, y, q.y)
+	var uv := func(x: float, y: float) -> Vector2: return Vector2(x / (2.0 * hw) + 0.5, (y - y0) / (top - y0))
+	var pts := [[-hw, y0], [hw, y0], [hw, y1]]
+	var steps := 6
+	for k in steps + 1:
+		var a := PI * k / steps
+		pts.append([cos(a) * hw, y1 + sin(a) * hw])
+	pts.append([-hw, y1])
+	var c := Color(rnd, 0.0, 0.0)
+	# a fan from the middle of the square part
+	var mid := [0.0, (y0 + y1) * 0.5]
+	for k in pts.size():
+		var a: Array = pts[k]
+		var b: Array = pts[(k + 1) % pts.size()]
+		for q: Array in [mid, a, b]:
+			glow.set_color(c)
+			glow.set_uv(uv.call(q[0], q[1]))
+			glow.add_vertex(at.call(q[0], q[1]))
+
+
+## A lantern on a bracket beside the door, outside: an iron arm and cap in
+## the walls' mesh, the glass in the glow mesh. Returns where its light goes.
+static func _door_lamp(st: Stones, glow: SurfaceTool, f: Array, base: float) -> Vector3:
+	var p: Vector2 = f[0]
+	var along: Vector2 = f[1]
+	var out: Vector2 = f[2]
+	var q := p + along * (RuinBuilder.DOOR_HALF + 0.3) + out * (WALL * 0.5 + 0.2)
+	var y := base + 1.85
+	var basis := Basis(Vector3(along.x, 0.0, along.y), Vector3.UP, Vector3(out.x, 0.0, out.y))
+	var iron := Color(0.16, 0.14, 0.13, 0.0)
+	var wall_p := p + along * (RuinBuilder.DOOR_HALF + 0.3) + out * (WALL * 0.5)
+	RuinBuilder.block(st, Vector3((wall_p.x + q.x) * 0.5, y + 0.3, (wall_p.y + q.y) * 0.5), basis, Vector3(0.04, 0.04, 0.24), iron, 0.0)
+	RuinBuilder.block(st, Vector3(q.x, y + 0.2, q.y), basis, Vector3(0.2, 0.05, 0.2), iron, 0.0)
+	RuinBuilder.block(st, Vector3(q.x, y - 0.12, q.y), basis, Vector3(0.17, 0.04, 0.17), iron, 0.0)
+	# the glass: a box 0.13 wide, 0.26 high, every face lit
+	var c := Color(0.5, 1.0, 0.0)
+	var hx := Vector3(along.x, 0.0, along.y) * 0.065
+	var hz := Vector3(out.x, 0.0, out.y) * 0.065
+	var lo := Vector3(q.x, y - 0.1, q.y)
+	var up := Vector3(0.0, 0.27, 0.0)
+	var ring := [lo - hx - hz, lo + hx - hz, lo + hx + hz, lo - hx + hz]
+	for k in 4:
+		var a: Vector3 = ring[k]
+		var b: Vector3 = ring[(k + 1) % 4]
+		for v in [a, b, b + up, a, b + up, a + up]:
+			glow.set_color(c)
+			glow.set_uv(Vector2(0.5, 0.5))
+			glow.add_vertex(v)
+	return Vector3(q.x, y + 0.05, q.y)

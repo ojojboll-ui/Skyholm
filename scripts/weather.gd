@@ -51,6 +51,7 @@ var sky_mat: ShaderMaterial
 var sun: DirectionalLight3D
 var moon: DirectionalLight3D
 var night := 0.0                 # 0 day .. 1 deep night, for anyone who asks
+var lamps := 0.0                 # 0 .. 1 how lit the windows and door lanterns are
 
 var _cloud_mat: ShaderMaterial
 var _cloud_holder: Node3D
@@ -171,6 +172,10 @@ func apply() -> void:
 	var pal := _palette(e)
 	var overcast := clampf(maxf(rain, snow * 0.8) + maxf(clouds - 0.75, 0.0) * 0.8, 0.0, 1.0)
 	night = 1.0 - smoothstep(-14.0, 2.0, e)
+	# the lamps in the windows are lit from late afternoon, and on a dark day
+	lamps = maxf(1.0 - smoothstep(-3.0, 9.0, e), overcast * 0.35)
+	RenderingServer.global_shader_parameter_set("lamps", lamps)
+	MeshUtil.lamps = lamps
 
 	# sun: comes round from the east, its light dimmed by overcast
 	var azimuth := 125.0 + (hour - 12.0) * 15.0

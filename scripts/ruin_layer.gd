@@ -13,6 +13,7 @@ extends Node3D
 ## and what is left either side stays as two walls.
 
 const RuinBuilder := preload("res://scripts/ruin_builder.gd")
+const MeshUtil := preload("res://scripts/mesh_util.gd")
 const HouseBuilder := preload("res://scripts/house_builder.gd")
 
 ## The age changed (the dial, or undo and redo putting an older one back).
@@ -909,6 +910,7 @@ func _rebuild(r: Dictionary) -> void:
 				roof.material_override = roof_material
 				node.add_child(roof)
 			roof.mesh = parts[1]
+			_house_lights(node, parts)
 
 
 ## The doorways the arches set into this wall cut through it.
@@ -1042,3 +1044,45 @@ static func _sampled(path: PackedVector2Array, step: float) -> PackedVector2Arra
 	if path.size() > 0:
 		out.append(path[path.size() - 1])
 	return out
+
+
+## The lit panes of a house's windows and its door lantern (house_builder:
+## _pane, _door_lamp), and the lantern's small light, all following the
+## weather's `lamps`.
+static var _window_mat: ShaderMaterial
+
+func _house_lights(node: Node3D, parts: Array) -> void:
+	var panes: MeshInstance3D = node.get_node_or_null("Windows")
+	if panes == null:
+		panes = MeshInstance3D.new()
+		panes.name = "Windows"
+		panes.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		if _window_mat == null:
+			_window_mat = ShaderMaterial.new()
+			_window_mat.shader = load("res://shaders/window_glow.gdshader")
+		panes.material_override = _window_mat
+		node.add_child(panes)
+	panes.mesh = parts[2] if parts.size() > 2 else null
+	var lamp: OmniLight3D = node.get_node_or_null("DoorLamp")
+	var at: Vector3 = parts[3] if parts.size() > 3 else Vector3.INF
+	if at == Vector3.INF:
+		if lamp != null:
+			lamp.queue_free()
+		return
+	if lamp == null:
+		lamp = LampLight.new()
+		lamp.name = "DoorLamp"
+		lamp.light_color = Color(1.0, 0.64, 0.32)
+		lamp.omni_range = 3.2
+		lamp.omni_attenuation = 1.4
+		lamp.shadow_enabled = false
+		node.add_child(lamp)
+	lamp.position = node.to_local(at) if node.is_inside_tree() else at - node.position
+
+
+## A light that comes on with the weather's lamps.
+class LampLight extends OmniLight3D:
+	func _process(_dt: float) -> void:
+		var l := MeshUtil.lamps
+		light_energy = 1.3 * l
+		visible = l > 0.02

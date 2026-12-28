@@ -54,6 +54,10 @@ paper={
 "type": "float",
 "value": 1.0
 }
+lamps={
+"type": "float",
+"value": 0.0
+}
 snow_cover={
 "type": "float",
 "value": 0.0
