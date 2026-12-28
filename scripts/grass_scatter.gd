@@ -5,7 +5,11 @@ extends RefCounted
 ## thin the lawn without rebuilding anything here.
 
 const IslandData := preload("res://scripts/island_data.gd")
-const SPACING := 0.1
+const SPACING := 0.12
+## Where the clumps grow: noise over the lawn, cut at PATCH_CUT.
+const PATCH_FREQ := 0.45
+const PATCH_CUT := 0.12
+static var _patches: FastNoiseLite
 
 static var _clump: ArrayMesh
 
@@ -23,17 +27,30 @@ static func build_tile(ti: int, tj: int, material: Material) -> MultiMeshInstanc
 	if _clump == null:
 		_clump = _clump_mesh()
 	mm.mesh = _clump
-	mm.instance_count = n * n
-	var k := 0
+	if _patches == null:
+		_patches = FastNoiseLite.new()
+		_patches.seed = 7
+		_patches.frequency = PATCH_FREQ
+	# papercraft: the grass grows in clumps and patches, not as a fur over the
+	# whole lawn; the painted ground does the rest
+	var at: Array[Transform3D] = []
+	var data: Array[Color] = []
 	for j in n:
 		for i in n:
 			var x := x0 + (i + rng.randf()) * SPACING
 			var z := z0 + (j + rng.randf()) * SPACING
 			var basis := Basis(Vector3.UP, rng.randf() * TAU) * Basis.from_scale(Vector3(rng.randf_range(0.8, 1.2), 1.0, rng.randf_range(0.8, 1.2)))
-			mm.set_instance_transform(k, Transform3D(basis, Vector3(x, 0.0, z)))
+			var grow := rng.randf()
+			var tall := rng.randf()
+			if _patches.get_noise_2d(x, z) < PATCH_CUT:
+				continue
+			at.append(Transform3D(basis, Vector3(x, 0.0, z)))
 			# root position, chance to grow, and height variation
-			mm.set_instance_custom_data(k, Color(x, z, rng.randf(), rng.randf()))
-			k += 1
+			data.append(Color(x, z, grow, tall))
+	mm.instance_count = at.size()
+	for k in at.size():
+		mm.set_instance_transform(k, at[k])
+		mm.set_instance_custom_data(k, data[k])
 	var node := MultiMeshInstance3D.new()
 	node.multimesh = mm
 	node.material_override = material

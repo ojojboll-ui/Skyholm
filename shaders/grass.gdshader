@@ -8,6 +8,7 @@ render_mode cull_disabled, world_vertex_coords, diffuse_lambert_wrap;
 // below, darker at the root, so a tuft fades into the soil it stands in.
 
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/paper_light.gdshaderinc"
 
 // r surface height, g distance to coast, b occupied, a grass weight
 uniform sampler2D terrain : filter_linear, repeat_disable;

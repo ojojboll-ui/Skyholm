@@ -5,6 +5,7 @@
 // colour.g is a per-card random for hue and flutter.
 
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/paper_light.gdshaderinc"
 
 THING_UNIFORM vec3 leaf_color = vec3(0.46, 0.66, 0.20);
 THING_UNIFORM float needles = 0.0;
@@ -63,15 +64,19 @@ void fragment() {
 #endif
 
 	// the tree's own colour: sunlit at the crown's skin, deep and cool inside
-	vec3 light = srgb(leaf_color);
-	vec3 dark = light * vec3(0.22, 0.34, 0.42);
-	vec3 warm = light * vec3(1.3, 1.08, 0.8) + vec3(0.04, 0.03, 0.0);
-	vec3 col = mix(dark, light, smoothstep(0.15, 0.95, outer));
+	vec3 leaf_lit = srgb(leaf_color);
+	vec3 dark = leaf_lit * vec3(0.22, 0.34, 0.42);
+	vec3 warm = leaf_lit * vec3(1.3, 1.08, 0.8) + vec3(0.04, 0.03, 0.0);
+	vec3 col = mix(dark, leaf_lit, smoothstep(0.15, 0.95, outer));
 	col = mix(col, warm, rnd * rnd * 0.35 * outer);
+	if (papered()) {
+		// three tones by depth in the crown, cut, not blended
+		col = mix(mix(leaf_lit * vec3(0.45, 0.55, 0.62), leaf_lit, step(0.45, outer)), warm, step(0.8, outer + rnd * 0.15));
+	}
 	ALBEDO = weathered(col, snow_on(normalize(wnormal).y * 0.8 + outer * 0.3, wleaf), wleaf);
 
 	NORMAL = normalize((VIEW_MATRIX * vec4(normalize(wnormal), 0.0)).xyz);
 	ROUGHNESS = weathered_rough(0.75, 0.0);
 	SPECULAR = weathered_spec(0.3, 0.0);
-	BACKLIGHT = light * 0.8 * (0.3 + 0.7 * outer);
+	BACKLIGHT = leaf_lit * 0.8 * (0.3 + 0.7 * outer);
 }

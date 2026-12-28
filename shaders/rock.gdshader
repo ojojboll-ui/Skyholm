@@ -11,6 +11,7 @@ render_mode cull_back;
 // a tree's shade there is more), and how much fine texture.
 
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/paper_light.gdshaderinc"
 
 uniform sampler2D albedo_tex : source_color, hint_default_white, filter_linear_mipmap_anisotropic;
 uniform bool use_tex = false;
@@ -41,6 +42,22 @@ void vertex() {
 }
 
 void fragment() {
+	if (papered()) {
+		vec3 fn = (INV_VIEW_MATRIX * vec4(facet_normal(VERTEX), 0.0)).xyz;
+		vec3 col = srgb(stone) * 0.8 * tint;
+		// each face a touch its own tone, lighter the more it faces the sky
+		col *= 0.92 + 0.14 * hash13(floor(fn * 3.0 + 0.5) + floor(opos * 0.5)) + 0.08 * fn.y;
+		float wet_moss = clamp(moss_amount + moss_boost * 0.45, 0.0, 1.2);
+		float m = paper_moss(wpos, smoothstep(0.4, 0.85, fn.y) * wet_moss * 1.3 + (moss_field(wpos) - 0.5) * 0.5 - 0.1);
+		col = mix(col, srgb(MOSS_P) * 0.9, m * step(0.02, wet_moss));
+		float foot = 1.0 - cut(0.06, wpos.y - ground_y + (fbm3(wpos * 2.0) - 0.5) * 0.12);
+		col = mix(col, srgb(EARTH_1), foot);
+		NORMAL = facet_normal(VERTEX);
+		float snow = snow_on(fn.y, wpos);
+		ALBEDO = weathered(col, snow, wpos);
+		ROUGHNESS = weathered_rough(1.0, snow);
+		SPECULAR = weathered_spec(0.1, snow);
+	} else {
 	vec3 wn = normalize((INV_VIEW_MATRIX * vec4(NORMAL, 0.0)).xyz);
 	float amount = 0.25 + 0.75 * texture_amount;
 	// how much this stone shows its ridges: none on a worn one (Kantighet at
@@ -155,4 +172,5 @@ void fragment() {
 	ALBEDO = weathered(col, snow, wpos);
 	ROUGHNESS = weathered_rough(mix(0.95, 0.85, moss), snow);
 	SPECULAR = weathered_spec(0.14, snow);
+	}
 }

@@ -6,6 +6,7 @@ render_mode cull_back;
 // uv.x is the depth below the rim in meters.
 
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/paper_light.gdshaderinc"
 
 varying vec3 wpos;
 varying float rim_depth;
@@ -20,6 +21,36 @@ float rock_bump(vec3 p) {
 }
 
 void fragment() {
+	if (papered()) {
+		vec3 fn = (INV_VIEW_MATRIX * vec4(facet_normal(VERTEX), 0.0)).xyz;
+		// broad strata, each a tone of the earth ramp, cooler as it hangs deeper
+		float strata = wpos.y * 0.85 + (fbm2(wpos.xz * 0.15) - 0.5) * 2.0;
+		float pick = hash12(vec2(floor(strata), 3.1));
+		vec3 rock = pick < 0.33 ? EARTH_2 : (pick < 0.66 ? mix(EARTH_2, EARTH_3, 0.6) : mix(EARTH_2, STONE_2, 0.55));
+		rock = srgb(rock);
+		rock = mix(rock, rock * srgb(vec3(0.7, 0.74, 0.9)), smoothstep(-2.0, -9.0, wpos.y));
+		float wz = smoothstep(0.3, 0.7, abs(fn.z) / max(abs(fn.x) + abs(fn.z), 1e-4));
+		float round_rim = wz > 0.5 ? wpos.x : wpos.z;
+		// the soil band under the grass, its foot cut in a wavy line
+		float depth_here = 0.45 + 0.35 * (vnoise2(vec2(round_rim * 0.8, 3.0)) - 0.5);
+		float soil_amt = 1.0 - cut(depth_here, rim_depth);
+		vec3 col = mix(rock, srgb(EARTH_1), soil_amt);
+		// grass hanging over the rim in a row of teeth
+		float teeth = vnoise2(vec2(round_rim * 9.0, 0.5)) * 0.7 + vnoise2(vec2(round_rim * 3.0, 2.5)) * 0.3;
+		float reach = 0.05 + 0.2 * teeth * teeth * teeth;
+		float hang = 1.0 - cut(reach, rim_depth);
+		col = mix(col, grass_tint(wpos.xz) * 0.8, hang);
+		// moss on the ledges
+		float m = paper_moss(wpos, smoothstep(0.3, 0.8, fn.y) + (moss_field(wpos) - 0.5) * 0.6 - 0.1);
+		col = mix(col, srgb(MOSS_P) * 0.85, m * (1.0 - soil_amt) * (1.0 - hang));
+		// the overhang underneath sees little sky
+		col *= mix(0.7, 1.0, smoothstep(-0.7, 0.3, fn.y));
+		NORMAL = facet_normal(VERTEX);
+		float snow = snow_on(fn.y, wpos);
+		ALBEDO = weathered(col, snow, wpos);
+		ROUGHNESS = weathered_rough(1.0, snow);
+		SPECULAR = weathered_spec(0.1, snow);
+	} else {
 	vec3 wn = normalize((INV_VIEW_MATRIX * vec4(NORMAL, 0.0)).xyz);
 
 	float thickness = 0.8 + 0.7 * fbm2(wpos.xz * 0.12 + vec2(4.0, 2.0));
@@ -85,4 +116,5 @@ void fragment() {
 	ALBEDO = weathered(col * 0.88, snow, wpos);
 	ROUGHNESS = weathered_rough(0.92, snow);
 	SPECULAR = weathered_spec(0.25, snow);
+	}
 }

@@ -9,6 +9,7 @@ render_mode cull_back;
 // the root hangs free.
 
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/paper_light.gdshaderinc"
 
 uniform sampler2D albedo_tex : source_color, filter_linear_mipmap_anisotropic;
 uniform sampler2D normal_tex : hint_normal, filter_linear_mipmap;
@@ -37,6 +38,17 @@ void vertex() {
 }
 
 void fragment() {
+	if (papered()) {
+		vec3 fn = (INV_VIEW_MATRIX * vec4(facet_normal(VERTEX), 0.0)).xyz;
+		vec3 col = srgb(tint);
+		col = mix(col, srgb(EARTH_1), (1.0 - cut(0.12, along)) * hanging * 0.8);
+		col = mix(col, srgb(MOSS_P) * 0.85, paper_moss(wpos, smoothstep(0.4, 0.85, fn.y) * moss_amount * (1.0 - hanging * 0.7) * 1.4) * step(0.01, moss_amount));
+		NORMAL = facet_normal(VERTEX);
+		float snow = snow_on(fn.y, wpos);
+		ALBEDO = weathered(col, snow, wpos);
+		ROUGHNESS = weathered_rough(1.0, snow);
+		SPECULAR = weathered_spec(0.1, snow);
+	} else {
 	vec3 wn = normalize((INV_VIEW_MATRIX * vec4(NORMAL, 0.0)).xyz);
 	vec3 base = srgb(tint);
 	vec3 tex = texture(albedo_tex, UV).rgb;
@@ -73,4 +85,5 @@ void fragment() {
 	NORMAL_MAP_DEPTH = mix(0.7, 1.8, bark) * relief * 2.0;
 	ROUGHNESS = weathered_rough(0.85, snow);
 	SPECULAR = weathered_spec(0.25, snow);
+	}
 }

@@ -32,7 +32,7 @@ var goal_distance := distance
 # lens
 var focal_mm := 62.0          # on a 24 mm high frame; 62 mm is the old 22° view
 var focus_offset := 0.0       # metres nearer (−) or further (+) than the orbit target
-var aperture := 0.5           # 0 everything sharp .. 1 a very shallow miniature
+var aperture := 0.0           # 0 everything sharp .. 1 a very shallow miniature
 
 # spin
 var spin_speed := 0.0         # mean speed, degrees per second

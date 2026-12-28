@@ -5,6 +5,7 @@ render_mode cull_disabled, diffuse_lambert_wrap;
 // heads); uv.y runs up each stem, so the tips sway and the roots stay put.
 
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/paper_light.gdshaderinc"
 
 THING_UNIFORM vec3 tint = vec3(1.0);
 THING_UNIFORM float height = 1.0;

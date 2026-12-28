@@ -12,6 +12,7 @@ render_mode cull_back;
 // Every material is lighter on top and darker toward the ground, as painted.
 
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/paper_light.gdshaderinc"
 
 THING_UNIFORM vec3 color_a = vec3(0.6, 0.4, 0.3);
 THING_UNIFORM vec3 color_b = vec3(0.5, 0.5, 0.5);
@@ -135,4 +136,5 @@ void fragment() {
 	ROUGHNESS = weathered_rough(rough, snow);
 	SPECULAR = weathered_spec(spec, snow);
 	METALLIC = metal;
+	NORMAL = paper_normal(NORMAL, VERTEX);
 }

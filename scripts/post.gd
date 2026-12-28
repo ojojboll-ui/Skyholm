@@ -29,6 +29,11 @@ var vignette := 0.25
 var grain := 0.0
 var aberration := 0.0
 var sharpen := 0.0
+## The papercraft finish: the ink line round every piece (ink.gdshader) and
+## the paper grain over the picture (post.gdshader).
+var ink := 1.0
+var ink_width := 1.0
+var paper_grain := 0.5
 ## Snabbläge, for slower machines: cheaper edges (FXAA instead of MSAA), no
 ## indirect light bounce (SSIL), a smaller and less soft sun shadow, a coarser
 ## grid for the mist and the volumetric light, and a cheaper depth of field.
@@ -57,7 +62,7 @@ const TreeBuilder := preload("res://scripts/tree_builder.gd")
 
 const SETTINGS := ["glow", "glow_bloom", "glow_threshold", "rays", "ray_length", "volume", "volume_glow",
 	"occlusion", "contrast", "brightness", "temperature", "tint", "shadow_tint", "highlight_tint",
-	"vignette", "grain", "aberration", "sharpen"]
+	"vignette", "grain", "aberration", "sharpen", "ink", "ink_width", "paper_grain"]
 
 var material: ShaderMaterial
 var weather
@@ -65,6 +70,8 @@ var rig
 var _layer: CanvasLayer
 var _shafts: MeshInstance3D
 var _shafts_mat: ShaderMaterial
+var _ink: MeshInstance3D
+var _ink_mat: ShaderMaterial
 var _haze: FogVolume
 var _haze_mat: FogMaterial
 var _lite := false   # no volumetric fog (MeshUtil.lite)
@@ -88,6 +95,16 @@ func setup(weather_node, rig_node) -> void:
 	_shafts.extra_cull_margin = 16384.0
 	_shafts.position = Vector3(0.0, 0.0, -1.0)
 	rig.camera.add_child(_shafts)
+	_ink_mat = ShaderMaterial.new()
+	_ink_mat.shader = load("res://shaders/ink.gdshader")
+	_ink_mat.render_priority = 99
+	_ink = MeshInstance3D.new()
+	_ink.mesh = QuadMesh.new()
+	_ink.material_override = _ink_mat
+	_ink.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	_ink.extra_cull_margin = 16384.0
+	_ink.position = Vector3(0.0, 0.0, -1.0)
+	rig.camera.add_child(_ink)
 	_lite = RenderingServer.get_current_rendering_method() == "gl_compatibility"
 	# the haze for the volumetric light: a box of air round the island only,
 	# so the air between the camera and the island stays clear
@@ -168,6 +185,10 @@ func apply() -> void:
 	material.set_shader_parameter("grain", grain)
 	material.set_shader_parameter("aberration", aberration)
 	material.set_shader_parameter("sharpen", sharpen)
+	material.set_shader_parameter("paper_grain", paper_grain)
+	_ink.visible = ink > 0.01
+	_ink_mat.set_shader_parameter("ink", ink)
+	_ink_mat.set_shader_parameter("width", ink_width)
 
 
 ## The renderer's own settings Snabbläge lowers (full: as in project.godot),

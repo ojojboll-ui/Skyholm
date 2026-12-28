@@ -126,9 +126,72 @@ float fbm3(vec3 p) {
 	return s / 0.9375;
 }
 
+// ---- Papercraft (the low-poly look) ----
+// paper 1: every surface is folded paper. One flat tone per face (the
+// normal of the face itself, from screen derivatives, not the smoothed one),
+// colours from short ramps with clean cut edges instead of fine noise, and
+// the light in three steps (paper_light.gdshaderinc). paper 0: the old
+// painted look, kept while the two are compared.
+global uniform float paper;
+
+bool papered() {
+	return paper > 0.5;
+}
+
+// The normal of the face being drawn, in view space, turned to the camera.
+vec3 facet_normal(vec3 v) {
+	vec3 n = normalize(cross(dFdx(v), dFdy(v)));
+	return dot(n, v) > 0.0 ? -n : n;
+}
+
+// A view-space normal folded flat when papered.
+vec3 paper_normal(vec3 n, vec3 v) {
+	return papered() ? facet_normal(v) : n;
+}
+
+// A clean cut between two colours where f crosses e: sharp as a paper edge,
+// but a pixel wide so it does not crawl.
+float cut(float e, float f) {
+	float w = max(fwidth(f), 1e-4);
+	return smoothstep(e - w, e + w, f);
+}
+
+// The palette: short ramps, dark to light (sRGB, made linear by srgb()).
+const vec3 MEADOW_0 = vec3(0.184, 0.290, 0.227);   // #2F4A3A
+const vec3 MEADOW_1 = vec3(0.306, 0.478, 0.271);   // #4E7A45
+const vec3 MEADOW_2 = vec3(0.498, 0.651, 0.314);   // #7FA650
+const vec3 MEADOW_3 = vec3(0.725, 0.784, 0.451);   // #B9C873
+const vec3 MOSS_P = vec3(0.420, 0.545, 0.243);     // #6B8B3E
+const vec3 STONE_0 = vec3(0.290, 0.290, 0.361);    // #4A4A5C
+const vec3 STONE_1 = vec3(0.486, 0.478, 0.525);    // #7C7A86
+const vec3 STONE_2 = vec3(0.663, 0.639, 0.604);    // #A9A39A
+const vec3 STONE_3 = vec3(0.847, 0.812, 0.737);    // #D8CFBC
+const vec3 EARTH_0 = vec3(0.227, 0.165, 0.200);    // #3A2A33
+const vec3 EARTH_1 = vec3(0.420, 0.290, 0.243);    // #6B4A3E
+const vec3 EARTH_2 = vec3(0.612, 0.420, 0.310);    // #9C6B4F
+const vec3 EARTH_3 = vec3(0.788, 0.604, 0.420);    // #C99A6B
+const vec3 SAND_P = vec3(0.886, 0.792, 0.596);     // #E2CA98
+
+// The lawn on paper: three greens in broad patches with cut edges.
+vec3 paper_grass(vec2 xz) {
+	float broad = fbm2(xz * 0.13);
+	float dry = fbm2(xz * 0.45 + vec2(3.7, 1.1));
+	vec3 c = mix(MEADOW_1, MEADOW_2, cut(0.5, broad));
+	c = mix(c, MEADOW_3, cut(0.66, dry) * 0.8);
+	return srgb(c);
+}
+
+// Moss on paper: one sage, cut where `cover` passes a ragged line.
+float paper_moss(vec3 wp, float cover) {
+	return cut(0.5, cover + (fbm3(wp * 1.2) - 0.5) * 0.35);
+}
+
 // Grass colour for a spot on the island. The ground under the blades and the
 // blades themselves both read it, so they always agree.
 vec3 grass_tint(vec2 xz) {
+	if (papered()) {
+		return paper_grass(xz);
+	}
 	float broad = fbm2(xz * 0.16);
 	float dry = fbm2(xz * 0.7 + vec2(3.7, 1.1));
 	vec3 lush = vec3(0.30, 0.52, 0.14);
@@ -145,6 +208,9 @@ float moss_field(vec3 wp) {
 }
 
 vec3 moss_tint(vec3 wp) {
+	if (papered()) {
+		return srgb(MOSS_P);
+	}
 	float n = fbm3(wp * 1.7);
 	return srgb(mix(vec3(0.30, 0.44, 0.12), vec3(0.46, 0.55, 0.16), n));
 }

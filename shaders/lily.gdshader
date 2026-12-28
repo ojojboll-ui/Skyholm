@@ -5,6 +5,7 @@ render_mode cull_disabled;
 // run out from the centre. Vertex colour: rgb colour, a = 1 on the pad.
 
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/paper_light.gdshaderinc"
 
 THING_UNIFORM vec3 tint = vec3(1.0);
 THING_UNIFORM float height = 1.0;

@@ -6,6 +6,7 @@ render_mode cull_disabled;
 // little black come from noise in the fish's own coordinates.
 
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/paper_light.gdshaderinc"
 
 THING_UNIFORM float seed = 0.0;
 THING_UNIFORM float swim = 1.0;

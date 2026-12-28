@@ -8,6 +8,7 @@ render_mode cull_back;
 // cross-dissolve.
 
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/paper_light.gdshaderinc"
 
 varying vec3 wpos;
 varying vec4 weights;
@@ -60,6 +61,60 @@ float view_bid(vec2 p, float facing, float loose, float laid) {
 }
 
 void fragment() {
+	if (papered()) {
+		vec2 xz = wpos.xz;
+		vec3 fn = (INV_VIEW_MATRIX * vec4(facet_normal(VERTEX), 0.0)).xyz;
+		float w_rocks = clamp(rocks, 0.0, 1.0);
+		float w_grass = max(0.0, 1.0 - (weights.r + weights.g + weights.b + weights.a + w_rocks));
+		// each painted material bids with its weight and a broad wobble; the
+		// highest shows, with a clean cut between them, like cut paper laid over
+		float best = w_grass + (fbm2(xz * 0.9 + vec2(9.2, 1.0)) - 0.5) * 0.5;
+		vec3 col = grass_tint(xz);
+		float s = weights.r + (fbm2(xz * 1.1 + vec2(1.3, 4.0)) - 0.5) * 0.5;
+		if (weights.r > 0.01) {
+			vec3 cb = cobbles(xz / 0.45);
+			vec3 c = mix(srgb(STONE_2), srgb(STONE_3), step(0.5, cb.y) * 0.5);
+			c = mix(srgb(STONE_1) * 0.8, c, cut(0.06, cb.x));
+			float k = cut(0.0, s - best);
+			col = mix(col, c, k);
+			best = max(best, s);
+		}
+		s = weights.g + (fbm2(xz * 0.8 + vec2(7.1, 2.0)) - 0.5) * 0.5;
+		if (weights.g > 0.01) {
+			col = mix(col, srgb(SAND_P), cut(0.0, s - best));
+			best = max(best, s);
+		}
+		s = weights.b + (fbm2(xz * 1.2 + vec2(3.9, 8.0)) - 0.5) * 0.5;
+		if (weights.b > 0.01) {
+			col = mix(col, srgb(MOSS_P), cut(0.0, s - best));
+			best = max(best, s);
+		}
+		s = weights.a + (fbm2(xz * 1.0 + vec2(5.5, 6.0)) - 0.5) * 0.5;
+		if (weights.a > 0.01) {
+			col = mix(col, srgb(EARTH_2), cut(0.0, s - best));
+			best = max(best, s);
+		}
+		if (w_rocks > 0.01) {
+			vec2 ls = loose_stones(xz);
+			vec3 c = mix(srgb(EARTH_1), mix(srgb(STONE_1), srgb(STONE_2), step(0.5, ls.y)), cut(0.12, ls.x));
+			s = w_rocks + (fbm2(xz * 1.3 + vec2(2.7, 3.1)) - 0.5) * 0.4;
+			col = mix(col, c, cut(0.0, s - best));
+		}
+		// under water a soft bed, just above it a damp bank
+		float above = wpos.y - wet.x;
+		float has_water = step(0.001, wet.y);
+		float under = has_water * (1.0 - cut(0.0, above));
+		float damp = has_water * (1.0 - cut(0.18, above));
+		col = mix(col, srgb(EARTH_1), under);
+		col *= mix(1.0, 0.7, damp * (1.0 - under));
+		col *= mix(0.88, 1.0, smoothstep(0.0, 0.6, coast));
+		NORMAL = facet_normal(VERTEX);
+		float dry = 1.0 - under;
+		float snow = snow_on(fn.y, wpos);
+		ALBEDO = mix(col, weathered(col, snow, wpos), dry);
+		ROUGHNESS = mix(1.0, 0.45, damp * (1.0 - under));
+		SPECULAR = mix(0.1, weathered_spec(0.1, snow), dry);
+	} else {
 	vec2 xz = wpos.xz;
 	// Stones are laid out across the face they sit on: seen from above on
 	// gentle ground, from the side on hillsides, so they never smear. Where
@@ -249,4 +304,5 @@ void fragment() {
 	ROUGHNESS = mix(mix(mix(0.95, 0.8, stone_amt), 0.98, loose_amt), 0.45, damp * (1.0 - under));
 	ROUGHNESS = mix(ROUGHNESS, weathered_rough(ROUGHNESS, snow), dry);
 	SPECULAR = mix(mix(0.3, 0.12, loose_amt), weathered_spec(mix(0.3, 0.12, loose_amt), snow), dry);
+	}
 }

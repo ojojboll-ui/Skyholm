@@ -8,6 +8,7 @@ render_mode cull_disabled, diffuse_lambert_wrap;
 // (a); the colours themselves are per plant, from the panel's pickers.
 
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/paper_light.gdshaderinc"
 
 THING_UNIFORM vec3 color_a = vec3(0.3, 0.52, 0.16);   // leaves and stems
 THING_UNIFORM vec3 color_b = vec3(0.85, 0.5, 0.7);    // petals, caps

@@ -8,6 +8,7 @@ render_mode cull_back;
 // down the slope, greying and darkening as it ages; wood its grain.
 
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/paper_light.gdshaderinc"
 
 uniform float age = 0.4;
 
@@ -20,6 +21,26 @@ void vertex() {
 }
 
 void fragment() {
+	if (papered()) {
+		vec3 fn = (INV_VIEW_MATRIX * vec4(facet_normal(VERTEX), 0.0)).xyz;
+		vec3 col = srgb(tint.rgb);
+		if (tint.a > 0.75) {
+			// clay, lichen on the upper faces as it ages
+			float lichen = paper_moss(wpos, (fbm3(wpos * 1.4 + 3.0) - 0.25) * smoothstep(0.1, 0.7, age) * smoothstep(0.2, 0.7, fn.y) * 1.6);
+			col = mix(col, srgb(MOSS_P) * 0.95, lichen);
+		} else if (tint.a > 0.25) {
+			// straw greys with age, moss in patches on an old roof
+			col = mix(col, srgb(vec3(0.55, 0.5, 0.42)), smoothstep(0.1, 0.9, age) * 0.6);
+			col = mix(col, srgb(MOSS_P) * 0.85, paper_moss(wpos, (fbm3(wpos * 1.2) - 0.2) * smoothstep(0.3, 0.9, age) * 1.5));
+		} else {
+			col = mix(col, srgb(vec3(0.42, 0.4, 0.36)), age * 0.4);
+		}
+		NORMAL = facet_normal(VERTEX);
+		float snow = snow_on(fn.y, wpos);
+		ALBEDO = weathered(col, snow, wpos);
+		ROUGHNESS = weathered_rough(1.0, snow);
+		SPECULAR = weathered_spec(0.1, snow);
+	} else {
 	vec3 wn = normalize((INV_VIEW_MATRIX * vec4(NORMAL, 0.0)).xyz);
 	vec3 col = srgb(tint.rgb);
 	float rough = 0.8;
@@ -68,4 +89,5 @@ void fragment() {
 	ALBEDO = weathered(col, snow, wpos);
 	ROUGHNESS = weathered_rough(rough, snow);
 	SPECULAR = weathered_spec(0.25, snow);
+	}
 }

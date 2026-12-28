@@ -7,6 +7,7 @@ render_mode cull_back;
 // top and in the grooves.
 
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/paper_light.gdshaderinc"
 
 THING_UNIFORM vec3 bark_color = vec3(0.42, 0.32, 0.24);
 THING_UNIFORM vec3 wood_color = vec3(0.86, 0.68, 0.45);
@@ -21,6 +22,35 @@ void vertex() {
 }
 
 void fragment() {
+	if (papered()) {
+		vec3 fn = (INV_VIEW_MATRIX * vec4(facet_normal(VERTEX), 0.0)).xyz;
+		float kind = vcol.g;
+		float groove = vcol.r;
+		vec3 col;
+		if (kind < 0.15) {
+			col = srgb(bark_color) * mix(0.85, 1.08, vcol.b) * mix(1.0, 0.55, cut(0.5, groove));
+		} else if (kind < 0.56) {
+			col = srgb(mix(bark_color, wood_color, 0.3));
+		} else if (kind < 0.69) {
+			col = srgb(bark_color) * mix(0.88, 1.08, vcol.b) * mix(1.0, 0.55, cut(0.5, groove));
+			col = mix(col, srgb(mix(bark_color, wood_color, 0.6)), cut(0.5, 1.0 - vcol.a));
+		} else if (kind < 0.87) {
+			col = srgb(wood_color) * (0.94 + 0.1 * vcol.b);
+		} else {
+			// a cut end: a few rings
+			float r = length(UV);
+			float s = fract(r * 3.0);
+			col = srgb(wood_color) * mix(1.0, 0.82, cut(0.8, s));
+		}
+		if (kind < 0.15) {
+			col = mix(col, srgb(MOSS_P) * 0.85, paper_moss(wpos, smoothstep(0.4, 0.85, fn.y) * moss * 1.4 + (moss_field(wpos) - 0.5) * 0.5 - 0.1) * step(0.01, moss));
+		}
+		NORMAL = facet_normal(VERTEX);
+		float snow = snow_on(fn.y, wpos);
+		ALBEDO = weathered(col, snow, wpos);
+		ROUGHNESS = weathered_rough(1.0, snow);
+		SPECULAR = weathered_spec(0.1, snow);
+	} else {
 	vec3 wn = normalize((INV_VIEW_MATRIX * vec4(NORMAL, 0.0)).xyz);
 	float kind = vcol.g;
 	vec3 col;
@@ -92,4 +122,5 @@ void fragment() {
 	ALBEDO = weathered(col, snow, wpos);
 	ROUGHNESS = weathered_rough(0.85, snow);
 	SPECULAR = weathered_spec(0.25, snow);
+	}
 }

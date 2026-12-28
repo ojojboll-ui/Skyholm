@@ -7,6 +7,7 @@ render_mode cull_disabled, diffuse_lambert_wrap, alpha_to_coverage;
 // same model does not look stamped.
 
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/paper_light.gdshaderinc"
 
 uniform sampler2D albedo_tex : source_color, filter_linear_mipmap_anisotropic;
 uniform float sway = 1.0;          // how much this kind of plant moves

@@ -140,8 +140,8 @@ const KEYS := [
 	[-18.0, Color("0b1330"), Color("1f2d55"), Color("0e1838"), Color(0.5, 0.6, 0.9), 0.0, 0.32],
 	[-6.0, Color("2a356b"), Color("c98a8e"), Color("3e4683"), Color(1.0, 0.55, 0.4), 0.0, 0.42],
 	[3.0, Color("6a86c4"), Color("ffb889"), Color("8a8dc6"), Color(1.0, 0.62, 0.38), 1.2, 0.55],
-	[14.0, Color("6a97d2"), Color("f2dfca"), Color("86a8d8"), Color(1.0, 0.82, 0.62), 2.3, 0.68],
-	[30.0, Color("6b9ad6"), Color("e2eaf0"), Color("78a8e6"), Color(1.0, 0.92, 0.8), 2.8, 0.75],
+	[14.0, Color("6e98cc"), Color("f4d9b8"), Color("9fb8d8"), Color(1.0, 0.8, 0.58), 2.3, 0.68],
+	[30.0, Color("6c9dd0"), Color("f2e3c6"), Color("a6c2e0"), Color(1.0, 0.89, 0.72), 2.8, 0.75],
 ]
 
 
@@ -213,7 +213,7 @@ func apply() -> void:
 	# cloud puffs: as many as the cover asks for, tinted for the hour
 	var showing := int(round(clouds * _cloud_ends.size()))
 	_cloud_mm.visible_instance_count = _cloud_ends[showing - 1] if showing > 0 else 0
-	var lit: Color = Color(0.95, 0.95, 0.96).lerp(pal[4], 0.35 * (1.0 - night))
+	var lit: Color = Color(0.97, 0.96, 0.93).lerp(pal[4], 0.12 * (1.0 - night))
 	lit = lit.lerp(Color(0.32, 0.36, 0.5), night * 0.85).lerp(Color(0.62, 0.64, 0.68), overcast * 0.7)
 	var shade: Color = (pal[3] as Color).lerp(Color(0.7, 0.76, 0.88), 0.5).lerp(Color(0.42, 0.45, 0.52), overcast * 0.8)
 	_cloud_mat.set_shader_parameter("lit_color", lit * tint_clouds)
@@ -298,6 +298,10 @@ func _build_environment() -> void:
 	env.background_mode = Environment.BG_SKY
 	env.sky = sky
 	env.ambient_light_source = Environment.AMBIENT_SOURCE_SKY
+	# papercraft: the shade is part sky, part a cool blue-violet, so shadows
+	# read cool against the warm sun
+	env.ambient_light_color = Color("6a6aa0")
+	env.ambient_light_sky_contribution = 0.6
 	env.ambient_light_energy = 0.75
 	env.reflected_light_source = Environment.REFLECTION_SOURCE_SKY
 	env.tonemap_mode = Environment.TONE_MAPPER_AGX

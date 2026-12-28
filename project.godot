@@ -42,6 +42,10 @@ environment/volumetric_fog/volume_size=96
 
 [shader_globals]
 
+paper={
+"type": "float",
+"value": 1.0
+}
 snow_cover={
 "type": "float",
 "value": 0.0

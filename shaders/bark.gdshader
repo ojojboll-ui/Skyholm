@@ -5,6 +5,7 @@ render_mode cull_back;
 // upper side of branches and round the foot, as much as the Mossa dial says.
 
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/paper_light.gdshaderinc"
 
 THING_UNIFORM float ground_y = 0.0;
 THING_UNIFORM vec3 tint = vec3(1.0);
@@ -25,6 +26,20 @@ uniform bool has_normal = false;
 varying vec3 wpos;
 
 void fragment() {
+	if (papered()) {
+		vec3 fn = (INV_VIEW_MATRIX * vec4(facet_normal(VERTEX), 0.0)).xyz;
+		vec3 col = srgb(bark);
+		float h = wpos.y - ground_y;
+		float climb = moss_climb * smoothstep(0.3, 1.0, moss_amount);
+		float cover = smoothstep(0.45, 0.85, fn.y) * moss_amount * 1.3 + (1.0 - smoothstep(0.0, 0.12, h)) * moss_amount * 1.5;
+		cover += (1.0 - smoothstep(0.0, max(climb, 0.01), h)) * step(0.05, climb) * 0.7;
+		col = mix(col, srgb(MOSS_P) * 0.85, paper_moss(wpos, cover) * step(0.01, moss_amount));
+		NORMAL = facet_normal(VERTEX);
+		float snow = snow_on(fn.y, wpos);
+		ALBEDO = weathered(col, snow, wpos);
+		ROUGHNESS = weathered_rough(1.0, snow);
+		SPECULAR = weathered_spec(0.1, snow);
+	} else {
 	vec3 wn = normalize((INV_VIEW_MATRIX * vec4(NORMAL, 0.0)).xyz);
 	float grain = vnoise3(wpos * vec3(9.0, 1.4, 9.0));
 	float knots = fbm3(wpos * 2.5);
@@ -63,6 +78,7 @@ void fragment() {
 	}
 	ROUGHNESS = weathered_rough(0.9, snow);
 	SPECULAR = weathered_spec(0.2, snow);
+	}
 }
 
 void vertex() {

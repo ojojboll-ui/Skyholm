@@ -7,6 +7,7 @@ render_mode cull_back;
 // ages, from the same moss field as the ground, rocks and bark.
 
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/paper_light.gdshaderinc"
 
 uniform float age = 0.4;
 
@@ -23,6 +24,18 @@ float relief(vec3 p) {
 }
 
 void fragment() {
+	if (papered()) {
+		vec3 fn = (INV_VIEW_MATRIX * vec4(facet_normal(VERTEX), 0.0)).xyz;
+		vec3 col = tint.a < 0.5 ? srgb(STONE_1) * 0.75 : srgb(tint.rgb) * 0.95;
+		// moss on the faces turned up, spreading with age
+		float m = paper_moss(wpos, smoothstep(0.35, 0.8, fn.y) * (0.3 + age) + (moss_field(wpos) - 0.5) * age * 1.2 - 0.15);
+		col = mix(col, srgb(MOSS_P) * 0.9, m * step(0.02, age));
+		NORMAL = facet_normal(VERTEX);
+		float snow = snow_on(fn.y, wpos);
+		ALBEDO = weathered(col, snow, wpos);
+		ROUGHNESS = weathered_rough(1.0, snow);
+		SPECULAR = weathered_spec(0.1, snow);
+	} else {
 	vec3 wn = normalize((INV_VIEW_MATRIX * vec4(NORMAL, 0.0)).xyz);
 	float e = 0.015;
 	float h0 = relief(wpos);
@@ -45,9 +58,10 @@ void fragment() {
 		float moss = clamp((on_top * (0.25 + age) + creep * age) * smoothstep(0.0, 0.3, age + 0.1), 0.0, 1.0);
 		col = mix(col, moss_tint(wpos) * 0.85, moss);
 	}
-	NORMAL = normalize((VIEW_MATRIX * vec4(bn, 0.0)).xyz);
+	NORMAL = paper_normal(normalize((VIEW_MATRIX * vec4(bn, 0.0)).xyz), VERTEX);
 	float snow = snow_on(bn.y, wpos);
 	ALBEDO = weathered(col, snow, wpos);
 	ROUGHNESS = weathered_rough(0.95, snow);
 	SPECULAR = weathered_spec(0.15, snow);
+	}
 }
