@@ -10,6 +10,17 @@ static func lite() -> bool:
 	return RenderingServer.get_current_rendering_method() == "gl_compatibility"
 
 
+## The papercraft look (the `paper` shader global in project.godot): things
+## are built with few, flat faces.
+static var _paper := -1
+
+static func paper() -> bool:
+	if _paper < 0:
+		var g = ProjectSettings.get_setting("shader_globals/paper", {})
+		_paper = 1 if g is Dictionary and float(g.get("value", 0.0)) > 0.5 else 0
+	return _paper == 1
+
+
 ## One of a thing's own shader values (a colour, its moss, its height). The
 ## shaders declare them THING_UNIFORM (noise.gdshaderinc): per instance on
 ## the desktop, so every tree shares one material. In the lighter look (the

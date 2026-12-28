@@ -31,4 +31,5 @@ void fragment() {
 	ROUGHNESS = weathered_rough(0.75, 0.0);
 	SPECULAR = weathered_spec(0.25, 0.0);
 	BACKLIGHT = c * 0.4 * along;
+	EMISSION += paper_ambient(ALBEDO, NORMAL, INV_VIEW_MATRIX);
 }

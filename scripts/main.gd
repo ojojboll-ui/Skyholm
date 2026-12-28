@@ -120,7 +120,7 @@ func _ready() -> void:
 	add_child(weather)
 	weather.setup(data, props, ruins)
 	weather.set_terrain(view.texture)
-	for key in ["hour", "moon_phase", "clouds", "fog", "rain", "snow", "wind", "fireflies"]:
+	for key in ["hour", "moon_phase", "clouds", "fog", "rain", "snow", "wind", "fireflies", "ambient", "exposure", "sun_strength"]:
 		if args.has(key):
 			weather.set(key, float(args[key]))
 	weather.settle()

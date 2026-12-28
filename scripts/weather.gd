@@ -136,12 +136,13 @@ func sun_elevation() -> float:
 
 ## Colours of the sky at a few sun heights, blended between.
 const KEYS := [
-	# elevation, top, horizon, bottom, sun colour, sun energy, ambient
-	[-18.0, Color("0b1330"), Color("1f2d55"), Color("0e1838"), Color(0.5, 0.6, 0.9), 0.0, 0.32],
-	[-6.0, Color("2a356b"), Color("c98a8e"), Color("3e4683"), Color(1.0, 0.55, 0.4), 0.0, 0.42],
-	[3.0, Color("6a86c4"), Color("ffb889"), Color("8a8dc6"), Color(1.0, 0.62, 0.38), 1.2, 0.55],
-	[14.0, Color("6e98cc"), Color("f4d9b8"), Color("9fb8d8"), Color(1.0, 0.8, 0.58), 2.3, 0.68],
-	[30.0, Color("6c9dd0"), Color("f2e3c6"), Color("a6c2e0"), Color(1.0, 0.89, 0.72), 2.8, 0.75],
+	# elevation, top, horizon, bottom, sun colour, sun energy, ambient, shade
+	# (the papercraft shade: the colour the shadows turn, mixed with the sky)
+	[-18.0, Color("0b1330"), Color("1f2d55"), Color("0e1838"), Color(0.5, 0.6, 0.9), 0.0, 0.32, Color("2a3566")],
+	[-6.0, Color("2a356b"), Color("c98a8e"), Color("3e4683"), Color(1.0, 0.55, 0.4), 0.0, 0.42, Color("5a4a86")],
+	[3.0, Color("6a86c4"), Color("ffb889"), Color("8a8dc6"), Color(1.0, 0.62, 0.38), 1.2, 0.55, Color("6c5c9c")],
+	[14.0, Color("6e98cc"), Color("f4d9b8"), Color("9fb8d8"), Color(1.0, 0.8, 0.58), 2.3, 0.68, Color("6a68a6")],
+	[30.0, Color("6c9dd0"), Color("f2e3c6"), Color("a6c2e0"), Color(1.0, 0.89, 0.72), 2.8, 0.75, Color("6f74ac")],
 ]
 
 
@@ -199,7 +200,17 @@ func apply() -> void:
 	sky_mat.set_shader_parameter("overcast", overcast)
 	sky_mat.set_shader_parameter("high_clouds", clouds * 0.7)
 
-	env.ambient_light_energy = (float(pal[6]) * (1.0 + overcast * 0.2) + full * night * 0.12) * ambient
+	# the papercraft shade (paper_ambient in noise.gdshaderinc): from the sky
+	# above, cool, and bounced off the ground below, warmer and dimmer
+	var shade_col: Color = (pal[7] as Color).lerp(pal[1], 0.4).lerp(Color(0.6, 0.62, 0.68), overcast * 0.6) * tint_top
+	var shade_e := (float(pal[6]) * (1.0 + overcast * 0.2) + full * night * 0.12) * ambient
+	var sky_lin := shade_col.srgb_to_linear() * shade_e * 1.45
+	var ground_lin := shade_col.lerp(Color("8a7458"), 0.55).srgb_to_linear() * shade_e * 0.95
+	RenderingServer.global_shader_parameter_set("paper_sky", Vector3(sky_lin.r, sky_lin.g, sky_lin.b))
+	RenderingServer.global_shader_parameter_set("paper_ground", Vector3(ground_lin.r, ground_lin.g, ground_lin.b))
+	# what the engine's own ambient light still lights (water, clouds, mist)
+	env.ambient_light_color = shade_col
+	env.ambient_light_energy = shade_e * 0.0
 	env.tonemap_exposure = lerpf(1.0, 1.45, night) * exposure
 	# the haze keeps the warm cream of the old day horizon, even though the sky
 	# band itself has turned a cooler blue-white
@@ -297,11 +308,12 @@ func _build_environment() -> void:
 	env = Environment.new()
 	env.background_mode = Environment.BG_SKY
 	env.sky = sky
-	env.ambient_light_source = Environment.AMBIENT_SOURCE_SKY
-	# papercraft: the shade is part sky, part a cool blue-violet, so shadows
-	# read cool against the warm sun
+	# papercraft: the shade is one colour, the sky's top mixed with a cool
+	# blue-violet (set per hour in apply), so shadows read cool against the
+	# warm sun, and alike on the desktop and in the browser (whose light from
+	# the sky came out far darker)
+	env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
 	env.ambient_light_color = Color("6a6aa0")
-	env.ambient_light_sky_contribution = 0.6
 	env.ambient_light_energy = 0.75
 	env.reflected_light_source = Environment.REFLECTION_SOURCE_SKY
 	env.tonemap_mode = Environment.TONE_MAPPER_AGX
@@ -309,7 +321,7 @@ func _build_environment() -> void:
 	env.ssao_radius = 1.2
 	env.ssao_intensity = 2.5
 	env.ssao_power = 1.5
-	env.ssil_enabled = true
+	env.ssil_enabled = false
 	env.glow_enabled = true
 	env.glow_intensity = 0.4
 	env.glow_bloom = 0.05

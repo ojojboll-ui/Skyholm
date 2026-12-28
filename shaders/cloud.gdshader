@@ -1,11 +1,14 @@
 shader_type spatial;
-render_mode cull_back, diffuse_lambert_wrap, specular_disabled, shadows_disabled;
+render_mode cull_back, unshaded, shadows_disabled;
 
 // Cotton-ball clouds: each puff is a sphere pushed in and out by noise so it
 // reads as cauliflower rather than a ball, lit with soft wrap lighting, a
 // shaded underside and a faint glow of their own. The weather script tints
 // them for the hour (peach at dusk, silver-blue at night) and greys them
 // for rain.
+//
+// Papercraft: no lighting of their own, two tones of cut paper, the lit
+// colour above and the shade below.
 
 #include "res://shaders/noise.gdshaderinc"
 
@@ -25,9 +28,6 @@ void vertex() {
 }
 
 void fragment() {
-	float under = smoothstep(0.2, -0.8, wnormal.y);
-	ALBEDO = mix(lit_color, shade_color, under);
-	ROUGHNESS = 1.0;
-	BACKLIGHT = vec3(0.25);
-	EMISSION = glow * mix(1.0, 0.6, under);
+	float under = 1.0 - cut(-0.25, wnormal.y);
+	ALBEDO = mix(lit_color, mix(lit_color, shade_color, 0.75), under) * 1.3;
 }

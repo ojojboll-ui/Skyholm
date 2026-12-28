@@ -76,4 +76,5 @@ void fragment() {
 	SPECULAR = weathered_spec(0.3, snow);
 	// light glows through leaves and petals, not through caps
 	BACKLIGHT = base * (part < 0.12 ? 0.45 : (part > 0.37 && spots <= 0.0 ? 0.35 : 0.05));
+	EMISSION += paper_ambient(ALBEDO, NORMAL, INV_VIEW_MATRIX);
 }

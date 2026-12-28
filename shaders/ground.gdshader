@@ -305,4 +305,5 @@ void fragment() {
 	ROUGHNESS = mix(ROUGHNESS, weathered_rough(ROUGHNESS, snow), dry);
 	SPECULAR = mix(mix(0.3, 0.12, loose_amt), weathered_spec(mix(0.3, 0.12, loose_amt), snow), dry);
 	}
+	EMISSION += paper_ambient(ALBEDO, NORMAL, INV_VIEW_MATRIX);
 }

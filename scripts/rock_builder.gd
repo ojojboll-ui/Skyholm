@@ -61,13 +61,23 @@ static func _build(style: Dictionary, seed: int, detail: int) -> ArrayMesh:
 	rng.seed = seed * 7919 + 13
 	var angular: float = style.angular
 	# a rough ball to start from: a cube with its corners and edges cut off
+	var paper := MeshUtil.paper()
 	var faces := _cube(1.3)
 	var t := (1.0 + sqrt(5.0)) * 0.5
-	for p in [Vector3(-1, t, 0), Vector3(1, t, 0), Vector3(-1, -t, 0), Vector3(1, -t, 0), Vector3(0, -1, t), Vector3(0, 1, t),
-			Vector3(0, -1, -t), Vector3(0, 1, -t), Vector3(t, 0, -1), Vector3(t, 0, 1), Vector3(-t, 0, -1), Vector3(-t, 0, 1)]:
-		faces = _clip(faces, (p as Vector3).normalized(), 1.12)
+	if paper:
+		# papercraft: a cube with its corners knocked off, each at its own
+		# depth, then a few big cuts: some ten to fourteen flat faces in all
+		for p in [Vector3(1, 1, 1), Vector3(-1, 1, 1), Vector3(1, -1, 1), Vector3(-1, -1, 1),
+				Vector3(1, 1, -1), Vector3(-1, 1, -1), Vector3(1, -1, -1), Vector3(-1, -1, -1)]:
+			faces = _clip(faces, (p as Vector3).normalized(), rng.randf_range(1.0, 1.2))
+	else:
+		for p in [Vector3(-1, t, 0), Vector3(1, t, 0), Vector3(-1, -t, 0), Vector3(1, -t, 0), Vector3(0, -1, t), Vector3(0, 1, t),
+				Vector3(0, -1, -t), Vector3(0, 1, -t), Vector3(t, 0, -1), Vector3(t, 0, 1), Vector3(-t, 0, -1), Vector3(-t, 0, 1)]:
+			faces = _clip(faces, (p as Vector3).normalized(), 1.12)
 	# the cuts: fewer and bigger the more angular, each at its own depth
 	var count := int(round(lerpf(30.0, 15.0, angular)))
+	if paper:
+		count = int(round(lerpf(6.0, 3.0, angular)))
 	for c in count:
 		var n := Vector3(rng.randfn(), rng.randfn() * 0.8, rng.randfn()).normalized()
 		faces = _clip(faces, n, rng.randf_range(lerpf(0.9, 0.78, angular), 1.0))
@@ -92,7 +102,7 @@ static func _build(style: Dictionary, seed: int, detail: int) -> ArrayMesh:
 			f[k] = ((f[k] as Vector3) - mid) / across
 	# worn stones have their ridges smoothed away: their normals run on round
 	# from one face into the next, wholly so at no angularity at all
-	var smooth := pow(1.0 - angular, 1.5)
+	var smooth := 0.0 if paper else pow(1.0 - angular, 1.5)
 	# no face lies quite flat: lumps and dents push the surface in and out
 	# along the line from the middle, the same for both faces at a ridge so
 	# the stone stays closed
@@ -100,7 +110,7 @@ static func _build(style: Dictionary, seed: int, detail: int) -> ArrayMesh:
 	noise.seed = seed
 	noise.frequency = 2.2
 	noise.fractal_octaves = 3
-	var lumps := lerpf(0.045, 0.028, angular)
+	var lumps := 0.0 if paper else lerpf(0.045, 0.028, angular)
 	var bump := func(p: Vector3) -> Vector3:
 		var dir := (p - centre).normalized()
 		return p + dir * noise.get_noise_3dv(p) * lumps
@@ -147,7 +157,7 @@ static func _build(style: Dictionary, seed: int, detail: int) -> ArrayMesh:
 			# split finely enough for the lumps to show (big stones finer), every
 			# face alike, so shared edges are split at the same points and leave
 			# no gaps
-			var n := clampi(detail - 1, 2, 4)
+			var n := 1 if paper else clampi(detail - 1, 2, 4)
 			var row_start: Array = []
 			var base := fv.size()
 			for i in n + 1:

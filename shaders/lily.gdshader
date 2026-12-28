@@ -37,4 +37,5 @@ void fragment() {
 		BACKLIGHT = c * 0.5;
 	}
 	ALBEDO = c;
+	EMISSION += paper_ambient(ALBEDO, NORMAL, INV_VIEW_MATRIX);
 }

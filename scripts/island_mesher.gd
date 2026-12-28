@@ -19,6 +19,11 @@ const MeshUtil := preload("res://scripts/mesh_util.gd")
 const SKIRT_DEPTH := 1.3
 const SKIRT_ROWS := 6
 const BODY_DEPTH := 8.5
+## Papercraft: the underside hangs in flat facets with their corners this
+## far apart (the grid is finer, its points lie on the facets), and the skirt
+## has fewer rows.
+const FACET := 0.8
+const PAPER_SKIRT_ROWS := 3
 
 static var _noise: FastNoiseLite
 static var _chunks: FastNoiseLite
@@ -106,7 +111,7 @@ static func _grid(data, ti: int, tj: int, with_body: bool) -> Grid:
 			g.surf[lj * g.w + li] = data.surface(k)
 			if with_body:
 				var p: Vector2 = data.grid_pos(i, j)
-				g.under[lj * g.w + li] = -SKIRT_DEPTH - maxf(0.0, _hang(data.inland[k], p.x, p.y) - data.carve[k])
+				g.under[lj * g.w + li] = -SKIRT_DEPTH - maxf(0.0, _full_hang(data, k, p.x, p.y) - data.carve[k])
 	for lj in g.w:
 		for li in g.w:
 			var l := lj * g.w + li
@@ -239,7 +244,7 @@ static func _under_vertex(g: Grid, s: Surface, ids: Dictionary, key) -> int:
 		n = g.under_n[la].lerp(g.under_n[lb], t).normalized()
 	var fade := smoothstep(0.0, 1.2, d)
 	var off := Vector2.ZERO
-	if fade > 0.0:
+	if fade > 0.0 and not MeshUtil.paper():
 		off = Vector2(_noise.get_noise_3d(p.x, y, p.y + 40.0), _noise.get_noise_3d(p.x + 40.0, y, p.y)) * 0.7 * fade
 	# uv.x: depth below the rim, which the cliff shader uses for its soil band
 	var id := s.add(Vector3(p.x + off.x, y, p.y + off.y), n, Vector2(-y, 0.0), Color(0, 0, 0, 0))
@@ -252,15 +257,48 @@ static func _under_vertex(g: Grid, s: Surface, ids: Dictionary, key) -> int:
 static func hang_at(data, k: int) -> float:
 	_init_noise()
 	var p: Vector2 = data.grid_pos_k(k)
-	return _hang(data.inland[k], p.x, p.y)
+	return _full_hang(data, k, p.x, p.y)
+
+
+## The full hang at grid point k (at x, z): faceted in the papercraft look.
+static func _full_hang(data, k: int, x: float, z: float) -> float:
+	if MeshUtil.paper():
+		return _facet_hang(data, x, z)
+	return _hang(data.inland[k], x, z)
+
+
+## The hang laid on flat triangles between corners FACET apart, so the
+## underside reads as a few big cut faces however fine the grid.
+static func _facet_hang(data, x: float, z: float) -> float:
+	var u := (x + IslandData.SIZE * 0.5) / FACET
+	var v := (z + IslandData.SIZE * 0.5) / FACET
+	var i := floorf(u)
+	var j := floorf(v)
+	var fu := u - i
+	var fv := v - j
+	if fu + fv < 1.0:
+		var h00 := _corner_hang(data, i, j)
+		return h00 + (_corner_hang(data, i + 1.0, j) - h00) * fu + (_corner_hang(data, i, j + 1.0) - h00) * fv
+	var h11 := _corner_hang(data, i + 1.0, j + 1.0)
+	return h11 + (_corner_hang(data, i, j + 1.0) - h11) * (1.0 - fu) + (_corner_hang(data, i + 1.0, j) - h11) * (1.0 - fv)
+
+
+static func _corner_hang(data, i: float, j: float) -> float:
+	var x := i * FACET - IslandData.SIZE * 0.5
+	var z := j * FACET - IslandData.SIZE * 0.5
+	return _hang(data.sample_inland(x, z), x, z)
+
+
+static func _rows() -> int:
+	return PAPER_SKIRT_ROWS if MeshUtil.paper() else SKIRT_ROWS
 
 
 ## The height of the underside at (x, z), as meshed (without the small
 ## sideways wobble of its vertices).
 static func underside(data, x: float, z: float) -> float:
 	_init_noise()
-	var d: float = data.sample_inland(x, z)
-	return -SKIRT_DEPTH - maxf(0.0, _hang(d, x, z) - data.sample_carve(x, z))
+	var h: float = _facet_hang(data, x, z) if MeshUtil.paper() else _hang(data.sample_inland(x, z), x, z)
+	return -SKIRT_DEPTH - maxf(0.0, h - data.sample_carve(x, z))
 
 
 ## How far the underside hangs below the skirt at coast distance d (the true
@@ -287,7 +325,7 @@ static func _skirt_segment(g: Grid, top: Surface, top_ids: Dictionary, body: Sur
 	var c := body.verts[c1 + 1]
 	var out: Vector3 = g.data.outward(a.x, a.z)
 	var flip := MeshUtil.face_normal(a, b, c).dot(out) < 0.0
-	for r in SKIRT_ROWS:
+	for r in _rows():
 		var i0 := c0 + r
 		var i1 := c1 + r
 		var i2 := c1 + r + 1
@@ -308,22 +346,29 @@ static func _column(g: Grid, top: Surface, top_ids: Dictionary, body: Surface, c
 	var top_p := top.verts[top_ids[key]]
 	var out: Vector3 = g.data.outward(top_p.x, top_p.z)
 	var along := Vector3.UP.cross(out)
+	var paper := MeshUtil.paper()
+	var rows := _rows()
 	var ledge := maxf(0.0, _noise.get_noise_2d(top_p.x * 1.4, top_p.z * 1.4)) * 0.9
+	if paper:
+		# papercraft: the rim juts out in slabs, each stretch its own depth,
+		# stepping from one to the next
+		ledge = maxf(0.0, _chunks.get_noise_2d(top_p.x * 0.8, top_p.z * 0.8)) * 0.75
 	# where water pours over, the rim is worn back instead of bulging out,
 	# so the fall hangs clear of the rock
 	var worn := smoothstep(0.05, 0.4, g.data.sample_water(top_p.x, top_p.z))
 	var pts: Array[Vector3] = []
-	for r in SKIRT_ROWS + 1:
-		var t := float(r) / SKIRT_ROWS
+	for r in rows + 1:
+		var t := float(r) / rows
 		var y := lerpf(top_p.y, -SKIRT_DEPTH, t)
 		# the soil under the grass bulges out a little before tucking back in,
 		# and along the coast some stretches jut out as rock ledges
-		var bulge := sin(t * PI) * (0.1 + ledge + 0.3 * _noise.get_noise_3d(top_p.x * 2.0, y * 2.0, top_p.z * 2.0))
+		var wobble := 0.0 if paper else 0.3 * _noise.get_noise_3d(top_p.x * 2.0, y * 2.0, top_p.z * 2.0)
+		var bulge := sin(t * PI) * (0.1 + ledge + wobble)
 		bulge = lerpf(bulge, -0.3 * sin(t * PI), worn)
 		pts.append(Vector3(top_p.x, y, top_p.z) + out * bulge)
 	var first := body.verts.size()
-	for r in SKIRT_ROWS + 1:
-		var down := pts[mini(r + 1, SKIRT_ROWS)] - pts[maxi(r - 1, 0)]
+	for r in rows + 1:
+		var down := pts[mini(r + 1, rows)] - pts[maxi(r - 1, 0)]
 		var n := along.cross(down).normalized()
 		if n.dot(out) < 0.0:
 			n = -n

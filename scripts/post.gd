@@ -147,7 +147,9 @@ func apply() -> void:
 	env.adjustment_brightness = brightness
 	# a film renders in full quality whatever Snabbläge says
 	var cheap := fast and not full_quality and OS.get_cmdline_args().find("--write-movie") < 0
-	env.ssil_enabled = not cheap
+	# no light bounce (SSIL): the papercraft shade is the sky and its colour,
+	# the same on the desktop and in the browser, which has no SSIL
+	env.ssil_enabled = false
 	var vp := get_viewport()
 	vp.msaa_3d = Viewport.MSAA_DISABLED if cheap else Viewport.MSAA_2X
 	vp.screen_space_aa = Viewport.SCREEN_SPACE_AA_FXAA if cheap else Viewport.SCREEN_SPACE_AA_DISABLED

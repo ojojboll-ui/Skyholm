@@ -79,6 +79,7 @@ void fragment() {
 	ROUGHNESS = weathered_rough(0.9, snow);
 	SPECULAR = weathered_spec(0.2, snow);
 	}
+	EMISSION += paper_ambient(ALBEDO, NORMAL, INV_VIEW_MATRIX);
 }
 
 void vertex() {

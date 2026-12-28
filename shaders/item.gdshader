@@ -137,4 +137,5 @@ void fragment() {
 	SPECULAR = weathered_spec(spec, snow);
 	METALLIC = metal;
 	NORMAL = paper_normal(NORMAL, VERTEX);
+	EMISSION += paper_ambient(ALBEDO, NORMAL, INV_VIEW_MATRIX);
 }

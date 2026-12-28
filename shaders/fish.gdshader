@@ -31,4 +31,5 @@ void fragment() {
 	ALBEDO = c;
 	ROUGHNESS = 0.35;
 	SPECULAR = 0.5;
+	EMISSION += paper_ambient(ALBEDO, NORMAL, INV_VIEW_MATRIX);
 }

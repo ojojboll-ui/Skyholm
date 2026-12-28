@@ -138,6 +138,28 @@ bool papered() {
 	return paper > 0.5;
 }
 
+// The papercraft shade: the light that is not the sun, from the sky above
+// (cool) and bounced off the ground below (warmer), set each hour by the
+// weather. It goes in as emission, worked out here, because the browser's
+// renderer lost most of the ambient light and all of its colour.
+global uniform vec3 paper_sky;
+const float PAPER_WEB_LIFT = 5.0;
+global uniform vec3 paper_ground;
+
+vec3 paper_ambient(vec3 albedo, vec3 n_view, mat4 inv_view) {
+	if (!papered()) {
+		return vec3(0.0);
+	}
+	float up = (inv_view * vec4(n_view, 0.0)).y;
+	vec3 amb = albedo * mix(paper_ground, paper_sky, smoothstep(-0.8, 0.9, up));
+#if CURRENT_RENDERER == RENDERER_COMPATIBILITY
+	// the browser's renderer has no tonemap lift in the darks, so the shade
+	// is raised by hand to match the desktop
+	amb = amb * PAPER_WEB_LIFT + albedo * paper_sky * 0.35;
+#endif
+	return amb;
+}
+
 // The normal of the face being drawn, in view space, turned to the camera.
 vec3 facet_normal(vec3 v) {
 	vec3 n = normalize(cross(dFdx(v), dFdy(v)));

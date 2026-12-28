@@ -90,4 +90,5 @@ void fragment() {
 	ROUGHNESS = weathered_rough(rough, snow);
 	SPECULAR = weathered_spec(0.25, snow);
 	}
+	EMISSION += paper_ambient(ALBEDO, NORMAL, INV_VIEW_MATRIX);
 }
