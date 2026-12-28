@@ -365,11 +365,17 @@ func _build_clouds() -> void:
 	# every puff of every cloud is one instance of a single sphere, drawn in
 	# one go; each cloud's puffs follow each other, so showing the first n
 	# clouds is showing the first so many instances (_cloud_ends)
-	var sphere := SphereMesh.new()
-	sphere.radius = 1.0
-	sphere.height = 2.0
-	sphere.radial_segments = 32
-	sphere.rings = 16
+	var sphere: Mesh
+	if MeshUtil.paper():
+		# papercraft: a faceted ball of a few dozen faces
+		sphere = _ico(1)
+	else:
+		var sm := SphereMesh.new()
+		sm.radius = 1.0
+		sm.height = 2.0
+		sm.radial_segments = 32
+		sm.rings = 16
+		sphere = sm
 	var puffs_tf: Array[Transform3D] = []
 	var puffs_r: Array[float] = []
 	var rng := RandomNumberGenerator.new()
@@ -405,6 +411,8 @@ func _build_clouds() -> void:
 	node.material_override = _cloud_mat
 	node.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	_cloud_holder.add_child(node)
+	if MeshUtil.paper():
+		_cloud_holder.add_child(_cloud_sea(sphere))
 
 
 ## The mist (mist.gdshader): a box over the whole island, from well under
@@ -820,3 +828,74 @@ static func _set_points(p: GPUParticles3D, pts: PackedVector3Array) -> void:
 	var pm := p.process_material as ParticleProcessMaterial
 	pm.emission_point_texture = ImageTexture.create_from_image(img)
 	pm.emission_point_count = pts.size()
+
+
+## Papercraft: the sea of cloud the island floats over, far below it. Big
+## flattened puffs in rings round under the island, thinning out toward the
+## middle so the island's underside still shows from the side, always there
+## whatever the cover.
+func _cloud_sea(ball: Mesh) -> MultiMeshInstance3D:
+	var rng := RandomNumberGenerator.new()
+	rng.seed = 21
+	var tfs: Array[Transform3D] = []
+	var rs: Array[float] = []
+	for ring in 4:
+		var rad := 16.0 + ring * 9.0
+		var n := int(rad * 1.1)
+		for k in n:
+			var a := (k + rng.randf_range(-0.3, 0.3)) / n * TAU
+			var r := rng.randf_range(2.6, 4.2) * (1.0 + ring * 0.25)
+			var at := Vector3(cos(a) * rad, -24.0 - ring * 2.0 + rng.randf_range(-0.6, 0.6), sin(a) * rad)
+			at += Vector3(rng.randf_range(-2.0, 2.0), 0.0, rng.randf_range(-2.0, 2.0))
+			tfs.append(Transform3D(Basis(Vector3.UP, rng.randf() * TAU).scaled(Vector3(1.3, 0.45, 1.0) * r), at))
+			rs.append(r)
+	var mm := MultiMesh.new()
+	mm.transform_format = MultiMesh.TRANSFORM_3D
+	mm.use_custom_data = true
+	mm.mesh = ball
+	mm.instance_count = tfs.size()
+	for k in tfs.size():
+		mm.set_instance_transform(k, tfs[k])
+		mm.set_instance_custom_data(k, Color(rs[k], 0.0, 0.0, 0.0))
+	var node := MultiMeshInstance3D.new()
+	node.name = "CloudSea"
+	node.multimesh = mm
+	node.material_override = _cloud_mat
+	node.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	return node
+
+
+## An icosphere of radius 1, split `levels` times, as loose triangles (each
+## face its own, so the shader can fold it flat) with the ball's normals.
+static func _ico(levels: int) -> ArrayMesh:
+	var t := (1.0 + sqrt(5.0)) * 0.5
+	var v: Array[Vector3] = []
+	for p in [[-1, t, 0], [1, t, 0], [-1, -t, 0], [1, -t, 0], [0, -1, t], [0, 1, t], [0, -1, -t], [0, 1, -t], [t, 0, -1], [t, 0, 1], [-t, 0, -1], [-t, 0, 1]]:
+		v.append(Vector3(p[0], p[1], p[2]).normalized())
+	var f := [[0, 11, 5], [0, 5, 1], [0, 1, 7], [0, 7, 10], [0, 10, 11], [1, 5, 9], [5, 11, 4], [11, 10, 2], [10, 7, 6], [7, 1, 8],
+		[3, 9, 4], [3, 4, 2], [3, 2, 6], [3, 6, 8], [3, 8, 9], [4, 9, 5], [2, 4, 11], [6, 2, 10], [8, 6, 7], [9, 8, 1]]
+	var tris: Array = []
+	for fa in f:
+		tris.append([v[fa[0]], v[fa[1]], v[fa[2]]])
+	for l in levels:
+		var nt: Array = []
+		for tr in tris:
+			var a: Vector3 = tr[0]
+			var b: Vector3 = tr[1]
+			var c: Vector3 = tr[2]
+			var ab := ((a + b) * 0.5).normalized()
+			var bc := ((b + c) * 0.5).normalized()
+			var ca := ((c + a) * 0.5).normalized()
+			nt.append_array([[a, ab, ca], [b, bc, ab], [c, ca, bc], [ab, bc, ca]])
+		tris = nt
+	var verts := PackedVector3Array()
+	for tr in tris:
+		# Godot's front faces wind clockwise seen from outside
+		verts.append_array([tr[0], tr[2], tr[1]])
+	var arr := []
+	arr.resize(Mesh.ARRAY_MAX)
+	arr[Mesh.ARRAY_VERTEX] = verts
+	arr[Mesh.ARRAY_NORMAL] = verts.duplicate()
+	var m := ArrayMesh.new()
+	m.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, arr)
+	return m
