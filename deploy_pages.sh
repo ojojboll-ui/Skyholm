@@ -1,6 +1,6 @@
 #!/bin/sh
 # Put the web build (builds/web, from ./build.sh) on the gh-pages branch,
-# which GitHub Pages serves at https://ojojboll-ui.github.io/Floating-Island/
+# which GitHub Pages serves at https://ojojboll-ui.github.io/Skyholm/
 cd "$(dirname "$0")"
 [ -f builds/web/index.html ] || { echo "no web build: run ./build.sh first"; exit 1; }
 T="$(mktemp -d)"
