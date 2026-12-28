@@ -35,4 +35,15 @@ void fragment() {
 	// the open sides of the sheet fray out instead of ending in a hard line
 	float sides = 1.0 - side * smoothstep(0.35, 0.75, s + 0.25);
 	ALPHA = clamp((0.55 + 0.5 * s + lip * 0.4) * fade, 0.0, 1.0) * mix(1.0, 0.7, clear) * sides;
+	if (papered()) {
+		// cut paper: strips of two blues and white running down, hard edged,
+		// the sheet ending in ragged teeth instead of a soft fade
+		float strip = vnoise3(vec3(wpos.x * 6.0, wpos.z * 6.0, (wpos.y + TIME * 3.0) * 0.12));
+		vec3 c = mix(srgb(vec3(0.42, 0.74, 0.78)), srgb(vec3(0.62, 0.86, 0.86)), cut(0.5, strip));
+		float w = max(cut(0.66, s), cut(0.5, lip));
+		ALBEDO = mix(c, srgb(vec3(0.95, 0.96, 0.93)), w);
+		EMISSION = ALBEDO * 0.3;
+		ROUGHNESS = 1.0;
+		ALPHA = cut(0.45, ALPHA + (strip - 0.5) * 0.4) * 0.95;
+	}
 }

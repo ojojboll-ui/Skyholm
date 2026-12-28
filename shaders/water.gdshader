@@ -8,6 +8,7 @@ render_mode cull_back, specular_schlick_ggx;
 // downhill, so a stream visibly flows.
 
 #include "res://shaders/noise.gdshaderinc"
+#include "res://shaders/paper_light.gdshaderinc"
 
 uniform sampler2D screen_tex : hint_screen_texture, filter_linear_mipmap;
 uniform sampler2D depth_tex : hint_depth_texture, filter_nearest;
@@ -114,9 +115,45 @@ void fragment() {
 	foam += rain_crest * 0.35;
 	foam = clamp(foam, 0.0, 1.0);
 
+#if CURRENT_RENDERER == RENDERER_COMPATIBILITY
+	const float WATER_GLOW = 0.0;
+#else
+	const float WATER_GLOW = 0.4;
+#endif
+	if (papered()) {
+		// cut paper water: three flat teals by depth, a ring of foam at the
+		// bank and a second one a little way out, white dashes drawn along a
+		// stream, and a glint where a ripple crests. Hardly anything of the bed
+		// shows through, so a stream over earth stays blue.
+		float wob = (vnoise2(wpos.xz * 1.6 + vec2(TIME * 0.25, -TIME * 0.18)) - 0.5) * 0.04;
+		float d = thick + wob;
+		vec3 c = mix(srgb(vec3(0.40, 0.72, 0.72)), srgb(vec3(0.20, 0.52, 0.60)), cut(0.035, d));
+		c = mix(c, srgb(vec3(0.17, 0.44, 0.56)), cut(0.12, d));
+		c = mix(c, below, 0.06);
+		float f = 1.0 - cut(0.014, d);
+		f *= cut(0.004, thick);
+		float ring = cut(0.024, d) * (1.0 - cut(0.032, d));
+		ring *= cut(0.45, vnoise2(wpos.xz * 5.0 + vec2(-TIME * 0.2, TIME * 0.15)));
+		f = max(f, ring);
+		f *= 1.0 - smoothstep(0.0, 0.6, rush) * 0.6;
+		// dashes along the current: noise stretched with the flow
+		vec2 fd = length(flow) > 0.001 ? normalize(flow) : vec2(1.0, 0.0);
+		vec2 q = vec2(dot(wpos.xz, fd), dot(wpos.xz, vec2(-fd.y, fd.x)));
+		float dash = vnoise2(vec2(q.x * 1.3 - TIME * (1.0 + steep * 2.5), q.y * 7.0));
+		f = max(f, cut(0.8, dash) * smoothstep(0.1, 0.5, steep));
+		f = max(f, cut(0.6, rush * smoothstep(0.55, 0.0, coast) * vnoise2(wpos.xz * 6.0 - pull * TIME * 3.0) * 1.6));
+		f = max(f, cut(0.5, rain_crest * 0.6));
+		float glint = cut(0.82, h0) * (1.0 - cut(0.86, h0)) * 0.35;
+		c = mix(c, srgb(vec3(0.85, 0.95, 0.95)), glint);
+		ALBEDO = mix(c * 0.7, srgb(vec3(0.95, 0.96, 0.93)), f);
+		ROUGHNESS = 1.0;
+		NORMAL = normalize((VIEW_MATRIX * vec4(normalize(mix(vec3(0.0, 1.0, 0.0), n, 0.3)), 0.0)).xyz);
+		EMISSION = paper_ambient(ALBEDO, NORMAL, INV_VIEW_MATRIX) + c * (1.0 - f) * WATER_GLOW;
+	} else {
 	ALBEDO = vec3(0.92, 0.95, 0.95) * foam;
 	EMISSION = seen * (1.0 - foam);
 	ROUGHNESS = mix(0.04, 0.85, foam);
+	}
 	SPECULAR = 0.5;
 	ALPHA = 1.0;
 }
