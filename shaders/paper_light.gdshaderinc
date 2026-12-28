@@ -15,7 +15,10 @@ void light() {
 	float ndl = dot(NORMAL, LIGHT);
 	float lit = clamp(ndl, 0.0, 1.0) * ATTENUATION;
 	// the steps: none, half, full
-	float tone = 0.55 * smoothstep(0.03, 0.09, lit) + 0.45 * smoothstep(0.42, 0.5, lit);
+	// wide enough that, as the sun moves, a flat face fades from one tone to the
+	// next over a while instead of flipping in one frame (a facet has one
+	// angle to the light, so this softens the change in time, not across it)
+	float tone = 0.55 * smoothstep(0.0, 0.22, lit) + 0.45 * smoothstep(0.3, 0.6, lit);
 	vec3 light_col = LIGHT_COLOR / PI;
 	DIFFUSE_LIGHT += light_col * tone;
 	// the rim: faces turned away from the camera, strongest with the light

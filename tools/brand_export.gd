@@ -24,7 +24,8 @@ func _init() -> void:
 	Brand.image(marks.wordmark_dark, 1600).save_png(dir.path_join("wordmark_dark.png"))
 	# the picture Godot shows while the program starts: the name where the
 	# loading screen has it (warmup.gd), a little above the middle
-	var word := Brand.image(marks.wordmark_dark, 460)
+	var word := Image.load_from_file(ProjectSettings.globalize_path("res://brand/logo_ink.png"))
+	word.resize(520, int(word.get_height() * 520.0 / word.get_width()), Image.INTERPOLATE_LANCZOS)
 	var splash := Image.create_empty(word.get_width(), word.get_height() + 54, false, Image.FORMAT_RGBA8)
 	splash.blit_rect(word, Rect2i(Vector2i.ZERO, word.get_size()), Vector2i.ZERO)
 	splash.save_png(dir.path_join("splash.png"))
