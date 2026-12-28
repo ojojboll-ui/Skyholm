@@ -83,6 +83,24 @@ void vertex() {
 }
 
 void fragment() {
+	if (papered()) {
+		// cut paper: a darker band at the root, the teeth in two flat greens
+		// by shade, and the crease left to the facet light
+		vec3 base = grass_tint(wpos.xz);
+		vec3 col = mix(base * 0.62, base, cut(0.3, along));
+		col *= shade > 0.55 ? 1.1 : 0.94;
+		col = mix(col, srgb(MEADOW_3), cut(0.86, along) * step(0.7, shade) * 0.6);
+		float s = snow_on(0.6 + along * 0.4, wpos);
+		col *= mix(1.0, 0.75, wetness);
+		ALBEDO = mix(col, vec3(0.92, 0.94, 0.97), s * (0.5 + 0.5 * along));
+		vec3 fn = facet_normal(VERTEX);
+		// lean the facet to the sky so the lawn never goes black on its shaded side
+		NORMAL = normalize(mix(fn, (VIEW_MATRIX * vec4(0.0, 1.0, 0.0, 0.0)).xyz, 0.45));
+		ROUGHNESS = 1.0;
+		SPECULAR = 0.0;
+		BACKLIGHT = srgb(vec3(0.2, 0.26, 0.06)) * step(0.3, along);
+		EMISSION += paper_ambient(ALBEDO, NORMAL, INV_VIEW_MATRIX);
+	} else {
 	vec3 base = grass_tint(wpos.xz);
 	vec3 col = mix(base * 0.5, base * 1.18 + srgb(vec3(0.06, 0.06, 0.0)), smoothstep(0.0, 1.0, along));
 	// snow catches on the tips first, then buries the tufts
@@ -95,4 +113,5 @@ void fragment() {
 	SPECULAR = weathered_spec(0.25, 0.0);
 	BACKLIGHT = srgb(vec3(0.35, 0.45, 0.12)) * along;
 	EMISSION += paper_ambient(ALBEDO, NORMAL, INV_VIEW_MATRIX);
+	}
 }

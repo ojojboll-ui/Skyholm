@@ -5,7 +5,10 @@ extends RefCounted
 ## thin the lawn without rebuilding anything here.
 
 const IslandData := preload("res://scripts/island_data.gd")
+const MeshUtil := preload("res://scripts/mesh_util.gd")
 const SPACING := 0.12
+## papercraft: fewer, bigger tufts of cut paper
+const PAPER_SPACING := 0.2
 ## Where the clumps grow: noise over the lawn, cut at PATCH_CUT.
 const PATCH_FREQ := 0.45
 const PATCH_CUT := 0.12
@@ -20,12 +23,13 @@ static func build_tile(ti: int, tj: int, material: Material) -> MultiMeshInstanc
 	var span: float = IslandData.TILE * IslandData.CELL
 	var x0: float = -IslandData.SIZE * 0.5 + ti * span
 	var z0: float = -IslandData.SIZE * 0.5 + tj * span
-	var n := int(round(span / SPACING))
+	var sp := PAPER_SPACING if MeshUtil.paper() else SPACING
+	var n := int(round(span / sp))
 	var mm := MultiMesh.new()
 	mm.transform_format = MultiMesh.TRANSFORM_3D
 	mm.use_custom_data = true
 	if _clump == null:
-		_clump = _clump_mesh()
+		_clump = _paper_clump() if MeshUtil.paper() else _clump_mesh()
 	mm.mesh = _clump
 	if _patches == null:
 		_patches = FastNoiseLite.new()
@@ -37,8 +41,8 @@ static func build_tile(ti: int, tj: int, material: Material) -> MultiMeshInstanc
 	var data: Array[Color] = []
 	for j in n:
 		for i in n:
-			var x := x0 + (i + rng.randf()) * SPACING
-			var z := z0 + (j + rng.randf()) * SPACING
+			var x := x0 + (i + rng.randf()) * sp
+			var z := z0 + (j + rng.randf()) * sp
 			var basis := Basis(Vector3.UP, rng.randf() * TAU) * Basis.from_scale(Vector3(rng.randf_range(0.8, 1.2), 1.0, rng.randf_range(0.8, 1.2)))
 			var grow := rng.randf()
 			var tall := rng.randf()
@@ -106,5 +110,51 @@ static func _clump_mesh() -> ArrayMesh:
 	arr[Mesh.ARRAY_TEX_UV] = uvs
 	arr[Mesh.ARRAY_COLOR] = colors
 	arr[Mesh.ARRAY_INDEX] = idx
+	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, arr)
+	return mesh
+
+
+## Papercraft: a tuft is three strips of paper cut into a fringe of pointed
+## teeth, standing crossed at 60 degrees, each creased down its middle so its
+## two halves catch the light differently. uv.y is height, colour.r a shade
+## per tooth, colour.g which half of the crease.
+static func _paper_clump() -> ArrayMesh:
+	var rng := RandomNumberGenerator.new()
+	rng.seed = 5
+	var verts := PackedVector3Array()
+	var uvs := PackedVector2Array()
+	var colors := PackedColorArray()
+	for s in 3:
+		var ang := s * PI / 3.0 + rng.randf_range(-0.25, 0.25)
+		var side := Vector3(cos(ang), 0.0, sin(ang))
+		var out := Vector3(-side.z, 0.0, side.x)
+		var w := rng.randf_range(0.2, 0.26)
+		var teeth := 3 + (s % 2)
+		var crease := rng.randf_range(0.025, 0.045) * (1.0 if s % 2 == 0 else -1.0)
+		for k in teeth:
+			var a := (float(k) / teeth - 0.5) * w
+			var b := (float(k + 1) / teeth - 0.5) * w
+			# the middle teeth stand tallest, the tips lean out from the middle
+			var mid := (a + b) * 0.5
+			var h := rng.randf_range(0.13, 0.2) * (1.0 - absf(mid) / w * 0.6)
+			var tip := side * (mid + mid * 0.5) + Vector3(0.0, h, 0.0) + out * crease * 0.5
+			var pa := side * a + out * crease * (1.0 - absf(a) / (w * 0.5))
+			var pb := side * b + out * crease * (1.0 - absf(b) / (w * 0.5))
+			var shade := rng.randf()
+			var half := 0.0 if mid < 0.0 else 1.0
+			for p in [pa, tip, pb]:
+				verts.append(p)
+				colors.append(Color(shade, half, 0.0))
+			uvs.append_array([Vector2(0.0, 0.0), Vector2(0.5, 1.0), Vector2(1.0, 0.0)])
+	var mesh := ArrayMesh.new()
+	var arr := []
+	arr.resize(Mesh.ARRAY_MAX)
+	var nrm := PackedVector3Array()
+	nrm.resize(verts.size())
+	nrm.fill(Vector3.UP)
+	arr[Mesh.ARRAY_VERTEX] = verts
+	arr[Mesh.ARRAY_NORMAL] = nrm
+	arr[Mesh.ARRAY_TEX_UV] = uvs
+	arr[Mesh.ARRAY_COLOR] = colors
 	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, arr)
 	return mesh
