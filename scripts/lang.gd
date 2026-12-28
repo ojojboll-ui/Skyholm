@@ -12,15 +12,17 @@ const LANGS := [
 	["ko", "한국어"], ["zh_CN", "简体中文"], ["zh_TW", "繁體中文"],
 ]
 
-## IM Fell has Latin letters only: Cyrillic, kana, hangul and Chinese
-## come from a font on the computer, the one for the chosen language first
-## so that shared Han characters take the right shapes.
+## IM Fell has Latin letters only: Cyrillic, kana, hangul and Chinese come
+## from Noto Serif (fonts/, SIL OFL, cut down by tools/subset_fonts.py to the
+## letters the game uses), the chosen language's first so that shared Han
+## characters take the right shapes. Bundled, as the web has no fonts of its own.
 const SYSTEM := {
-	"ja": ["Yu Mincho", "MS Mincho", "Noto Serif CJK JP", "Yu Gothic UI", "Noto Sans CJK JP"],
-	"ko": ["Batang", "Noto Serif CJK KR", "Malgun Gothic", "Noto Sans CJK KR"],
-	"zh_CN": ["SimSun", "Noto Serif CJK SC", "Microsoft YaHei UI", "Noto Sans CJK SC"],
-	"zh_TW": ["PMingLiU", "MingLiU", "Noto Serif CJK TC", "Microsoft JhengHei UI", "Noto Sans CJK TC"],
+	"ja": "res://fonts/NotoSerifJP-Skyholm.ttf",
+	"ko": "res://fonts/NotoSerifKR-Skyholm.ttf",
+	"zh_CN": "res://fonts/NotoSerifSC-Skyholm.ttf",
+	"zh_TW": "res://fonts/NotoSerifTC-Skyholm.ttf",
 }
+const SERIF := "res://fonts/NotoSerif-Skyholm.ttf"
 const FONTS := ["res://fonts/IMFeENrm28P.ttf", "res://fonts/IMFellEnglishSC.ttf", "res://fonts/IMFeENit28P.ttf"]
 
 
@@ -46,8 +48,6 @@ static func use(code: String) -> void:
 			order.append(k)
 	var chain: Array[Font] = []
 	for k in order:
-		var sys := SystemFont.new()
-		sys.font_names = PackedStringArray(SYSTEM.get(k, ["Georgia", "Times New Roman", "Segoe UI", "DejaVu Serif", "Noto Serif", "Noto Sans"]))
-		chain.append(sys)
+		chain.append(load(SYSTEM.get(k, SERIF)))
 	for path in FONTS:
 		(load(path) as Font).fallbacks = chain

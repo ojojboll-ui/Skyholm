@@ -526,6 +526,7 @@ func _build_about() -> Control:
 		tr("Allt på ön, musiken och ljuden är skapat av programmet självt."),
 		"",
 		tr("Typsnitt: IM FELL English av Igino Marini (iginomarini.com), SIL Open Font License 1.1."),
+		"Noto Serif, JP, KR, SC, TC (Google, fonts.google.com), SIL Open Font License 1.1.",
 		tr("Barkens strukturer: Quaternius (quaternius.com), CC0."),
 		"",
 		tr("Byggt med Godot Engine (godotengine.org), MIT-licens:"),
