@@ -16,6 +16,7 @@ extends RefCounted
 ## seed}
 
 const RuinBuilder := preload("res://scripts/ruin_builder.gd")
+const MeshUtil := preload("res://scripts/mesh_util.gd")
 const Stones := RuinBuilder.Stones
 
 const STOREY := 2.4          # about this high a storey
@@ -137,7 +138,7 @@ static func _bands(st: Stones, rng: RandomNumberGenerator, path: PackedVector2Ar
 	var length := RuinBuilder.path_length(path)
 	for s in range(1, n):
 		var y := foot + s * sh
-		var count := maxi(1, int(length / 0.5))
+		var count := maxi(1, int(length / (1.0 if MeshUtil.paper() else 0.5)))
 		for k in count:
 			var at: Array = RuinBuilder._along(path, length * (k + 0.5) / count)
 			var p: Vector2 = at[0]
@@ -167,6 +168,11 @@ static func _missing(noise: FastNoiseLite, p: Vector3, gone: float, rng: RandomN
 
 
 static func _tile_tint(rng: RandomNumberGenerator, thatch: bool) -> Color:
+	if MeshUtil.paper():
+		# papercraft: two papers of straw or clay, barely varied
+		var c := (Color(0.86, 0.68, 0.34) if rng.randf() < 0.5 else Color(0.79, 0.61, 0.3)) if thatch \
+			else (Color(0.74, 0.36, 0.22) if rng.randf() < 0.5 else Color(0.66, 0.31, 0.2))
+		return Color(c * rng.randf_range(0.98, 1.02), STRAW if thatch else TILE)
 	if thatch:
 		var c := Color(0.86, 0.68, 0.34).lerp(Color(0.72, 0.54, 0.26), rng.randf())
 		return Color(c.lightened(rng.randf_range(-0.05, 0.08)), STRAW)
@@ -205,20 +211,21 @@ static func _gable_roof(st: Stones, roof: Stones, rng: RandomNumberGenerator, r:
 	for end: float in [-1.0, 1.0]:
 		var face := base + ax * end * (along * 0.5)
 		var basis := _right(Basis(ay, Vector3.UP, ax))
-		var rows := int(rise / 0.25)
+		var course := 0.42 if MeshUtil.paper() else 0.25
+		var rows := int(rise / course)
 		for k in rows:
-			var y := 0.13 + k * 0.25
+			var y := course * 0.52 + k * course
 			if w.z > 0.0 and rng.randf() < w.z * (0.3 + float(k) / rows):
 				break
 			# the row's outer stones stay under the roof's slope: their top
 			# corner meets it at most
-			var span := ((rise - (y + 0.14)) / tan(pitch) - 0.04) * 2.0
+			var span := ((rise - (y + course * 0.56)) / tan(pitch) - 0.04) * 2.0
 			if span < 0.3:
 				break
-			var count := maxi(1, int(span / 0.55))
+			var count := maxi(1, int(span / (0.9 if MeshUtil.paper() else 0.55)))
 			for i in count:
 				var off := -span * 0.5 + span * (i + 0.5) / count
-				RuinBuilder.block(st, face + ay * off + Vector3(0.0, y, 0.0), basis, Vector3(span / count - 0.02, 0.23, WALL), RuinBuilder._stone_tint(rng))
+				RuinBuilder.block(st, face + ay * off + Vector3(0.0, y, 0.0), basis, Vector3(span / count - 0.025, course - 0.025, WALL), RuinBuilder._stone_tint(rng))
 
 	# rafters both sides, and a ridge beam
 	if w.y < 1.0:
@@ -249,6 +256,9 @@ static func _gable_roof(st: Stones, roof: Stones, rng: RandomNumberGenerator, r:
 		var pole_y := base + Vector3(0.0, rise + 0.34, 0.0)
 		if rng.randf() > w.y:
 			_beam(roof, pole_y - ax * (along * 0.5 + OVERHANG + 0.15), pole_y + ax * (along * 0.5 + OVERHANG + 0.15), ay, Vector2(0.12, 0.12), _wood(rng))
+		return
+	if MeshUtil.paper():
+		_paper_tile_rows(roof, rng, noise, w.x, base + Vector3(0.0, rise, 0.0), ax, ay, pitch, along, slope_len)
 		return
 	var piece_l := 0.62 if thatch else TILE_L
 	var piece_w := 0.8 if thatch else TILE_W
@@ -324,8 +334,9 @@ static func _cone(st: Stones, roof: Stones, rng: RandomNumberGenerator, r: Dicti
 	if thatch:
 		# an even cone: many close rings of bundles on the one slope, the
 		# fringe only round the eave
-		var ring_l := 0.55
-		var step := 0.3
+		# papercraft: fewer, deeper rings
+		var ring_l := 0.8 if MeshUtil.paper() else 0.55
+		var step := 0.55 if MeshUtil.paper() else 0.3
 		var rings := int(ceil((slope_len - 0.2) / step))
 		for t in rings:
 			var d_top := maxf(slope_len - ring_l - t * step, 0.0)
@@ -344,16 +355,20 @@ static func _cone(st: Stones, roof: Stones, rng: RandomNumberGenerator, r: Dicti
 			RuinBuilder.block(roof, apex + Vector3(0.0, 0.18, 0.0), Basis.IDENTITY, Vector3(0.5, 0.42, 0.5), _tile_tint(rng, true), 0.2)
 			_beam(roof, apex + Vector3(0.0, 0.2, 0.0), apex + Vector3(0.0, 0.7, 0.0), Vector3.RIGHT, Vector2(0.09, 0.09), _wood(rng))
 		return
-	var piece_l := 0.62 if thatch else TILE_L
-	var thick := 0.22 if thatch else 0.035
-	var step := piece_l * (0.45 if thatch else 0.72)
+	var paper := MeshUtil.paper()
+	# papercraft: wide, deep tiles in rings that step down the cone, one clay
+	# to a ring
+	var piece_l := 0.5 if paper else (0.62 if thatch else TILE_L)
+	var thick := 0.07 if paper else (0.22 if thatch else 0.035)
+	var step := 0.36 if paper else piece_l * (0.45 if thatch else 0.72)
 	var rows := int(ceil(slope_len / step))
 	for row in rows:
 		var d := slope_len - row * step - piece_l * 0.5   # from the apex down the slope
 		if d < piece_l * 0.4:
 			continue
 		var ring_r := d * cos(pitch)
-		var piece_w := 0.8 if thatch else TILE_W
+		var piece_w := 0.9 if paper else (0.8 if thatch else TILE_W)
+		var row_tint := _tile_tint(rng, false)
 		var count := maxi(6, int(ceil(TAU * ring_r / piece_w)))
 		for i in count:
 			var a := TAU * (i + (0.5 if row % 2 == 1 else 0.0)) / count
@@ -369,7 +384,10 @@ static func _cone(st: Stones, roof: Stones, rng: RandomNumberGenerator, r: Dicti
 			var size := Vector3(TAU * ring_r / count + (0.12 if thatch else 0.03), thick * eave, piece_l)
 			if thatch:
 				size.x *= rng.randf_range(0.9, 1.25)
-			RuinBuilder.block(roof, p + normal * thick * (eave - 1.0) * 0.5, basis, size, _tile_tint(rng, thatch), 0.012 if not thatch else 0.1)
+			var tint := Color(row_tint * rng.randf_range(0.98, 1.02), TILE) if paper else _tile_tint(rng, thatch)
+			if paper:
+				basis = Basis(tangent, deg_to_rad(7.0)) * _right(Basis(tangent, normal, down))
+			RuinBuilder.block(roof, p + normal * thick * (eave - 1.0) * 0.5, basis, size, tint, 0.012 if not thatch else 0.1)
 	# a cap on the very top
 	if rng.randf() > w.x:
 		RuinBuilder.block(roof, apex + Vector3(0.0, 0.12, 0.0), Basis.IDENTITY, Vector3(0.32, 0.32 if thatch else 0.22, 0.32), _tile_tint(rng, thatch), 0.1)
@@ -385,10 +403,96 @@ static func _thatch_tiers(roof: Stones, rng: RandomNumberGenerator, noise: FastN
 		# t 0 is the eave's layer; the higher ones lie further out, over it
 		var d_top := (slope_len - tier_l) * (1.0 - float(t) / maxf(tiers - 1, 1))
 		var lift := 0.1 + 0.07 * t
-		var bw := width / count
-		for i in count:
+		# papercraft: one band across the whole slope, no seams between bundles
+		var parts := 1 if MeshUtil.paper() else count
+		var bw := width / parts
+		for i in parts:
 			var x := -width * 0.5 + bw * (i + 0.5)
 			_bundle(roof, rng, noise, gone, ridge + across * x + down * d_top, across, down, normal, bw + 0.22, tier_l, lift, true)
+
+
+## Papercraft clay roofing: rows of wide tiles down each slope, every row
+## one clay and tipped so its lower edge stands proud of the row below, which
+## reads as steps; and a row of capping tiles on the ridge.
+static func _paper_tile_rows(roof: Stones, rng: RandomNumberGenerator, noise: FastNoiseLite, gone: float, ridge: Vector3,
+		ax: Vector3, ay: Vector3, pitch: float, along: float, slope_len: float) -> void:
+	var piece_l := 0.5
+	var step := 0.36
+	var thick := 0.07
+	var rows := int(ceil(slope_len / step))
+	var reach := along * 0.5 + OVERHANG
+	for side: float in [-1.0, 1.0]:
+		var down := (ay * side * cos(pitch) + Vector3(0.0, -sin(pitch), 0.0)).normalized()
+		var normal := (ay * side * sin(pitch) + Vector3(0.0, cos(pitch), 0.0)).normalized()
+		var basis := Basis(ax, deg_to_rad(7.0)) * _right(Basis(ax, normal, down))
+		for row in rows:
+			var d := slope_len - row * step - piece_l * 0.5
+			if d < -piece_l * 0.3:
+				continue
+			var tint := _tile_tint(rng, false)
+			var x := -reach - (rng.randf_range(0.0, 0.4) if row % 2 == 1 else 0.0)
+			while x < reach:
+				var x1 := minf(x + rng.randf_range(0.7, 1.2), reach)
+				var x0 := maxf(x, -reach)
+				x = x1
+				if x1 - x0 < 0.15:
+					continue
+				var p := ridge + ax * ((x0 + x1) * 0.5) + down * d + normal * (thick * 0.5 + 0.08)
+				if _missing(noise, p, gone, rng):
+					continue
+				RuinBuilder.block(roof, p, basis, Vector3(x1 - x0 - 0.02, thick, piece_l), Color(tint * rng.randf_range(0.98, 1.02), TILE))
+	var cap := _tile_tint(rng, false)
+	var caps := int(ceil(reach * 2.0 / 0.6))
+	for i in caps:
+		var p := ridge + Vector3(0.0, 0.1, 0.0) + ax * (-reach + 0.6 * (i + 0.5))
+		if _missing(noise, p, gone * 1.1, rng):
+			continue
+		RuinBuilder.block(roof, p, _right(Basis(ax, Vector3.UP, ay)), Vector3(0.58, 0.16, 0.28), Color(cap.darkened(0.12), TILE))
+
+
+## Papercraft straw: one thick band `w` wide from `top` down the slope `l`,
+## `thick` deep out along `normal`, its lower edge cut in uneven teeth.
+static func _paper_band(roof: Stones, rng: RandomNumberGenerator, top: Vector3, across: Vector3, down: Vector3, normal: Vector3,
+		w: float, l: float, thick: float, c: Color) -> void:
+	var teeth := maxi(2, int(round(w / 0.32)))
+	var n := teeth * 2 + 1
+	var hi := []
+	var lo := []
+	var spacing := w / (n - 1)
+	for i in n:
+		var x := -w * 0.5 + spacing * i
+		if i > 0 and i < n - 1:
+			x += spacing * rng.randf_range(-0.35, 0.35)
+		# a tooth's tip at every other point, the notches between them higher,
+		# all of uneven length, as cut by hand
+		var v := l * rng.randf_range(0.95, 1.1) if i % 2 == 1 else l - rng.randf_range(0.07, 0.26)
+		hi.append(top + across * x)
+		lo.append(top + across * x + down * v)
+	var o := normal * thick
+	for i in n - 1:
+		_quad(roof, hi[i] + o, hi[i + 1] + o, lo[i + 1] + o, lo[i] + o, normal, c)
+		_quad(roof, hi[i], hi[i + 1], lo[i + 1], lo[i], -normal, c)
+		var edge: Vector3 = lo[i + 1] - lo[i]
+		var out := edge.cross(normal).normalized()
+		if out.dot(down) < 0.0:
+			out = -out
+		_quad(roof, lo[i], lo[i + 1], lo[i + 1] + o, lo[i] + o, out, Color(c.darkened(0.08), STRAW))
+		_quad(roof, hi[i], hi[i + 1], hi[i + 1] + o, hi[i] + o, -down, c)
+	_quad(roof, hi[0], lo[0], lo[0] + o, hi[0] + o, -across, c)
+	_quad(roof, hi[n - 1], lo[n - 1], lo[n - 1] + o, hi[n - 1] + o, across, c)
+
+
+## A flat four-cornered face, wound to look out along `out`.
+static func _quad(st: Stones, a: Vector3, b: Vector3, d: Vector3, e: Vector3, out: Vector3, c: Color) -> void:
+	var first := st.verts.size()
+	for q in [a, b, d, e]:
+		st.verts.append(q)
+		st.normals.append(out)
+		st.colors.append(c)
+	if MeshUtil.face_normal(a, b, d).dot(out) >= 0.0:
+		st.idx.append_array([first, first + 1, first + 2, first, first + 2, first + 3])
+	else:
+		st.idx.append_array([first, first + 2, first + 1, first, first + 3, first + 2])
 
 
 ## One bundle of straw: a thick, soft, bulging pad from `top` down the slope,
@@ -401,6 +505,11 @@ static func _bundle(roof: Stones, rng: RandomNumberGenerator, noise: FastNoiseLi
 		return
 	var basis := _right(Basis(across, normal, down))
 	var thick := 0.36 * rng.randf_range(0.9, 1.15)
+	if MeshUtil.paper():
+		# papercraft: the bundle is one thick band of straw, its lower edge cut
+		# in ragged teeth like a paper fringe
+		_paper_band(roof, rng, top + normal * (lift + 0.16 - thick * 0.4), across, down, normal, w + 0.04, l, thick * 0.8, _tile_tint(rng, true))
+		return
 	RuinBuilder.block(roof, mid + across * rng.randf_range(-0.05, 0.05), basis, Vector3(w * rng.randf_range(0.97, 1.06), thick, l), _tile_tint(rng, true), 0.14)
 	# the swell in its middle, a little lighter where the light catches it
 	RuinBuilder.block(roof, mid + normal * (thick * 0.22) - down * (l * 0.08), basis, Vector3(w * 0.7, thick * 0.7, l * 0.62), Color(_tile_tint(rng, true).lightened(0.06), STRAW), 0.16)

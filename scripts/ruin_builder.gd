@@ -26,14 +26,15 @@ class Stones:
 ## A rounded block: half extents h, oriented by basis, colour c (alpha 1 = stone).
 static func block(st: Stones, center: Vector3, basis: Basis, size: Vector3, c: Color, rounding := ROUND) -> void:
 	var h := size * 0.5
-	var r := minf(rounding, minf(h.x, minf(h.y, h.z)) * 0.6)
+	# papercraft: every block a plain, sharp-edged box of twelve faces
+	var r := 0.0 if MeshUtil.paper() else minf(rounding, minf(h.x, minf(h.y, h.z)) * 0.6)
 	var inner := Vector3(h.x - r, h.y - r, h.z - r)
 	var first := st.verts.size()
 	var tmpl: PackedVector3Array = _template()
-	for p in tmpl:
-		var s := p * h
+	for k in tmpl.size():
+		var s := tmpl[k] * h
 		var q := s.clamp(-inner, inner)
-		var n := (s - q).normalized()
+		var n := (s - q).normalized() if r > 0.0 else _tmpl_n[k]
 		st.verts.append(center + basis * (q + n * r))
 		st.normals.append((basis * n).normalized())
 		st.colors.append(c)
@@ -42,7 +43,7 @@ static func block(st: Stones, center: Vector3, basis: Basis, size: Vector3, c: C
 
 ## An upright drum: radius rad, height ht, bevelled top and bottom edges.
 static func drum(st: Stones, bottom: Vector3, basis: Basis, rad: float, ht: float, c: Color) -> void:
-	var sides := 14
+	var sides := 7 if MeshUtil.paper() else 14
 	var b := minf(0.035, ht * 0.2)
 	var rings := [[0.0, rad - b], [b, rad], [ht - b, rad], [ht, rad - b]]
 	var first := st.verts.size()
@@ -104,9 +105,11 @@ static func finish(st: Stones) -> ArrayMesh:
 
 static var _tmpl: PackedVector3Array
 static var _tmpl_idx: PackedInt32Array
+static var _tmpl_n: PackedVector3Array
 
 
-## A cube surface in [-1,1]^3, each face a 3x3 grid, wound outward.
+## A cube surface in [-1,1]^3, each face a 3x3 grid (papercraft: one quad),
+## wound outward.
 static func _template() -> PackedVector3Array:
 	if _tmpl.is_empty():
 		_build_template()
@@ -120,7 +123,7 @@ static func _template_idx() -> PackedInt32Array:
 
 
 static func _build_template() -> void:
-	var n := 3
+	var n := 1 if MeshUtil.paper() else 3
 	var faces := [
 		[Vector3.RIGHT, Vector3.BACK, Vector3.UP], [Vector3.LEFT, Vector3.FORWARD, Vector3.UP],
 		[Vector3.UP, Vector3.RIGHT, Vector3.BACK], [Vector3.DOWN, Vector3.RIGHT, Vector3.FORWARD],
@@ -136,6 +139,7 @@ static func _build_template() -> void:
 				var a := -1.0 + 2.0 * i / n
 				var b := -1.0 + 2.0 * j / n
 				_tmpl.append(normal + u * a + v * b)
+				_tmpl_n.append(normal)
 		# wind so the face points along its normal (clockwise seen from outside)
 		var p0 := _tmpl[first]
 		var p1 := _tmpl[first + 1]
@@ -154,6 +158,11 @@ static func _build_template() -> void:
 
 
 static func _stone_tint(rng: RandomNumberGenerator) -> Color:
+	if MeshUtil.paper():
+		# papercraft: three papers of stone, and only a touch of difference
+		var tones := [Color(0.7, 0.65, 0.57), Color(0.64, 0.61, 0.56), Color(0.73, 0.65, 0.53)]
+		var t: Color = tones[rng.randi() % 3] * rng.randf_range(0.97, 1.03)
+		return Color(t.r, t.g, t.b, 1.0)
 	var warm := rng.randf()
 	var light := rng.randf_range(0.82, 1.08)
 	var c := Color(0.60, 0.58, 0.55).lerp(Color(0.66, 0.60, 0.50), warm) * light
@@ -352,12 +361,15 @@ static func wall(data, path: PackedVector2Array, seed: int, height: float, age: 
 	solid.resize(int(length / 0.1) + 2)
 	for i in solid.size():
 		solid[i] = lift.call(i * 0.1)
+	var paper := MeshUtil.paper()
+	var gap := 0.025 if paper else GAP
 	while y < tall - 0.05:
-		var ch := rng.randf_range(0.22, 0.3)
+		# papercraft: big blocks, a few courses to a storey
+		var ch := rng.randf_range(0.36, 0.46) if paper else rng.randf_range(0.22, 0.3)
 		var here: Array = []
-		var s := -rng.randf_range(0.0, 0.3)
+		var s := -rng.randf_range(0.0, 0.5 if paper else 0.3)
 		while s < length:
-			var len := rng.randf_range(0.34, 0.62)
+			var len := rng.randf_range(0.6, 1.05) if paper else rng.randf_range(0.34, 0.62)
 			var pieces := [[maxf(s, 0.0), minf(s + len, length)]]
 			s = s + len
 			# trim against doors and windows, so they get straight jambs
@@ -392,9 +404,9 @@ static func wall(data, path: PackedVector2Array, seed: int, height: float, age: 
 				var d0: Vector2 = _along(path, maxf(s0 - 0.1, 0.0))[1]
 				var d1: Vector2 = _along(path, minf(s1 + 0.1, length))[1]
 				var bend := absf(d0.angle_to(d1)) * thick
-				var size := Vector3(s1 - s0 - GAP, ch - GAP, thick + rng.randf_range(-0.025, 0.02))
+				var size := Vector3(s1 - s0 - gap, ch - gap, thick + rng.randf_range(-0.025, 0.02))
 				size.x += bend
-				var basis := Basis(Vector3.UP, atan2(-dir.y, dir.x)).rotated(Vector3.UP, rng.randf_range(-0.012, 0.012))
+				var basis := Basis(Vector3.UP, atan2(-dir.y, dir.x)).rotated(Vector3.UP, rng.randf_range(-0.012, 0.012) * (2.0 if paper else 1.0))
 				if yl + ch * 0.5 < doorway.call(mid):
 					continue
 				var sh := ch
@@ -403,14 +415,15 @@ static func wall(data, path: PackedVector2Array, seed: int, height: float, age: 
 					sh = top_abs - ground_ref - y
 					if sh < 0.08:
 						continue
-					size.y = sh - GAP
+					size.y = sh - gap
 				var standing: bool = yl + ch * 0.5 < top.call(mid)
 				if standing and doorway.call(mid) > 0.0 and unsupported.call(mid):
 					standing = false
 				if standing and not _rests(s0, s1, yl, below, rings, doorway, unsupported):
 					standing = false
 				if standing:
-					var out := Vector2(-dir.y, dir.x) * rng.randf_range(-0.01, 0.01)
+					# each stone a little proud or sunk, so the ink and the light find it
+					var out := Vector2(-dir.y, dir.x) * rng.randf_range(-0.01, 0.01) * (3.0 if paper else 1.0)
 					here.append([s0, s1])
 					for i in range(int(s0 / 0.1), mini(int(s1 / 0.1) + 1, solid.size())):
 						if solid[i] >= y - 0.06:
@@ -432,7 +445,7 @@ static func wall(data, path: PackedVector2Array, seed: int, height: float, age: 
 		var ground: float = data.sample_height(p.x, p.y) - 0.12
 		var hw: float = rg[1]
 		var r := hw + ring * 0.5
-		var count := maxi(5, int(round(PI * r / 0.17)) | 1)
+		var count := maxi(5, int(round(PI * r / (0.28 if paper else 0.17))) | 1)
 		for k in count:
 			var ang := PI * (1.0 - (k + 0.5) / count)
 			var radial := u * cos(ang) + Vector3.UP * sin(ang)
