@@ -322,7 +322,7 @@ func _build_pause() -> Control:
 			close_all()
 			open_file_dialog(), false],
 		["Inställningar ", "", open_settings, false],
-		["Om Skyholme", "Vem som gjort vad, och licenserna", func() -> void: _open(_about), false],
+		["Om Skyholm", "Vem som gjort vad, och licenserna", func() -> void: _open(_about), false],
 		["Till titelskärmen", "", func() -> void:
 			close_all()
 			main.enter_title(), false],
@@ -496,7 +496,7 @@ func set_fullscreen(on: bool) -> void:
 ## Who made what: the program, the lettering, the textures, and the
 ## engine's own notice, which must be shown with it.
 func _build_about() -> Control:
-	var made := _sheet("Om Skyholme", 560.0)
+	var made := _sheet("Om Skyholm", 560.0)
 	var box: VBoxContainer = made[1]
 	var logo := TextureRect.new()
 	var img := (load("res://brand/logo_ink.png") as Texture2D).get_image()
@@ -788,7 +788,7 @@ func toast(text: String) -> void:
 
 ## Save the island as a file somewhere else (in a browser: download it).
 func save_copy_dialog() -> void:
-	var file: String = (main.island_name if main.island_name != "" else "Skyholme") + ".island"
+	var file: String = (main.island_name if main.island_name != "" else "Skyholm") + ".island"
 	if MeshUtil.web():
 		var err: int = IslandFile.download_island(main, file)
 		toast(tr("Ön laddas ner som %s") % file if err == OK else tr("Kunde inte spara (%s)") % error_string(err))
@@ -797,7 +797,7 @@ func save_copy_dialog() -> void:
 	d.file_mode = FileDialog.FILE_MODE_SAVE_FILE
 	d.access = FileDialog.ACCESS_FILESYSTEM
 	d.use_native_dialog = true
-	d.filters = PackedStringArray(["*.island ; Skyholme"])
+	d.filters = PackedStringArray(["*.island ; Skyholm"])
 	d.current_dir = OS.get_system_dir(OS.SYSTEM_DIR_DOCUMENTS)
 	d.current_file = file
 	d.file_selected.connect(func(path: String) -> void:
@@ -824,7 +824,7 @@ func open_file_dialog() -> void:
 	d.file_mode = FileDialog.FILE_MODE_OPEN_FILE
 	d.access = FileDialog.ACCESS_FILESYSTEM
 	d.use_native_dialog = true
-	d.filters = PackedStringArray(["*.island ; Skyholme"])
+	d.filters = PackedStringArray(["*.island ; Skyholm"])
 	d.current_dir = OS.get_system_dir(OS.SYSTEM_DIR_DOCUMENTS)
 	d.file_selected.connect(func(path: String) -> void:
 		var err: int = await main.open_island(path)

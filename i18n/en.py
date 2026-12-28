@@ -12,7 +12,7 @@ EN = {
     "Börja bygga": "Start building", "Paus": "Paused", "Tillbaka till ön": "Back to the island",
     "Spara en kopia…": "Save a copy…", "Spara ön som en fil någon annanstans, till exempel för att skicka den till någon": "Save the island as a file somewhere else, for instance to send it to someone",
     "Öppna en fil…": "Open a file…", "Öppna en ö från en fil": "Open an island from a file",
-    "Om Skyholme": "About Skyholme", "Vem som gjort vad, och licenserna": "Who made what, and the licences",
+    "Om Skyholm": "About Skyholm", "Vem som gjort vad, och licenserna": "Who made what, and the licences",
     "Till titelskärmen": "To the title screen", "Ön sparas av sig själv": "The island saves itself",
     "Ljud": "Sound", "Bild": "Picture", "Helskärm": "Full screen", "Fyll hela skärmen (F11)": "Fill the whole screen (F11)",
     "Snabbläge": "Fast mode",

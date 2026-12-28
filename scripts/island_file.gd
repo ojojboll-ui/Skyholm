@@ -14,14 +14,14 @@ extends RefCounted
 
 const VERSION := 2
 const EXTENSION := "island"
-const NAME := "Skyholme"
+const NAME := "Skyholm"
 const THUMB := Vector2i(480, 270)
 
 ## A folder to keep the islands in instead of the usual one (tests).
 static var root := ""
 
 
-## Where the islands live: Documents\Skyholme (in a browser, the page's own
+## Where the islands live: Documents\Skyholm (in a browser, the page's own
 ## storage). The folder of the working name it had before is taken over.
 static func folder() -> String:
 	if root != "":
@@ -32,15 +32,20 @@ static func folder() -> String:
 		return "user://islands"
 	var docs := OS.get_system_dir(OS.SYSTEM_DIR_DOCUMENTS)
 	var dir := docs.path_join(NAME)
-	var old := docs.path_join("Floating Island")
-	if not DirAccess.dir_exists_absolute(dir) and DirAccess.dir_exists_absolute(old):
-		DirAccess.rename_absolute(old, dir)
+	# the names it had before: their folder is taken over
+	for before in ["Skyholme", "Floating Island"]:
+		var old := docs.path_join(before)
+		if not DirAccess.dir_exists_absolute(dir) and DirAccess.dir_exists_absolute(old):
+			DirAccess.rename_absolute(old, dir)
 	DirAccess.make_dir_recursive_absolute(dir)
 	return dir
 
 
 static func export_folder() -> String:
 	var dir := OS.get_system_dir(OS.SYSTEM_DIR_PICTURES).path_join(NAME)
+	var old := OS.get_system_dir(OS.SYSTEM_DIR_PICTURES).path_join("Skyholme")
+	if not DirAccess.dir_exists_absolute(dir) and DirAccess.dir_exists_absolute(old):
+		DirAccess.rename_absolute(old, dir)
 	DirAccess.make_dir_recursive_absolute(dir)
 	return dir
 
@@ -320,10 +325,10 @@ static func still(main: Node, size: Vector2i) -> String:
 	sub.queue_free()
 	main.post.full_quality = false
 	if OS.has_feature("web"):
-		var name := "Skyholme %s.png" % stamp()
+		var name := "Skyholm %s.png" % stamp()
 		download(img.save_png_to_buffer(), name, "image/png")
 		return name
-	var path := export_folder().path_join("Skyholme %s.png" % stamp())
+	var path := export_folder().path_join("Skyholm %s.png" % stamp())
 	img.save_png(path)
 	return path
 

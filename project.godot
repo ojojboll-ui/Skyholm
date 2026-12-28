@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Skyholme"
+config/name="Skyholm"
 config/version="0.9.0"
 run/main_scene="res://main.tscn"
 config/use_custom_user_dir=true

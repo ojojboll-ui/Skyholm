@@ -1,5 +1,5 @@
 extends RefCounted
-## Skyholme's name as a picture: the wordmark and the emblem.
+## Skyholm's name as a picture: the wordmark and the emblem.
 ##
 ## Both are drawn here as SVG and turned into textures at whatever size is
 ## asked for, so they are sharp on any screen and nothing has to be
@@ -8,7 +8,7 @@ extends RefCounted
 ## tree cut out of it: the sky and the holme of the name. tools/brand_export.gd writes them out as files for the
 ## shop pages and the program icon.
 
-const NAME := "Skyholme"
+const NAME := "Skyholm"
 
 # the lettering sits on these lines (SVG units, y down)
 const CAP := 40.0

@@ -25,7 +25,7 @@ NOT_WORDS = {
     "PrimaryButton", "SheetButton", "SmallButton", "TabButton", "Handle", "Heading", "Tagline",
     "CheckButton", "LineEdit", "PopupMenu", "TooltipPanel", "TooltipLabel", "VScrollBar", "TabBar",
     "HSeparator", "Master", "Godot Engine", "OmniLight3D", "Light3D", "MeshInstance3D",
-    "GeometryInstance3D", "BaseButton", "GPUParticles3D", "FogVolume", "Skyholme", "PanelContainer",
+    "GeometryInstance3D", "BaseButton", "GPUParticles3D", "FogVolume", "Skyholm", "PanelContainer",
     "Leaves", "Bark", "Rock", "Mushroom", "GridContainer",
 }
 

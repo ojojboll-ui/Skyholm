@@ -1,4 +1,4 @@
-"""Every sound in Skyholme, synthesised: nothing recorded or downloaded.
+"""Every sound in Skyholm, synthesised: nothing recorded or downloaded.
 
   audio/notes/   single notes the music is played from (audio.gd picks and
                  pitches them): music box, harp, a soft bowed pad, a low bell

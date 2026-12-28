@@ -8,11 +8,11 @@ for target in linux windows web; do
 	rm -rf "builds/$target"
 	mkdir -p "builds/$target"
 done
-"$G" --headless --path . --export-release "Linux" builds/linux/Skyholme.x86_64 >/dev/null 2>&1
-"$G" --headless --path . --export-release "Windows" builds/windows/Skyholme.exe >/dev/null 2>&1
+"$G" --headless --path . --export-release "Linux" builds/linux/Skyholm.x86_64 >/dev/null 2>&1
+"$G" --headless --path . --export-release "Windows" builds/windows/Skyholm.exe >/dev/null 2>&1
 "$G" --headless --path . --export-release "Web" builds/web/index.html >/dev/null 2>&1
-chmod +x builds/linux/Skyholme.x86_64
+chmod +x builds/linux/Skyholm.x86_64
 cd builds
-rm -f Skyholme-linux.zip Skyholme-windows.zip Skyholme-web.zip
-powershell -NoProfile -Command "Compress-Archive -Path linux\* -DestinationPath Skyholme-linux.zip; Compress-Archive -Path windows\* -DestinationPath Skyholme-windows.zip; Compress-Archive -Path web\* -DestinationPath Skyholme-web.zip" >/dev/null
-ls -la Skyholme-*.zip
+rm -f Skyholm-linux.zip Skyholm-windows.zip Skyholm-web.zip
+powershell -NoProfile -Command "Compress-Archive -Path linux\* -DestinationPath Skyholm-linux.zip; Compress-Archive -Path windows\* -DestinationPath Skyholm-windows.zip; Compress-Archive -Path web\* -DestinationPath Skyholm-web.zip" >/dev/null
+ls -la Skyholm-*.zip

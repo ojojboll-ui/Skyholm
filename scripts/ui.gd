@@ -679,7 +679,7 @@ func _page() -> VBoxContainer:
 ## the computer (post.gd PREFS), not in the island, and an exported picture
 ## or film gets full quality whatever they say.
 ## The Export page: a still, a film of the camera's waves, or a looping
-## wallpaper. Everything lands in Bilder\Skyholme.
+## wallpaper. Everything lands in Bilder\Skyholm.
 func _export_row() -> Control:
 	var row := _page()
 	var r = rig

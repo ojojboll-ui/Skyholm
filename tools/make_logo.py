@@ -1,4 +1,4 @@
-"""Skyholme's title lettering, as a storybook heading: IM Fell English
+"""Skyholm's title lettering, as a storybook heading: IM Fell English
 (fonts/, SIL OFL) set on a gentle arch, cream letters with an ink rim and a
 warm gold edge, a vine with leaves curling out under the name, a few
 sparkles. Writes brand/logo.png (for the sky) and brand/logo_ink.png (dark,
@@ -21,7 +21,7 @@ W, H = 2400, 1000
 SIZE = 440          # letter size, px
 ARCH = 70           # how far the middle of the word rises above its ends
 TRACK = 6           # extra space between letters
-WORD = "Skyholme"
+WORD = "Skyholm"
 
 INK = (62, 44, 32)
 CREAM = (255, 249, 232)

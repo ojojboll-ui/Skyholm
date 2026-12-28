@@ -1,12 +1,12 @@
-# Skyholme
+# Skyholm
 
 Ett mysigt spel där man bygger en liten ö i skyn: mark, vatten, växter, ruiner, väder och ljus, och sparar den som bilder, filmer och skrivbordsbakgrunder. Godot 4.7 (Forward+, och Compatibility för webben). Hette först Floating Island.
 
 ## Spelet runt ön
 
 - **Titelskärmen** (`scripts/menus.gd`) ligger över den levande ön, som vrider sig långsamt en bit bort. Fortsätt, Ny ö, Mina öar, Inställningar, Avsluta. Härifrån glider kameran in och panelen glider ut.
-- **Esc** öppnar pausmenyn: Mina öar, spara en kopia, öppna en fil, inställningar, Om Skyholme (krediter och Godots licens), till titelskärmen.
-- **Mina öar** är ett galleri med en bild av varje ö: öppna, byt namn, kopiera, ta bort (till papperskorgen). Ön sparar sig själv var 150:e sekund, när man lämnar den och när man avslutar; den senaste öppnas igen nästa gång. Öarna ligger i `Dokument\Skyholme`, bilder och filmer i `Bilder\Skyholme`. Filerna har ett huvud med namn, datum och en liten bild (`island_file.gd`); äldre filer öppnas ändå.
+- **Esc** öppnar pausmenyn: Mina öar, spara en kopia, öppna en fil, inställningar, Om Skyholm (krediter och Godots licens), till titelskärmen.
+- **Mina öar** är ett galleri med en bild av varje ö: öppna, byt namn, kopiera, ta bort (till papperskorgen). Ön sparar sig själv var 150:e sekund, när man lämnar den och när man avslutar; den senaste öppnas igen nästa gång. Öarna ligger i `Dokument\Skyholm`, bilder och filmer i `Bilder\Skyholm`. Filerna har ett huvud med namn, datum och en liten bild (`island_file.gd`); äldre filer öppnas ändå.
 - **Inställningar**: språk (svenska/engelska, efter datorn tills man väljer), Musik/Natur/Effekter, helskärm (F11), Snabbläge, mjuka bladkanter, bildfrekvens. De sparas i `user://settings.cfg` (`scripts/settings.gd`), inte i ön.
 - **Första stegen** (`scripts/tips.gd`): ett kort längst ner med ett tips i taget, som byts när man gjort det. Visas en gång.
 - **Ljud** (`scripts/audio.gd`): generativ musik som aldrig upprepar sig (stråkmatta, harpa och speldosa i D-dur pentatonisk, vilar en stund med jämna mellanrum; natten saktar och sänker den och släpper in en klocka), naturljud efter väder och klocka (vind, fåglar, syrsor, regn, bäck när det finns vatten), och ljud för knappar och verktyg. Allt syntas av `tools/make_sounds.py` (numpy), inget är inspelat. Testet `listen` spelar in vad spelet låter till `shots/listen.wav`.
