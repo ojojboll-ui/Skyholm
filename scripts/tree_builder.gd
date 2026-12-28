@@ -39,6 +39,8 @@ static var _bark_mat: ShaderMaterial
 static var _leaf_mat: ShaderMaterial
 static var _skirt_mat: ShaderMaterial
 static var _fruit_mats := {}   # "colour|blossom" -> StandardMaterial3D
+static var _crown_mat: ShaderMaterial        # papercraft crowns
+static var _fruit_paper_mat: ShaderMaterial  # papercraft fruit and blossom
 static var _soft_leaves := false   # soft leaf edges (Grafik), see set_soft_leaves
 
 
@@ -87,13 +89,24 @@ static func build(style: Dictionary, height: float, seed: int, env := {}) -> Nod
 	_bark_look(trunk, style, float(g.get("first_fork", trunk_len * float(style.branch_start))) + 0.3)
 	root.add_child(trunk)
 
+	# papercraft: the leaf clouds become a few faceted lumps of crown
+	var lumps: bool = MeshUtil.paper() and not g.needles
+	if lumps and float(style.leaves) > 0.01 and not (g.clusters as Array).is_empty():
+		g.clusters = _lumps(g)
 	if float(style.leaves) > 0.01 and not (g.clusters as Array).is_empty():
 		var leaves := MeshInstance3D.new()
-		leaves.mesh = _leaf_mesh(g)
-		if _leaf_mat == null:
-			_leaf_mat = ShaderMaterial.new()
-			_leaf_mat.shader = load(_leaf_shader())
-		leaves.material_override = _leaf_mat
+		if lumps:
+			leaves.mesh = _lump_mesh(g)
+			if _crown_mat == null:
+				_crown_mat = ShaderMaterial.new()
+				_crown_mat.shader = load("res://shaders/crown.gdshader")
+			leaves.material_override = _crown_mat
+		else:
+			leaves.mesh = _leaf_mesh(g)
+			if _leaf_mat == null:
+				_leaf_mat = ShaderMaterial.new()
+				_leaf_mat.shader = load(_leaf_shader())
+			leaves.material_override = _leaf_mat
 		var c: Array = style.leaf_color
 		MeshUtil.thing_param(leaves, "leaf_color", Vector3(c[0], c[1], c[2]))
 		MeshUtil.thing_param(leaves, "needles", 1.0 if g.needles else 0.0)
@@ -102,10 +115,19 @@ static func build(style: Dictionary, height: float, seed: int, env := {}) -> Nod
 	var fruit := float(style.get("fruit", 0.0))
 	if fruit > 0.01 and not g.needles and not (g.clusters as Array).is_empty():
 		var fm := MeshInstance3D.new()
-		fm.mesh = _fruit_mesh(g, fruit, float(style.get("fruit_size", 1.0)), bool(style.get("blossom", false)))
+		fm.mesh = _fruit_mesh(g, fruit, float(style.get("fruit_size", 1.0)), bool(style.get("blossom", false)),
+			Vector2(0.97, 1.08) if lumps else Vector2(0.82, 1.0))
 		var fc: Array = style.get("fruit_color", [0.8, 0.12, 0.1])
 		var key := "%s|%s" % [str(fc), style.get("blossom", false)]
-		if not _fruit_mats.has(key):
+		if MeshUtil.paper():
+			# paper light and paper shade, like the small plants' petals
+			if _fruit_paper_mat == null:
+				_fruit_paper_mat = ShaderMaterial.new()
+				_fruit_paper_mat.shader = load("res://shaders/plant.gdshader")
+			fm.material_override = _fruit_paper_mat
+			MeshUtil.thing_param(fm, "color_b", Vector3(fc[0], fc[1], fc[2]))
+			MeshUtil.thing_param(fm, "color_c", Vector3(0.98, 0.85, 0.35))
+		elif not _fruit_mats.has(key):
 			var mat := StandardMaterial3D.new()
 			mat.albedo_color = Color(fc[0], fc[1], fc[2])
 			mat.roughness = 0.5 if not style.get("blossom", false) else 0.85
@@ -114,7 +136,8 @@ static func build(style: Dictionary, height: float, seed: int, env := {}) -> Nod
 				mat.backlight_enabled = true
 				mat.backlight = Color(fc[0], fc[1], fc[2]) * 0.5
 			_fruit_mats[key] = mat
-		fm.material_override = _fruit_mats[key]
+		if not MeshUtil.paper():
+			fm.material_override = _fruit_mats[key]
 		root.add_child(fm)
 	return root
 
@@ -171,6 +194,9 @@ static func _branch(g: Dictionary, level: int, start: Vector3, dir: Vector3, len
 	var bend: float = st.bend
 	var levels: int = int(st.levels)
 	var segs := 10 if level == 0 else maxi(3, 7 - level * 2)
+	if MeshUtil.paper():
+		# papercraft: a few long straight lengths, folded where they turn
+		segs = 6 if level == 0 else maxi(2, 4 - level)
 	var pts: Array[Vector3] = [start]
 	var radii: Array[float] = [radius]
 	var p := start
@@ -263,6 +289,10 @@ static func _conifer(g: Dictionary, foot: Vector3, dir: Vector3, height: float) 
 	var pts := _trunk_points(g, foot, dir, trunk_len + 0.3, float(st.trunk) * height / 6.0)
 
 	var tiers := maxi(2, int(st.branches))
+	var paper := MeshUtil.paper()
+	if paper:
+		# papercraft: a few big cones, not many fringed skirts
+		tiers = clampi(roundi(tiers * 0.45), 3, 6)
 	var start: float = st.branch_start
 	var width: float = height * 0.36 * float(st.branch_len)
 	var droop: float = deg_to_rad(float(st.angle))
@@ -276,9 +306,15 @@ static func _conifer(g: Dictionary, foot: Vector3, dir: Vector3, height: float) 
 		r = maxf(r, height * 0.035)
 		var gap := (0.93 - start) * trunk_len / maxf(tiers - 1, 1)
 		# raised so each skirt's edge hangs over the one below
-		_skirt(b, g.top, centre + Vector3.UP * gap * 0.9, r, r * tan(droop) * 0.6 + gap * 0.9, fringe, rng, u)
+		if paper:
+			_cone(b, g.top, centre + Vector3.UP * gap * 0.9, r, r * tan(droop) * 0.6 + gap * 0.9, fringe, rng, u)
+		else:
+			_skirt(b, g.top, centre + Vector3.UP * gap * 0.9, r, r * tan(droop) * 0.6 + gap * 0.9, fringe, rng, u)
 	# a tuft at the very tip
-	_skirt(b, g.top, _along(pts, 1.0) + Vector3.UP * 0.25, width * 0.12, width * 0.2, fringe, rng, 1.0)
+	if paper:
+		_cone(b, g.top, _along(pts, 1.0) + Vector3.UP * 0.45, width * 0.16, width * 0.45, 0.0, rng, 1.0)
+	else:
+		_skirt(b, g.top, _along(pts, 1.0) + Vector3.UP * 0.25, width * 0.12, width * 0.2, fringe, rng, 1.0)
 	# dead stubs on the bare trunk below the skirts
 	for k in 3:
 		var at := _along(pts, rng.randf_range(0.12, maxf(start * 0.9, 0.15)))
@@ -313,7 +349,7 @@ static func _trunk_points(g: Dictionary, foot: Vector3, dir: Vector3, length: fl
 	var before: int = (g.bark.v as PackedVector3Array).size()
 	_branch(g, 0, foot, dir, length, radius)
 	# the trunk's rings are the first thing _branch adds: read their centres back
-	var sides := 10
+	var sides := _sides(true)
 	var pts: Array[Vector3] = []
 	var v: PackedVector3Array = g.bark.v
 	var ring := sides + 1
@@ -358,6 +394,42 @@ static func _skirt(b: PlantGen.B, top: Callable, at: Vector3, r: float, drop: fl
 		b.tri(centre, mid[s], mid[n])
 		b.tri(mid[s], edge[s], edge[n])
 		b.tri(mid[s], edge[n], mid[n])
+
+
+## One papercraft tier: a low cone of few faces round `at`, its rim folded in
+## a shallow zigzag (deeper with the fringe dial), with a shallow underside so
+## it is not hollow seen from below. Like a skirt, its rim pulls in wherever
+## a stone or wall stands taller than it. Higher tiers are a lighter green.
+static func _cone(b: PlantGen.B, top: Callable, at: Vector3, r: float, drop: float, fringe: float, rng: RandomNumberGenerator, u: float) -> void:
+	var points := 7 + rng.randi_range(0, 1)
+	var sides := points * 2
+	var spin := rng.randf() * TAU
+	var rnd := rng.randf()
+	var shade := 0.7 + 0.3 * u
+	var apex := b.add(at + Vector3.UP * drop * 0.2, Vector3.UP, PlantGen._part(0.0, shade, rnd, 0.05))
+	var rim := []
+	var under := []
+	for s in sides:
+		var a := spin + TAU * s / sides + rng.randf_range(-0.05, 0.05)
+		var dir := Vector3(cos(a), 0.0, sin(a))
+		var tooth := s % 2 == 0
+		var rr := r * (1.0 if tooth else 0.9 - 0.12 * fringe) * rng.randf_range(0.94, 1.06)
+		var hang := drop * (1.0 if tooth else 0.88)
+		if top.is_valid():
+			for probe in [0.5, 0.75, 1.0]:
+				var q := at + dir * rr * float(probe)
+				if float(top.call(q)) > q.y - drop * float(probe):
+					rr = maxf(rr * float(probe) * 0.85, r * 0.15)
+					break
+		rim.append(b.add(at + dir * rr + Vector3.DOWN * hang, (Vector3.UP + dir * 0.9).normalized(), PlantGen._part(0.0, shade, rnd, 0.55)))
+		under.append(b.add(at + dir * rr * 0.45 + Vector3.DOWN * hang * 0.6, Vector3.DOWN, PlantGen._part(0.0, 0.3, rnd, 0.3)))
+	var hub := b.add(at + Vector3.DOWN * drop * 0.4, Vector3.DOWN, PlantGen._part(0.0, 0.2, rnd, 0.05))
+	for s in sides:
+		var n := (s + 1) % sides
+		b.tri(apex, rim[s], rim[n])
+		b.tri(rim[s], under[s], under[n])
+		b.tri(rim[s], under[n], rim[n])
+		b.tri(under[s], hub, under[n])
 
 
 ## Which way to turn at q to keep clear of whatever stands round it: away
@@ -460,8 +532,16 @@ static func _perpendicular(d: Vector3, az: float) -> Vector3:
 
 
 ## Rings along a polyline. The trunk's lowest rings flare into root buttresses.
+## Sides round a trunk (flare) or a branch; papercraft folds them from few.
+static func _sides(flare: bool) -> int:
+	if MeshUtil.paper():
+		return 6 if flare else 4
+	return 10 if flare else 7
+
+
 static func _tube(b: Dictionary, pts: Array[Vector3], radii: Array[float], flare: bool) -> void:
-	var sides := 10 if flare else 7
+	var sides := _sides(flare)
+	var lobes := 3.0 if MeshUtil.paper() else 5.0
 	var n := pts.size()
 	var base: int = b.v.size()
 	var t0 := (pts[1] - pts[0]).normalized()
@@ -475,7 +555,7 @@ static func _tube(b: Dictionary, pts: Array[Vector3], radii: Array[float], flare
 			var r := radii[k]
 			if flare and k <= 1:
 				var amount := 1.0 if k == 0 else 0.3
-				r *= 1.0 + amount * (0.55 + 0.45 * sin(a * 5.0))
+				r *= 1.0 + amount * (0.55 + 0.45 * sin(a * lobes))
 			var nrm := u * cos(a) + v * sin(a)
 			b.v.append(pts[k] + nrm * r)
 			b.n.append(nrm)
@@ -487,6 +567,117 @@ static func _tube(b: Dictionary, pts: Array[Vector3], radii: Array[float], flare
 			var i2 := i0 + sides + 1
 			var i3 := i2 + 1
 			b.i.append_array([i0, i2, i1, i1, i2, i3])
+
+
+## Papercraft crowns: the leaf clouds gathered into a few big lumps (k-means,
+## seeded from the highest cloud and then always the one farthest from those
+## taken), each lump as big as the clouds it takes in, so the crown keeps its
+## outline. Returns lumps in the clouds' own form.
+static func _lumps(g: Dictionary) -> Array:
+	var cl: Array = g.clusters
+	var n := cl.size()
+	var k := clampi(roundi(sqrt(float(n)) * 0.7), 1, 7)
+	if n <= k:
+		return cl
+	var centres: Array[Vector3] = []
+	var first := 0
+	for i in n:
+		if (cl[i][0] as Vector3).y > (cl[first][0] as Vector3).y:
+			first = i
+	centres.append(cl[first][0])
+	while centres.size() < k:
+		var far := -1.0
+		var pick := 0
+		for i in n:
+			var d := INF
+			for c in centres:
+				d = minf(d, (cl[i][0] as Vector3).distance_to(c))
+			if d > far:
+				far = d
+				pick = i
+		centres.append(cl[pick][0])
+	var owner := PackedInt32Array()
+	owner.resize(n)
+	for _round in 5:
+		for i in n:
+			var bd := INF
+			for j in k:
+				var d := (cl[i][0] as Vector3).distance_squared_to(centres[j])
+				if d < bd:
+					bd = d
+					owner[i] = j
+		var sum: Array[Vector3] = []
+		var weight: Array[float] = []
+		sum.resize(k)
+		weight.resize(k)
+		sum.fill(Vector3.ZERO)
+		weight.fill(0.0)
+		for i in n:
+			var m := pow(float(cl[i][1]), 3.0)
+			sum[owner[i]] += (cl[i][0] as Vector3) * m
+			weight[owner[i]] += m
+		for j in k:
+			if weight[j] > 0.0:
+				centres[j] = sum[j] / weight[j]
+	var out := []
+	for j in k:
+		var reach := 0.0
+		var mean_r := 0.0
+		var flat := 0.0
+		var count := 0
+		for i in n:
+			if owner[i] != j:
+				continue
+			reach = maxf(reach, (cl[i][0] as Vector3).distance_to(centres[j]) + float(cl[i][1]) * 0.6)
+			mean_r += float(cl[i][1])
+			flat += float(cl[i][3])
+			count += 1
+		if count == 0:
+			continue
+		mean_r /= count
+		out.append([centres[j], maxf(reach * 0.88, mean_r), Vector3.UP, flat / count])
+	return out
+
+
+## The lumps as low-poly balls (an icosphere split once, 80 faces), each
+## turned at random, its corners pushed in and out a little, its underside
+## flattened. Colour r is how high in the crown the lump sits (lower lumps
+## are a darker green), g a random per lump.
+static func _lump_mesh(g: Dictionary) -> ArrayMesh:
+	var rng: RandomNumberGenerator = g.rng
+	var ico: Array = RockBuilder._icosphere(1)
+	var unit: PackedVector3Array = ico[0]
+	var tri: PackedInt32Array = ico[1]
+	var lumps: Array = g.clusters
+	var low := INF
+	var high := -INF
+	for c in lumps:
+		low = minf(low, (c[0] as Vector3).y)
+		high = maxf(high, (c[0] as Vector3).y)
+	var verts := PackedVector3Array()
+	var nrm := PackedVector3Array()
+	var colors := PackedColorArray()
+	var idx := PackedInt32Array()
+	for c in lumps:
+		var at: Vector3 = c[0]
+		var r: float = c[1]
+		var flat: float = c[3]
+		var turn := Basis(Quaternion(Vector3(rng.randfn(), rng.randfn(), rng.randfn()).normalized(), rng.randf() * TAU))
+		var height := clampf((at.y - low) / maxf(high - low, 0.01), 0.0, 1.0) if high - low > 0.2 else 0.6
+		var col := Color(clampf(height * 0.8 + rng.randf_range(0.0, 0.25), 0.0, 1.0), rng.randf(), 0.0, 1.0)
+		var base := verts.size()
+		for v in unit:
+			var d := turn * v
+			var p := d * r * rng.randf_range(0.9, 1.1)
+			p.y *= (0.62 if p.y < 0.0 else 0.92) * lerpf(0.85, 1.0, clampf(flat, 0.0, 1.0))
+			verts.append(at + p)
+			nrm.append(d)
+			colors.append(col)
+		for i in tri:
+			idx.append(base + i)
+	var mesh := ArrayMesh.new()
+	MeshUtil.add_surface(mesh, verts, nrm, PackedVector2Array(), colors, idx)
+	return mesh
 
 
 ## Leaf cards round every cluster: [centre, radius, branch direction, roundness].
@@ -577,7 +768,7 @@ static func _leaf_mesh(g: Dictionary) -> ArrayMesh:
 
 ## Fruit or blossom: small balls (or flat five-petalled flowers) set into
 ## the outer skin of the leaf clouds, more on the sunny outside.
-static func _fruit_mesh(g: Dictionary, amount: float, size: float, blossom: bool) -> ArrayMesh:
+static func _fruit_mesh(g: Dictionary, amount: float, size: float, blossom: bool, skin := Vector2(0.82, 1.0)) -> ArrayMesh:
 	var rng := RandomNumberGenerator.new()
 	rng.seed = int(g.rng.seed) + 77
 	var ico: Array = RockBuilder._icosphere(1)
@@ -585,6 +776,7 @@ static func _fruit_mesh(g: Dictionary, amount: float, size: float, blossom: bool
 	var tri: PackedInt32Array = ico[1]
 	var verts := PackedVector3Array()
 	var nrm := PackedVector3Array()
+	var cols := PackedColorArray()
 	var idx := PackedInt32Array()
 	var centre := Vector3.ZERO
 	for cl in g.clusters:
@@ -594,12 +786,17 @@ static func _fruit_mesh(g: Dictionary, amount: float, size: float, blossom: bool
 		var c: Vector3 = cl[0]
 		var r: float = cl[1]
 		var count := int(amount * (0.5 + r * 1.6) * (5.0 if blossom else 1.0) + rng.randf())
+		if MeshUtil.paper():
+			# a few big lumps, not many small clouds: as many as the skin holds
+			count = mini(int(amount * r * r * (120.0 if blossom else 20.0) + rng.randf()), 60 if blossom else 30)
 		for n in count:
 			var dir := Vector3(rng.randfn(), rng.randfn() * 0.7 - 0.2, rng.randfn()).normalized()
 			# prefer the side facing out of the crown
 			if dir.dot((c - centre).normalized()) < -0.3:
 				dir = -dir
-			var at := c + dir * r * rng.randf_range(0.82, 1.0)
+			var at := c + dir * r * rng.randf_range(skin.x, skin.y)
+			# for the paper shader (plant.gdshader): petal or fruit, in the light
+			var pc := Color(0.5, 1.0, rng.randf(), 0.1)
 			var fr := (0.06 if blossom else 0.11) * size * rng.randf_range(0.8, 1.2)
 			var base := verts.size()
 			if blossom:
@@ -614,14 +811,17 @@ static func _fruit_mesh(g: Dictionary, amount: float, size: float, blossom: bool
 					nrm.append(dir)
 				for p in 10:
 					idx.append_array([base, base + 1 + p, base + 1 + (p + 1) % 10])
+				for p in 11:
+					cols.append(pc)
 			else:
 				for v in unit:
 					verts.append(at + Vector3(v.x, v.y * 0.9, v.z) * fr)
 					nrm.append(v)
+					cols.append(pc)
 				for i in tri:
 					idx.append(base + i)
 	var mesh := ArrayMesh.new()
 	if idx.is_empty():
 		return mesh
-	MeshUtil.add_surface(mesh, verts, nrm, PackedVector2Array(), PackedColorArray(), idx)
+	MeshUtil.add_surface(mesh, verts, nrm, PackedVector2Array(), cols, idx)
 	return mesh

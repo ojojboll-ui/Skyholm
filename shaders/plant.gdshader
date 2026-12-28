@@ -65,10 +65,18 @@ void fragment() {
 	}
 	base *= tint;
 	// deep down in shade, light toward the tips; a little per-piece variation
-	base *= mix(0.5, 1.08, vcol.g) * (0.92 + 0.16 * vcol.b);
+	if (papered()) {
+		// papercraft: the shade in four cut steps, flat faces
+		base *= mix(0.55, 1.05, floor(clamp(vcol.g, 0.0, 0.999) * 4.0) / 3.0) * (0.95 + 0.1 * vcol.b);
+	} else {
+		base *= mix(0.5, 1.08, vcol.g) * (0.92 + 0.16 * vcol.b);
+	}
 	vec3 wn = normalize((INV_VIEW_MATRIX * vec4(NORMAL, 0.0)).xyz);
 	if (!FRONT_FACING) {
 		NORMAL = -NORMAL;
+	}
+	if (papered()) {
+		NORMAL = facet_normal(VERTEX);
 	}
 	ALBEDO = weathered(base, snow_on(max(wn.y, vcol.g * 0.6), wpos), wpos);
 	float snow = snow_on(wn.y, wpos);

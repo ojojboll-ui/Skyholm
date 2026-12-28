@@ -77,7 +77,7 @@ static func _part(part: float, shade: float, rnd: float, sway: float) -> Color:
 
 ## A thin tube up a polyline, for stems.
 static func _stem(b: B, pts: Array[Vector3], r0: float, r1: float, rnd: float, sway0: float, sway1: float) -> void:
-	var sides := 4
+	var sides := 3 if MeshUtil.paper() else 4
 	var first := b.v.size()
 	var n := pts.size()
 	for k in n:
@@ -103,6 +103,9 @@ static func _blade(b: B, base: Vector3, dir: Vector3, length: float, w: float, d
 	if side.length() < 0.01:
 		side = Vector3.RIGHT
 	side = side.normalized()
+	if MeshUtil.paper():
+		# papercraft: blades and leaflets cut from few straight edges
+		rows = maxi(2, rows - 2)
 	var first := b.v.size()
 	var p := base
 	var d := dir.normalized()
@@ -139,7 +142,7 @@ static func _fern(b: B, st: Dictionary, rng: RandomNumberGenerator) -> void:
 		var d := (out * cos(rise) + Vector3.UP * sin(rise)).normalized()
 		var length := rng.randf_range(0.85, 1.15) * 1.25
 		var p := Vector3.ZERO
-		var segs := 12
+		var segs := 7 if MeshUtil.paper() else 12
 		var spine: Array[Vector3] = [p]
 		var rnd := rng.randf()
 		for s in segs:
@@ -154,9 +157,22 @@ static func _fern(b: B, st: Dictionary, rng: RandomNumberGenerator) -> void:
 				side = out.cross(Vector3.UP)
 			side = side.normalized()
 			var leaf_len := width * 0.42 * sin(PI * clampf(t * 0.9 + 0.1, 0.0, 1.0)) * (1.0 - t * 0.5)
+			if MeshUtil.paper():
+				# papercraft: the frond is one serrated cut-out, a tooth to each
+				# side of every step, swept toward the tip
+				var prev: Vector3 = spine[spine.size() - 2]
+				var nrm := side.cross(d).normalized()
+				if nrm.y < 0.0:
+					nrm = -nrm
+				for sgn in [-1.0, 1.0]:
+					var ld: Vector3 = (side * float(sgn) + d * 0.7).normalized()
+					var tip := prev.lerp(p, 0.4) + ld * leaf_len * 1.2 + Vector3.DOWN * leaf_len * 0.25
+					var foot := _part(0.0, 0.3 + 0.6 * t, rnd, t * 0.6)
+					b.tri(b.add(prev, nrm, foot), b.add(tip, nrm, _part(0.0, 0.45 + 0.55 * t, rnd, t * 0.6 + 0.1)), b.add(p, nrm, foot))
+				continue
 			for sgn in [-1.0, 1.0]:
 				var ld: Vector3 = (side * float(sgn) + d * 0.55 + Vector3.UP * 0.1).normalized()
-				_blade(b, p, ld, leaf_len, leaf_len * 0.55, 0.4, 0.0, rnd, 3, t * 0.6)
+				_blade(b, p, ld, leaf_len, leaf_len * (0.85 if MeshUtil.paper() else 0.55), 0.4, 0.0, rnd, 3, t * 0.6)
 		_stem(b, spine, 0.012, 0.004, rnd, 0.0, 0.6)
 
 
@@ -248,21 +264,22 @@ static func _heart(b: B, at: Vector3, dir: Vector3, r: float, rnd: float) -> voi
 	var side := dir.cross(Vector3.UP).normalized()
 	var c := b.add(at, Vector3.UP, _part(0.0, 0.7, rnd, 0.6))
 	var ring := []
-	for k in 9:
-		var t := float(k) / 8.0
+	var steps := 4 if MeshUtil.paper() else 8
+	for k in steps + 1:
+		var t := float(k) / steps
 		var a := lerpf(-PI * 0.5, PI * 0.5, t)
 		# two lobes at the far end: a notch in the middle
 		var reach := r * (0.75 + 0.25 * absf(sin(a * 2.0)))
 		var p := at + (dir * cos(a) * 1.1 + side * sin(a) * 0.9) * reach + Vector3.UP * 0.006
 		ring.append(b.add(p, Vector3.UP, _part(0.0, 0.85 + 0.15 * sin(t * PI), rnd, 0.7)))
-	for k in 8:
+	for k in steps:
 		b.tri(c, ring[k], ring[k + 1])
 
 
 static func _ball(b: B, at: Vector3, r: float, part: float, rnd: float) -> void:
 	var first := b.v.size()
-	var rings := 4
-	var sides := 6
+	var rings := 3 if MeshUtil.paper() else 4
+	var sides := 5 if MeshUtil.paper() else 6
 	for i in rings + 1:
 		var phi := PI * i / rings
 		for s in sides:
@@ -301,7 +318,7 @@ static func _mushrooms(b: B, st: Dictionary, rng: RandomNumberGenerator) -> void
 
 ## A mushroom stem: part 0 but light, with no sway to speak of.
 static func _stem_part(b: B, pts: Array[Vector3], r0: float, r1: float, rnd: float) -> void:
-	var sides := 8
+	var sides := 6 if MeshUtil.paper() else 8
 	var first := b.v.size()
 	for k in pts.size():
 		var t := float(k) / (pts.size() - 1)
@@ -319,8 +336,8 @@ static func _stem_part(b: B, pts: Array[Vector3], r0: float, r1: float, rnd: flo
 
 ## A lathed cap: flat and wide (shape 0) to a tall bell (1), and its gills.
 static func _cap(b: B, top: Vector3, r: float, shape: float, rnd: float) -> void:
-	var sides := 14
-	var rings := 6
+	var sides := 8 if MeshUtil.paper() else 14
+	var rings := 3 if MeshUtil.paper() else 6
 	var first := b.v.size()
 	var height := r * lerpf(0.35, 1.2, shape)
 	for i in rings + 1:
