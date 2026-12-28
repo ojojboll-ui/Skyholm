@@ -54,6 +54,7 @@ var night := 0.0                 # 0 day .. 1 deep night, for anyone who asks
 var lamps := 0.0                 # 0 .. 1 how lit the windows and door lanterns are
 
 var _cloud_mat: ShaderMaterial
+var _sea_mat: ShaderMaterial    # the cloud sea: the same, darker by night (it sits in shadow, far below)
 var _cloud_holder: Node3D
 var _cloud_mm: MultiMesh
 var _cloud_ends: Array[int] = []   # instances up to the end of each cloud
@@ -235,6 +236,12 @@ func apply() -> void:
 	_cloud_mat.set_shader_parameter("lit_color", lit * tint_clouds)
 	_cloud_mat.set_shader_parameter("shade_color", shade * tint_clouds.lerp(Color.WHITE, 0.3))
 	_cloud_mat.set_shader_parameter("glow", Color(0.05, 0.055, 0.07).lerp(Color(0.04, 0.05, 0.09), night))
+	if _sea_mat != null:
+		# the sea lies far below in the island's shade: by night it darkens
+		# to a dim blue, so the lit windows above are what catch the eye
+		var dim := lerpf(0.92, 0.38, night)
+		_sea_mat.set_shader_parameter("lit_color", lit * tint_clouds * dim)
+		_sea_mat.set_shader_parameter("shade_color", shade * tint_clouds.lerp(Color.WHITE, 0.3) * dim * lerpf(1.0, 0.8, night))
 
 	# mist lying low over the island, coloured by the light
 	_fog_volume.visible = fog > 0.01
@@ -863,9 +870,10 @@ func _cloud_sea(ball: Mesh) -> MultiMeshInstance3D:
 		mm.set_instance_transform(k, tfs[k])
 		mm.set_instance_custom_data(k, Color(rs[k], 0.0, 0.0, 0.0))
 	var node := MultiMeshInstance3D.new()
+	_sea_mat = _cloud_mat.duplicate()
 	node.name = "CloudSea"
 	node.multimesh = mm
-	node.material_override = _cloud_mat
+	node.material_override = _sea_mat
 	node.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	return node
 

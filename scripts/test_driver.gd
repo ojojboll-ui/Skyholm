@@ -141,7 +141,7 @@ static func run(main: Node, name: String) -> void:
 			var dir := ProjectSettings.globalize_path("res://shots/store")
 			DirAccess.make_dir_recursive_absolute(dir)
 			var views := [["golden", 17.6, 30.0, 24.0, 0.78], ["morning", 8.0, -60.0, 20.0, 0.78], ["dusk", 18.4, 120.0, 26.0, 0.8],
-				["night", 23.0, 200.0, 22.0, 0.8], ["close", 15.0, 0.0, 12.0, 0.55], ["capsule", 17.6, 30.0, 20.0, 1.05]]
+				["night", 23.0, 200.0, 22.0, 0.8], ["close", 15.0, -35.0, 12.0, 0.55], ["capsule", 17.6, 30.0, 20.0, 1.05]]
 			for v in views:
 				main.weather.hour = v[1]
 				main.weather.settle()
